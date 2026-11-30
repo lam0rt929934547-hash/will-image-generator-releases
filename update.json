@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "repository": "lam0rt929934547-hash/will-image-generator-releases",
   "release": {
-    "tag_name": "v0.3.2",
+    "tag_name": "v0.3.3",
     "draft": false,
     "prerelease": false,
-    "body": "## 工作台主题\n\n- 点击右上角「切换主题」，即可在当前页面更换外观。「设置 → 外观主题」也可切换，重启后会恢复上次选择。\n- 新增 Apple、Google Material 3、赛博朋克 2077、K/DA、艾尔登法环、面包超人、星之守护者、高级碳素黑、朱橙瑞士海报、普鲁士蓝晒十套主题。每套都有自己的按钮、面板、字体组合、导航图标与操作反馈。\n- 主题覆盖创作台、提示词生成、导出工作台、水印设计、历史记录、频道预设、设置和新手教程。拖拽封面排序时可看到插入位置，导出操作会显示所选和全部张数。\n- 经典浅色、暖金深色和跟随系统继续可选。Alt+1 可返回上一次使用的经典外观。\n\nWindows 10/11 x64。已有版本可在软件右上角点击「检测更新」；首次安装请下载下方的 EXE。\n",
+    "body": "## 主题与创作台\n\n- 艾尔登法环主题的创作台平时显示金色游戏标题。点击标题，金色法环从字后亮起，再渐渐隐去。\n- K/DA 主题展示《POP/STARS》四人舞台，星之守护者展示 2016 初代小队飞越云海的群像。打开封面后，画板直接显示作品。\n- 新增「小猫午后」，可以点击不同的小猫听它们叫。橘猫已修正为一只前爪招手、另一只搭在身前。原 Apple、Google 和碳素黑主题的用户升级后会回到上次使用的经典配色。\n- 赛博朋克 2077 的创作台加入游戏标题和彩蛋故障动效。面包超人可以点击击拳和起飞。主题动效和彩蛋音效均可在设置里独立开关，也可从设置直接打开 Windows 动画设置。\n- Windows 标题栏融入主题导航，顶部保留拖动窗口和最小化、最大化、关闭操作。\n",
     "assets": [
       {
         "name": "WillImageGenerator-Setup-x64.exe",
         "state": "uploaded",
-        "size": 162795008,
-        "digest": "sha256:9b036c2cc523b8463a59b7b45b77ded41ce934394cbf5a492906aa410596e707",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.2/WillImageGenerator-Setup-x64.exe"
+        "size": 167266816,
+        "digest": "sha256:50c74da3d8a5381e742dd968275b935fd9cafd560c81c37f0eea9e57872f4357",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.3/WillImageGenerator-Setup-x64.exe"
       },
       {
         "name": "WillImageGenerator-Setup-x64.exe.sha256.txt",
         "state": "uploaded",
         "size": 99,
-        "digest": "sha256:f0d02b2871e171c941b2b61c889671f6c83f8538fccaa4f920cd4878b373147f",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.2/WillImageGenerator-Setup-x64.exe.sha256.txt"
+        "digest": "sha256:73d04107d5550c6080117c7e38e133aed87835ac6660e6383a9a9d6108137165",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.3/WillImageGenerator-Setup-x64.exe.sha256.txt"
       }
     ]
   }
