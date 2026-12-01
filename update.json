@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "repository": "lam0rt929934547-hash/will-image-generator-releases",
   "release": {
-    "tag_name": "v0.3.3",
+    "tag_name": "v0.3.4",
     "draft": false,
     "prerelease": false,
-    "body": "## 主题与创作台\n\n- 艾尔登法环主题的创作台平时显示金色游戏标题。点击标题，金色法环从字后亮起，再渐渐隐去。\n- K/DA 主题展示《POP/STARS》四人舞台，星之守护者展示 2016 初代小队飞越云海的群像。打开封面后，画板直接显示作品。\n- 新增「小猫午后」，可以点击不同的小猫听它们叫。橘猫已修正为一只前爪招手、另一只搭在身前。原 Apple、Google 和碳素黑主题的用户升级后会回到上次使用的经典配色。\n- 赛博朋克 2077 的创作台加入游戏标题和彩蛋故障动效。面包超人可以点击击拳和起飞。主题动效和彩蛋音效均可在设置里独立开关，也可从设置直接打开 Windows 动画设置。\n- Windows 标题栏融入主题导航，顶部保留拖动窗口和最小化、最大化、关闭操作。\n",
+    "body": "## 主题电台\n\n- 顶栏的耳机按钮打开当前主题的歌单。点歌即可播放，支持上一首、下一首、音量和停止。切换主题后可以直接选播新歌单。\n- 五个 IP 主题收录 41 项官方在线音乐，包括《V》《POP/STARS》《Elden Ring》《Everything Goes On》和《アンパンマンのマーチ》。星之守护者还收录了完整的 Taliyah 合辑。\n- 十个电台共内置 55 首完整器乐。经典浅色、经典深色、小猫午后、朱橙海报和普鲁士蓝晒各有七首，五个 IP 主题各有四首独立配乐。勾选「仅离线」即可连续播放本机曲目。\n- 可以为官方曲目导入自己的音频，软件会保存离线副本。电台顶部融入主题，支持拖动、双击最大化、最小化和关闭。\n\n## 动态背景\n\n- 星之守护者保留 2016 初代原画，小队与云海以不同速度移动。K/DA 舞台有巡回追光，艾尔登法环的金色飞灰在标题周围升起，点击标题可唤出法环。\n- 十种外观各有常态动画。在主题菜单或设置里可以单独关闭「动态背景」。打开作品时，画布让出位置给封面。\n",
     "assets": [
       {
         "name": "WillImageGenerator-Setup-x64.exe",
         "state": "uploaded",
-        "size": 167266816,
-        "digest": "sha256:50c74da3d8a5381e742dd968275b935fd9cafd560c81c37f0eea9e57872f4357",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.3/WillImageGenerator-Setup-x64.exe"
+        "size": 302091264,
+        "digest": "sha256:2ebb55b631f1db768cd620cd60e13e6eeb261d92671d0f61e606a2defcb7141b",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.4/WillImageGenerator-Setup-x64.exe"
       },
       {
         "name": "WillImageGenerator-Setup-x64.exe.sha256.txt",
         "state": "uploaded",
         "size": 99,
-        "digest": "sha256:73d04107d5550c6080117c7e38e133aed87835ac6660e6383a9a9d6108137165",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.3/WillImageGenerator-Setup-x64.exe.sha256.txt"
+        "digest": "sha256:ac98fafe884d4b3223ef4674b69e4fce7b9c10fb4f37da239994c8df987b6341",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.4/WillImageGenerator-Setup-x64.exe.sha256.txt"
       }
     ]
   }
