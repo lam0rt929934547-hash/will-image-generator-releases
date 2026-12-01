@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "repository": "lam0rt929934547-hash/will-image-generator-releases",
   "release": {
-    "tag_name": "v0.3.6",
+    "tag_name": "v0.3.7",
     "draft": false,
     "prerelease": false,
-    "body": "## 轻量安装与主题下载\n\n- 安装后可以直接使用暖白森林绿、暖炭黑金及跟随系统外观。首次选择一个进阶主题时，可以查看下载大小，再决定是否下载。主题包包含该主题的画面、彩蛋和电台音乐，校验完成后支持离线使用。\n- 新增帕恰狗和奶蛙。点击帕恰狗会触发头球彩蛋。奶蛙平时会转动眼珠，点击后配合经典笑声捧腹大笑。站姿奶蛙肚子上的 W 是这个主题的图标。\n\n## 创作台与彩蛋\n\n- 创作台的「按住放大」可以查看封面原图，滚轮缩放、移动鼠标查看细节，松开即回到工作台，也支持按住空格或回车。\n- 小呆呆的彩蛋换成《小英雄大肚腩》中的「GG Bond」。怪奇物语的副歌从原先的位置开始，在「God」的尾音结束。\n- 修复了部分测试安装启动时出现的主进程图标错误。切换奶蛙会更新窗口图标，切换回来会恢复 Will 图标。\n",
+    "body": "## 独立主题库\n\n- 顶栏「切换主题」列出基础外观和本机已安装的进阶主题。点击最下方「更多主题」，会打开跟随当前配色与窗口样式的独立主题库。\n- 每套主题都有真实创作台预览、可放大的截图、彩蛋音效试听和下载大小。可以搜索主题，单独下载，安装后再选择使用。\n- 主题库从 GitHub 读取独立目录。以后上架的新主题可以直接在软件中发现。0.3.6 已下载的主题可继续使用，离线时也能切换。\n",
     "assets": [
       {
         "name": "WillImageGenerator-Setup-x64.exe",
         "state": "uploaded",
-        "size": 189215232,
-        "digest": "sha256:55c4d6c6f5debf5e511631592b1ae1d32e0e624682dbb3afd4ccf16b92e212fc",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.6/WillImageGenerator-Setup-x64.exe"
+        "size": 189140480,
+        "digest": "sha256:5bd9abe4bebc5be089496e479268e694430d15c570fd6681711142bbbb0e5f2c",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.7/WillImageGenerator-Setup-x64.exe"
       },
       {
         "name": "WillImageGenerator-Setup-x64.exe.sha256.txt",
         "state": "uploaded",
         "size": 99,
-        "digest": "sha256:da5c8afce12426901f4ea8d687263d1691a52b44f9418f8a119d50f2e014761c",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.6/WillImageGenerator-Setup-x64.exe.sha256.txt"
+        "digest": "sha256:c9872b83cc370850e46022b636791343f785d16e7dafe63a65b1a5baa5de4312",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.7/WillImageGenerator-Setup-x64.exe.sha256.txt"
       }
     ]
   }
