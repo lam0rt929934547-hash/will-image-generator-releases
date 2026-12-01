@@ -893,6 +893,355 @@
         "image": "milkfrog-3f3d1b65e486d7819cb67005697fabfa3a1341a47c6216544fcea04febdbecb4.webp",
         "audio": "milkfrog-4bad86d7b1ca5f434040fcec6bc6408b31c1ada62d6638ebde9fda2e1c9bad2f.wav"
       }
+    },
+    {
+      "id": "tiga",
+      "name": "迪迦奥特曼",
+      "short": "迪迦",
+      "description": "城市夜色里，迪迦侧身回望。银紫肩甲随呼吸起伏，流光掠过头盔。",
+      "tone": "dark",
+      "base": "#111322",
+      "accent": "#aa9bff",
+      "tag": "themes-tiga-1",
+      "file": "Will-Theme-tiga.willtheme",
+      "bytes": 13464323,
+      "sha256": "85d0a479ada597713fbf1793d702dcdb34ae7f342e57cd68cdff033d2218e0a6",
+      "entries": {
+        "radio/audio/tiga-forever.m4a": [
+          0,
+          4369666
+        ],
+        "radio/audio/tiga-higher.m4a": [
+          4369666,
+          5164273
+        ],
+        "radio/audio/tiga-miracle.m4a": [
+          9533939,
+          3737188
+        ],
+        "renderer/appearance/media/editions/tiga-hero.webp": [
+          13271127,
+          68886
+        ],
+        "renderer/appearance/media/sounds/tiga-cue.wav": [
+          13340013,
+          120030
+        ],
+        "renderer/appearance/themes/tiga.css": [
+          13460043,
+          4280
+        ]
+      },
+      "preview": {
+        "image": "tiga-18e38de83f68f5b36d72b45627f19cda680f3e19b66ceb3dc5cca19f9d3ee852.webp",
+        "audio": "tiga-9bee56c81176eb3c28c4ed0431e93d7f1e4cf3d9ab03b93e86b43a9088c8401d.wav"
+      },
+      "hero": "tiga-hero.webp",
+      "cue": "tiga-cue.wav",
+      "tracks": [
+        {
+          "id": "tiga-higher",
+          "file": "tiga-higher.m4a",
+          "title": "TAKE ME HIGHER",
+          "artist": "V6",
+          "seconds": 319
+        },
+        {
+          "id": "tiga-miracle",
+          "file": "tiga-miracle.m4a",
+          "title": "奇迹再现",
+          "artist": "毛华锋",
+          "seconds": 231
+        },
+        {
+          "id": "tiga-forever",
+          "file": "tiga-forever.m4a",
+          "title": "永远的奥特曼",
+          "artist": "LINE",
+          "seconds": 270
+        }
+      ]
+    },
+    {
+      "id": "ironman",
+      "name": "漫威 · 钢铁侠",
+      "short": "钢铁侠",
+      "description": "托尼在马里布工作室首次试穿 Mark 42，单膝落地。金红装甲缓缓起伏，点击听他的经典宣言。",
+      "tone": "dark",
+      "base": "#1a1717",
+      "accent": "#e9b666",
+      "tag": "themes-ironman-1",
+      "file": "Will-Theme-ironman.willtheme",
+      "bytes": 11439020,
+      "sha256": "2acea05b33cc2d4be4683ec11b33f43cc4e1fdcb3459697695f315a346264027",
+      "entries": {
+        "radio/audio/ironman-dig.m4a": [
+          0,
+          2624111
+        ],
+        "radio/audio/ironman-driving.m4a": [
+          2624111,
+          3067740
+        ],
+        "radio/audio/ironman-thrill.m4a": [
+          5691851,
+          5380580
+        ],
+        "renderer/appearance/media/editions/ironman-hero.webp": [
+          11072431,
+          99164
+        ],
+        "renderer/appearance/media/sounds/ironman-cue.wav": [
+          11171595,
+          262914
+        ],
+        "renderer/appearance/themes/ironman.css": [
+          11434509,
+          4511
+        ]
+      },
+      "preview": {
+        "image": "ironman-0deb1affeb7a6e8ae433b97bd82b1652ec70e7d16dd640cdbc7f7272da7f435e.webp",
+        "audio": "ironman-bee315f12973e26872cfe54898ce02279a655fdf64caa4981fe7117cfebe9a62.wav"
+      },
+      "hero": "ironman-hero.webp",
+      "cue": "ironman-cue.wav",
+      "tracks": [
+        {
+          "id": "ironman-thrill",
+          "file": "ironman-thrill.m4a",
+          "title": "Shoot to Thrill",
+          "artist": "AC/DC",
+          "seconds": 333
+        },
+        {
+          "id": "ironman-driving",
+          "file": "ironman-driving.m4a",
+          "title": "Driving with the Top Down",
+          "artist": "London Music Works · City of Prague Philharmonic Orchestra",
+          "seconds": 190
+        },
+        {
+          "id": "ironman-dig",
+          "file": "ironman-dig.m4a",
+          "title": "Can You Dig It",
+          "artist": "Brian Tyler",
+          "seconds": 162
+        }
+      ]
+    },
+    {
+      "id": "spiderthree",
+      "name": "漫威 · 蜘蛛侠：英雄无归",
+      "short": "英雄无归",
+      "description": "荷兰弟主演的《蜘蛛侠：英雄无归》。红蓝电影片名下是手写的 No Way Home，轻点即可看到三代蜘蛛侠并肩出击。",
+      "tone": "dark",
+      "base": "#0d1421",
+      "accent": "#f47882",
+      "tag": "themes-spiderthree-2",
+      "file": "Will-Theme-spiderthree.willtheme",
+      "bytes": 17700044,
+      "sha256": "85d78aecf16a597351af84106645b08ae6c13d0d1250a89d2b2983606e5cc5f2",
+      "entries": {
+        "radio/audio/spiderthree-arachnoverture.m4a": [
+          0,
+          9831989
+        ],
+        "radio/audio/spiderthree-signal.m4a": [
+          9831989,
+          3967105
+        ],
+        "radio/audio/spiderthree-title.m4a": [
+          13799094,
+          3396078
+        ],
+        "renderer/appearance/media/editions/spiderthree-air.webp": [
+          17195172,
+          114604
+        ],
+        "renderer/appearance/media/editions/spiderthree-hero.webp": [
+          17309776,
+          59660
+        ],
+        "renderer/appearance/media/editions/spiderthree-team.webp": [
+          17369436,
+          41236
+        ],
+        "renderer/appearance/media/sounds/spiderthree-cue.wav": [
+          17410672,
+          284082
+        ],
+        "renderer/appearance/themes/spiderthree.css": [
+          17694754,
+          5290
+        ]
+      },
+      "preview": {
+        "image": "spiderthree-39839d55d2cc3757375923a12942f90e984e86bbcc58cb41dc440ab236ee30d4.webp",
+        "audio": "spiderthree-640ef7f4361ac36c19048784ed7ca5bf674813ed20616f1d3d6b295c5e47b990.wav"
+      },
+      "hero": "spiderthree-hero.webp",
+      "cue": "spiderthree-cue.wav",
+      "tracks": [
+        {
+          "id": "spiderthree-arachnoverture",
+          "file": "spiderthree-arachnoverture.m4a",
+          "title": "Arachnoverture",
+          "artist": "Michael Giacchino",
+          "seconds": 608
+        },
+        {
+          "id": "spiderthree-title",
+          "file": "spiderthree-title.m4a",
+          "title": "Main Title",
+          "artist": "Danny Elfman",
+          "seconds": 210
+        },
+        {
+          "id": "spiderthree-signal",
+          "file": "spiderthree-signal.m4a",
+          "title": "Signal Fire",
+          "artist": "Snow Patrol",
+          "seconds": 245
+        }
+      ]
+    },
+    {
+      "id": "falcons",
+      "name": "Team Falcons · 科隆 Major",
+      "short": "科隆猎鹰",
+      "description": "科隆冠军五人组、场馆的金色纸雨，以及属于猎鹰的助威声。",
+      "tone": "dark",
+      "base": "#0c1916",
+      "accent": "#a9e287",
+      "tag": "themes-falcons-1",
+      "file": "Will-Theme-falcons.willtheme",
+      "bytes": 8591215,
+      "sha256": "24686ea7391ae6d42908652ae971950ca2984ed0b30293b084af0a790e16057e",
+      "entries": {
+        "radio/audio/falcons-arena.m4a": [
+          0,
+          4803687
+        ],
+        "radio/audio/falcons-falcons.m4a": [
+          4803687,
+          2932921
+        ],
+        "renderer/appearance/media/editions/falcons-confetti.webp": [
+          7736608,
+          482
+        ],
+        "renderer/appearance/media/editions/falcons-hero.webp": [
+          7737090,
+          151304
+        ],
+        "renderer/appearance/media/editions/falcons-toast.webp": [
+          7888394,
+          332526
+        ],
+        "renderer/appearance/media/sounds/falcons-cue.wav": [
+          8220920,
+          365226
+        ],
+        "renderer/appearance/themes/falcons.css": [
+          8586146,
+          5069
+        ]
+      },
+      "preview": {
+        "image": "falcons-097c37c8897029a24e9229206697337607509d8f788cc2c4d113b5299fc3f905.webp",
+        "audio": "falcons-d8f0b8547a26ca284b14197910228411e447f81d9af82fb88ab60b0d18b6ca47.wav"
+      },
+      "hero": "falcons-hero.webp",
+      "cue": "falcons-cue.wav",
+      "tracks": [
+        {
+          "id": "falcons-falcons",
+          "file": "falcons-falcons.m4a",
+          "title": "We Are Falcons",
+          "artist": "Rekou · 社区版",
+          "seconds": 181
+        },
+        {
+          "id": "falcons-arena",
+          "file": "falcons-arena.m4a",
+          "title": "ESL One Cologne 2017 · Opening Ceremony",
+          "artist": "TheFatRat",
+          "seconds": 297
+        }
+      ]
+    },
+    {
+      "id": "mane-six",
+      "name": "小马宝莉 · 友谊是魔法",
+      "short": "小马宝莉",
+      "description": "六位伙伴在坎特洛特的朝阳里合影，轮流眨眼。点击重温片头曲。",
+      "tone": "light",
+      "base": "#fff4f6",
+      "accent": "#884571",
+      "tag": "themes-mane-six-1",
+      "file": "Will-Theme-mane-six.willtheme",
+      "bytes": 9622339,
+      "sha256": "b167d31cddae33174cf07b97b84c741449146a14a01db67d102c184e713fe40e",
+      "entries": {
+        "radio/audio/mane-six-aria.m4a": [
+          0,
+          2155587
+        ],
+        "radio/audio/mane-six-theme.m4a": [
+          2155587,
+          2506366
+        ],
+        "radio/audio/mane-six-winter.m4a": [
+          4661953,
+          3901537
+        ],
+        "renderer/appearance/media/editions/mane-six-eyes.webp": [
+          8563490,
+          208462
+        ],
+        "renderer/appearance/media/editions/mane-six-hero.webp": [
+          8771952,
+          234576
+        ],
+        "renderer/appearance/media/sounds/mane-six-cue.wav": [
+          9006528,
+          610422
+        ],
+        "renderer/appearance/themes/mane-six.css": [
+          9616950,
+          5389
+        ]
+      },
+      "preview": {
+        "image": "mane-six-bb12d2142e2f832000c33f1bfa89ea13651962fe466d70dff7df62f95b9c1155.webp",
+        "audio": "mane-six-8d096aed33294a4ea5339ce0f8edf3bb4862ae6139ee9959a22579eed92ea2d2.wav"
+      },
+      "hero": "mane-six-hero.webp",
+      "cue": "mane-six-cue.wav",
+      "tracks": [
+        {
+          "id": "mane-six-theme",
+          "file": "mane-six-theme.m4a",
+          "title": "Friendship Is Magic · Theme Song",
+          "artist": "My Little Pony",
+          "seconds": 155
+        },
+        {
+          "id": "mane-six-aria",
+          "file": "mane-six-aria.m4a",
+          "title": "This Day Aria",
+          "artist": "My Little Pony",
+          "seconds": 133
+        },
+        {
+          "id": "mane-six-winter",
+          "file": "mane-six-winter.m4a",
+          "title": "Winter Wrap Up",
+          "artist": "My Little Pony",
+          "seconds": 241
+        }
+      ]
     }
   ]
 }
