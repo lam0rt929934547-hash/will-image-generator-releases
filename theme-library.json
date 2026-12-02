@@ -1246,6 +1246,51 @@
           "seconds": 241
         }
       ]
+    },
+    {
+      "id": "makima",
+      "name": "电锯人 · 玛奇玛",
+      "short": "玛奇玛",
+      "description": "环瞳注视、发梢轻摆。轻点画面，斜切分镜拉近双眼，玛奇玛在重拍上抬手「Bang」。黑白漫画纸面、锯齿控制条与公安档案风面板。",
+      "tone": "light",
+      "base": "#f4f4f4",
+      "accent": "#171717",
+      "tag": "themes-makima-1",
+      "file": "Will-Theme-makima.willtheme",
+      "bytes": 2984114,
+      "sha256": "2a6c097c98eff5b1ec7f3f7d31980cf55b6758af5bd27b1336a886db025b86e6",
+      "entries": {
+        "renderer/appearance/media/editions/makima-bang.webp": [
+          0,
+          202598
+        ],
+        "renderer/appearance/media/editions/makima-eyes.webp": [
+          202598,
+          30432
+        ],
+        "renderer/appearance/media/editions/makima-hero.webp": [
+          233030,
+          197302
+        ],
+        "renderer/appearance/media/editions/makima-watch.webp": [
+          430332,
+          1928630
+        ],
+        "renderer/appearance/media/sounds/makima-cue.wav": [
+          2358962,
+          610388
+        ],
+        "renderer/appearance/themes/makima.css": [
+          2969350,
+          14764
+        ]
+      },
+      "preview": {
+        "image": "makima-ae064eefa872ad185287acdb6608b1ea117b3e44a1ced6e6f75496b6c36e146d.webp",
+        "audio": "makima-a50a904c7717af467aa1883ebbfe89badac77786e1d20f47d02c4ec7a72ce6e0.wav"
+      },
+      "hero": "makima-hero.webp",
+      "cue": "makima-cue.wav"
     }
   ]
 }
