@@ -1291,6 +1291,776 @@
       },
       "hero": "makima-hero.webp",
       "cue": "makima-cue.wav"
+    },
+    {
+      "id": "gojo",
+      "name": "咒术回战 · 五条悟",
+      "short": "五条悟",
+      "description": "取五条悟对伏黑甚尔觉醒后的原画面。六眼近景、苍赫合流、指尖虚式「茈」分三拍衔接。 电台收录《无量的间拍》《六眼回声》。",
+      "tone": "dark",
+      "base": "#10131e",
+      "accent": "#94e5ff",
+      "tag": "themes-character-cinema",
+      "file": "Will-Theme-gojo.willtheme",
+      "bytes": 3492955,
+      "sha256": "e322085361ff30b4e01b7b68527e25304828be94d9cfa12b8e3cca46091b0bdc",
+      "entries": {
+        "radio/audio/gojo-radio1.ogg": [
+          0,
+          610435
+        ],
+        "radio/audio/gojo-radio2.ogg": [
+          610435,
+          720182
+        ],
+        "renderer/appearance/media/editions/gojo-action.webp": [
+          1330617,
+          57610
+        ],
+        "renderer/appearance/media/editions/gojo-detail.webp": [
+          1388227,
+          21464
+        ],
+        "renderer/appearance/media/editions/gojo-hero.webp": [
+          1409691,
+          40424
+        ],
+        "renderer/appearance/media/editions/gojo-idle.webp": [
+          1450115,
+          903864
+        ],
+        "renderer/appearance/media/editions/gojo-mark.webp": [
+          2353979,
+          2296
+        ],
+        "renderer/appearance/media/editions/gojo-reel.webp": [
+          2356275,
+          1057970
+        ],
+        "renderer/appearance/media/sounds/gojo-cue.ogg": [
+          3414245,
+          67763
+        ],
+        "renderer/appearance/themes/gojo.css": [
+          3482008,
+          10947
+        ]
+      },
+      "preview": {
+        "image": "gojo-572cfa678ae86e719ff9609f323c28f642f6e935d05e2894b834f289e09e8a2e.webp",
+        "audio": "gojo-2ad167c266191b970f52a75bb7d260fb085be44217a709cb0e0e554e9460913c.ogg"
+      },
+      "hero": "gojo-hero.webp",
+      "cue": "gojo-cue.ogg",
+      "tracks": [
+        {
+          "id": "gojo-radio1",
+          "file": "gojo-radio1.ogg",
+          "title": "无量的间拍",
+          "artist": "Will Theme Radio",
+          "seconds": 60
+        },
+        {
+          "id": "gojo-radio2",
+          "file": "gojo-radio2.ogg",
+          "title": "六眼回声",
+          "artist": "Will Theme Radio",
+          "seconds": 54
+        }
+      ]
+    },
+    {
+      "id": "saitama",
+      "name": "一拳超人 · 埼玉",
+      "short": "埼玉",
+      "description": "借鉴波罗斯战结尾。出拳前短暂收声，拳到之后，云层才沿水平线分开。 专属电台收录《特卖日回程》《一拳落在第四拍》。",
+      "tone": "light",
+      "base": "#f1e5cd",
+      "accent": "#a22320",
+      "tag": "themes-character-cinema",
+      "file": "Will-Theme-saitama.willtheme",
+      "bytes": 3143437,
+      "sha256": "0aee0d13997bfb3fdaed421b788819c3a264d09e9b973ee85f6e810c01c8bdda",
+      "entries": {
+        "radio/audio/saitama-radio1.ogg": [
+          0,
+          734940
+        ],
+        "radio/audio/saitama-radio2.ogg": [
+          734940,
+          674086
+        ],
+        "renderer/appearance/media/editions/saitama-action.webp": [
+          1409026,
+          211886
+        ],
+        "renderer/appearance/media/editions/saitama-detail.webp": [
+          1620912,
+          12220
+        ],
+        "renderer/appearance/media/editions/saitama-effect.webp": [
+          1633132,
+          38102
+        ],
+        "renderer/appearance/media/editions/saitama-hero.webp": [
+          1671234,
+          93868
+        ],
+        "renderer/appearance/media/editions/saitama-idle.webp": [
+          1765102,
+          1299094
+        ],
+        "renderer/appearance/media/editions/saitama-mark.webp": [
+          3064196,
+          2232
+        ],
+        "renderer/appearance/media/sounds/saitama-cue.ogg": [
+          3066428,
+          63663
+        ],
+        "renderer/appearance/themes/saitama.css": [
+          3130091,
+          13346
+        ]
+      },
+      "preview": {
+        "image": "saitama-f32ea425d0da657eeab8fe6bcc8c30dbc385455428bafaa19e3e7d5653616af9.webp",
+        "audio": "saitama-671471db649ba009ea82943c8a3d4675c2f0eca89ef009c7935ebdd42f61bfe6.ogg"
+      },
+      "hero": "saitama-hero.webp",
+      "cue": "saitama-cue.ogg",
+      "tracks": [
+        {
+          "id": "saitama-radio1",
+          "file": "saitama-radio1.ogg",
+          "title": "特卖日回程",
+          "artist": "Will Theme Radio",
+          "seconds": 64
+        },
+        {
+          "id": "saitama-radio2",
+          "file": "saitama-radio2.ogg",
+          "title": "一拳落在第四拍",
+          "artist": "Will Theme Radio",
+          "seconds": 50
+        }
+      ]
+    },
+    {
+      "id": "soul-zero",
+      "name": "影之刃零 · 魂",
+      "short": "魂",
+      "description": "从斗笠下魂的眼神，切入红线悬傀与七星剑阵；钢刃交错时重拍落下。 电台收录《雨落刀背》《七线悬丝》。",
+      "tone": "dark",
+      "base": "#121616",
+      "accent": "#d7c9a7",
+      "tag": "themes-character-cinema",
+      "file": "Will-Theme-soul-zero.willtheme",
+      "bytes": 4319577,
+      "sha256": "3fe5d3dd86d7e209ced62d98c0b760da4ab0a7ade58e3194eb96f93d2f4589fb",
+      "entries": {
+        "radio/audio/soul-zero-radio1.ogg": [
+          0,
+          810960
+        ],
+        "radio/audio/soul-zero-radio2.ogg": [
+          810960,
+          821744
+        ],
+        "renderer/appearance/media/editions/soul-zero-action.webp": [
+          1632704,
+          56420
+        ],
+        "renderer/appearance/media/editions/soul-zero-detail.webp": [
+          1689124,
+          28460
+        ],
+        "renderer/appearance/media/editions/soul-zero-hero.webp": [
+          1717584,
+          88824
+        ],
+        "renderer/appearance/media/editions/soul-zero-idle.webp": [
+          1806408,
+          1613800
+        ],
+        "renderer/appearance/media/editions/soul-zero-mark.webp": [
+          3420208,
+          1364
+        ],
+        "renderer/appearance/media/editions/soul-zero-reel.webp": [
+          3421572,
+          811832
+        ],
+        "renderer/appearance/media/sounds/soul-zero-cue.ogg": [
+          4233404,
+          74756
+        ],
+        "renderer/appearance/themes/soul-zero.css": [
+          4308160,
+          11417
+        ]
+      },
+      "preview": {
+        "image": "soul-zero-003bc3413353f159fe806dfab04b85a91c30e655020642ed74a84cb1387ff8d5.webp",
+        "audio": "soul-zero-c6e013ec47b1b3d7eb3bbb01e170c042569b27525924e6aaa49a051b475836bd.ogg"
+      },
+      "hero": "soul-zero-hero.webp",
+      "cue": "soul-zero-cue.ogg",
+      "tracks": [
+        {
+          "id": "soul-zero-radio1",
+          "file": "soul-zero-radio1.ogg",
+          "title": "雨落刀背",
+          "artist": "Will Theme Radio",
+          "seconds": 93
+        },
+        {
+          "id": "soul-zero-radio2",
+          "file": "soul-zero-radio2.ogg",
+          "title": "七线悬丝",
+          "artist": "Will Theme Radio",
+          "seconds": 58
+        }
+      ]
+    },
+    {
+      "id": "gta-vi",
+      "name": "GTA VI · 杰森和露西娅",
+      "short": "杰森和露西娅",
+      "description": "以落日双人特写起画，点击接回预告片旅馆内的「Trust?」「Trust.」和紧接的双人破门。 电台收录《汽车旅馆的黄昏》《跨海桥夜车》。",
+      "tone": "dark",
+      "base": "#211828",
+      "accent": "#ffada1",
+      "tag": "themes-character-cinema",
+      "file": "Will-Theme-gta-vi.willtheme",
+      "bytes": 5701297,
+      "sha256": "fd81a7b17953cbb6ddf6fd08d6fde808ff3e44b6daf12256b65cea2f2a9e6bb1",
+      "entries": {
+        "radio/audio/gta-vi-radio1.ogg": [
+          0,
+          661688
+        ],
+        "radio/audio/gta-vi-radio2.ogg": [
+          661688,
+          691438
+        ],
+        "renderer/appearance/media/editions/gta-vi-action.webp": [
+          1353126,
+          66708
+        ],
+        "renderer/appearance/media/editions/gta-vi-detail.webp": [
+          1419834,
+          41066
+        ],
+        "renderer/appearance/media/editions/gta-vi-hero.webp": [
+          1460900,
+          122558
+        ],
+        "renderer/appearance/media/editions/gta-vi-idle.webp": [
+          1583458,
+          3199600
+        ],
+        "renderer/appearance/media/editions/gta-vi-mark.webp": [
+          4783058,
+          1034
+        ],
+        "renderer/appearance/media/editions/gta-vi-reel.webp": [
+          4784092,
+          840122
+        ],
+        "renderer/appearance/media/sounds/gta-vi-cue.ogg": [
+          5624214,
+          65926
+        ],
+        "renderer/appearance/themes/gta-vi.css": [
+          5690140,
+          11157
+        ]
+      },
+      "preview": {
+        "image": "gta-vi-db9fbfead76ecffa2508d2a9482ef224be7f8cef1b8e4e112da81ec86c148776.webp",
+        "audio": "gta-vi-fc7d3588e689479e77fc73a55a165798afd61151047dfcadbc4d6f82e3546787.ogg"
+      },
+      "hero": "gta-vi-hero.webp",
+      "cue": "gta-vi-cue.ogg",
+      "tracks": [
+        {
+          "id": "gta-vi-radio1",
+          "file": "gta-vi-radio1.ogg",
+          "title": "汽车旅馆的黄昏",
+          "artist": "Will Theme Radio",
+          "seconds": 70
+        },
+        {
+          "id": "gta-vi-radio2",
+          "file": "gta-vi-radio2.ogg",
+          "title": "跨海桥夜车",
+          "artist": "Will Theme Radio",
+          "seconds": 65
+        }
+      ]
+    },
+    {
+      "id": "zhenhuan",
+      "name": "甄嬛传 · 甄嬛",
+      "short": "甄嬛",
+      "description": "孙俪饰演的甄嬛先垂眸静立，点击接入宫宴中的惊鸿舞。长袖上扬时入笛，回身时落板。 电台收录《倚梅听雪》《一袖惊鸿》。",
+      "tone": "light",
+      "base": "#efe9dd",
+      "accent": "#863e50",
+      "tag": "themes-character-cinema",
+      "file": "Will-Theme-zhenhuan.willtheme",
+      "bytes": 4060678,
+      "sha256": "c0c02d83b072b67bbeaba506797072f2b8a2d70e016c880b3e939fd818123516",
+      "entries": {
+        "radio/audio/zhenhuan-radio1.ogg": [
+          0,
+          643621
+        ],
+        "radio/audio/zhenhuan-radio2.ogg": [
+          643621,
+          650521
+        ],
+        "renderer/appearance/media/editions/zhenhuan-action.webp": [
+          1294142,
+          91994
+        ],
+        "renderer/appearance/media/editions/zhenhuan-detail.webp": [
+          1386136,
+          29332
+        ],
+        "renderer/appearance/media/editions/zhenhuan-hero.webp": [
+          1415468,
+          46962
+        ],
+        "renderer/appearance/media/editions/zhenhuan-idle.webp": [
+          1462430,
+          1157506
+        ],
+        "renderer/appearance/media/editions/zhenhuan-mark.webp": [
+          2619936,
+          1906
+        ],
+        "renderer/appearance/media/editions/zhenhuan-reel.webp": [
+          2621842,
+          1367914
+        ],
+        "renderer/appearance/media/sounds/zhenhuan-cue.ogg": [
+          3989756,
+          59480
+        ],
+        "renderer/appearance/themes/zhenhuan.css": [
+          4049236,
+          11442
+        ]
+      },
+      "preview": {
+        "image": "zhenhuan-50e4cee98ffb70fcf8078ab5eeede245ee9e5601d1361686ad1de7fd267ce3ab.webp",
+        "audio": "zhenhuan-c04c8493aafb038d09a74886bf7d786290e061677c7016aeeb2ba9b6c3a25700.ogg"
+      },
+      "hero": "zhenhuan-hero.webp",
+      "cue": "zhenhuan-cue.ogg",
+      "tracks": [
+        {
+          "id": "zhenhuan-radio1",
+          "file": "zhenhuan-radio1.ogg",
+          "title": "倚梅听雪",
+          "artist": "Will Theme Radio",
+          "seconds": 75
+        },
+        {
+          "id": "zhenhuan-radio2",
+          "file": "zhenhuan-radio2.ogg",
+          "title": "一袖惊鸿",
+          "artist": "Will Theme Radio",
+          "seconds": 64
+        }
+      ]
+    },
+    {
+      "id": "daenerys",
+      "name": "权力的游戏 · 龙妈",
+      "short": "龙妈",
+      "description": "阿斯塔波的令杖、丹妮莉丝回望和身后龙焰，配以低鼓、吸气与火声。 电台收录《无垢者之城》《龙焰过铜门》。",
+      "tone": "dark",
+      "base": "#1c1c1d",
+      "accent": "#e8c37e",
+      "tag": "themes-character-cinema",
+      "file": "Will-Theme-daenerys.willtheme",
+      "bytes": 3386139,
+      "sha256": "f3cae66438f02fc15ba1e5cbdc8c7f04ef9e195131dc6fc67e2dac42c08aad80",
+      "entries": {
+        "radio/audio/daenerys-radio1.ogg": [
+          0,
+          757286
+        ],
+        "radio/audio/daenerys-radio2.ogg": [
+          757286,
+          631731
+        ],
+        "renderer/appearance/media/editions/daenerys-action.webp": [
+          1389017,
+          42652
+        ],
+        "renderer/appearance/media/editions/daenerys-detail.webp": [
+          1431669,
+          13954
+        ],
+        "renderer/appearance/media/editions/daenerys-hero.webp": [
+          1445623,
+          50052
+        ],
+        "renderer/appearance/media/editions/daenerys-idle.webp": [
+          1495675,
+          1005540
+        ],
+        "renderer/appearance/media/editions/daenerys-mark.webp": [
+          2501215,
+          1322
+        ],
+        "renderer/appearance/media/editions/daenerys-reel.webp": [
+          2502537,
+          814632
+        ],
+        "renderer/appearance/media/sounds/daenerys-cue.ogg": [
+          3317169,
+          57706
+        ],
+        "renderer/appearance/themes/daenerys.css": [
+          3374875,
+          11264
+        ]
+      },
+      "preview": {
+        "image": "daenerys-44a4facfc735e0a9add1342e53f772617ea13fd0e5f46a39c2e7adedaac7dbe9.webp",
+        "audio": "daenerys-bcd9fe2c5311fcca0464997d6490e87262a2505787b0b310f2e7709da5d3a6b7.ogg"
+      },
+      "hero": "daenerys-hero.webp",
+      "cue": "daenerys-cue.ogg",
+      "tracks": [
+        {
+          "id": "daenerys-radio1",
+          "file": "daenerys-radio1.ogg",
+          "title": "无垢者之城",
+          "artist": "Will Theme Radio",
+          "seconds": 73
+        },
+        {
+          "id": "daenerys-radio2",
+          "file": "daenerys-radio2.ogg",
+          "title": "龙焰过铜门",
+          "artist": "Will Theme Radio",
+          "seconds": 54
+        }
+      ]
+    },
+    {
+      "id": "harry",
+      "name": "哈利波特 · 哈利",
+      "short": "哈利",
+      "description": "黑湖边的哈利抬眼，随后举杖念出呼神护卫；白银色的守护神光波越过湖面。 电台收录《天文塔夜课》《黑湖银光》。",
+      "tone": "dark",
+      "base": "#14202b",
+      "accent": "#b0dde9",
+      "tag": "themes-character-cinema",
+      "file": "Will-Theme-harry.willtheme",
+      "bytes": 3134156,
+      "sha256": "ded32a282eb22b0476f38aca59797bd4961287efe4f01eb061d6b903503ad476",
+      "entries": {
+        "radio/audio/harry-radio1.ogg": [
+          0,
+          684094
+        ],
+        "radio/audio/harry-radio2.ogg": [
+          684094,
+          680521
+        ],
+        "renderer/appearance/media/editions/harry-action.webp": [
+          1364615,
+          46844
+        ],
+        "renderer/appearance/media/editions/harry-detail.webp": [
+          1411459,
+          9066
+        ],
+        "renderer/appearance/media/editions/harry-hero.webp": [
+          1420525,
+          26024
+        ],
+        "renderer/appearance/media/editions/harry-idle.webp": [
+          1446549,
+          621230
+        ],
+        "renderer/appearance/media/editions/harry-mark.webp": [
+          2067779,
+          1332
+        ],
+        "renderer/appearance/media/editions/harry-reel.webp": [
+          2069111,
+          994390
+        ],
+        "renderer/appearance/media/sounds/harry-cue.ogg": [
+          3063501,
+          59643
+        ],
+        "renderer/appearance/themes/harry.css": [
+          3123144,
+          11012
+        ]
+      },
+      "preview": {
+        "image": "harry-0940ef27ccf1eeba9d5e3775fa73b722593010f7e5d88dfe5e611d972a89c352.webp",
+        "audio": "harry-45b923623dfc16055b5a35822d04aaa8d6626910d7fb827a2968bbeead9f0646.ogg"
+      },
+      "hero": "harry-hero.webp",
+      "cue": "harry-cue.ogg",
+      "tracks": [
+        {
+          "id": "harry-radio1",
+          "file": "harry-radio1.ogg",
+          "title": "天文塔夜课",
+          "artist": "Will Theme Radio",
+          "seconds": 66
+        },
+        {
+          "id": "harry-radio2",
+          "file": "harry-radio2.ogg",
+          "title": "黑湖银光",
+          "artist": "Will Theme Radio",
+          "seconds": 53
+        }
+      ]
+    },
+    {
+      "id": "genji",
+      "name": "守望先锋 · 源氏",
+      "short": "源氏",
+      "description": "取花村《双龙》中的转头近景，点击后接目镜、拔刀和绿色神龙迎上蓝龙的原场景。 电台收录《花村月下》《龙刃回鞘》。",
+      "tone": "dark",
+      "base": "#142125",
+      "accent": "#b1f56c",
+      "tag": "themes-character-cinema",
+      "file": "Will-Theme-genji.willtheme",
+      "bytes": 3769903,
+      "sha256": "99da00b2ce26e5841d710ddb43eeeab5eebb5732778146502a18f781a30d1ea2",
+      "entries": {
+        "radio/audio/genji-radio1.ogg": [
+          0,
+          888012
+        ],
+        "radio/audio/genji-radio2.ogg": [
+          888012,
+          787115
+        ],
+        "renderer/appearance/media/editions/genji-action.webp": [
+          1675127,
+          68938
+        ],
+        "renderer/appearance/media/editions/genji-detail.webp": [
+          1744065,
+          11646
+        ],
+        "renderer/appearance/media/editions/genji-hero.webp": [
+          1755711,
+          36842
+        ],
+        "renderer/appearance/media/editions/genji-idle.webp": [
+          1792553,
+          873566
+        ],
+        "renderer/appearance/media/editions/genji-mark.webp": [
+          2666119,
+          1456
+        ],
+        "renderer/appearance/media/editions/genji-reel.webp": [
+          2667575,
+          1024226
+        ],
+        "renderer/appearance/media/sounds/genji-cue.ogg": [
+          3691801,
+          66864
+        ],
+        "renderer/appearance/themes/genji.css": [
+          3758665,
+          11238
+        ]
+      },
+      "preview": {
+        "image": "genji-8008368046ec30bb61c8e87aa13d65bd614190489dca7ee46d0ff1e35e0b1eb9.webp",
+        "audio": "genji-86252467d62e12cb53b13047112f6a8ef332e148210360021c62904594128704.ogg"
+      },
+      "hero": "genji-hero.webp",
+      "cue": "genji-cue.ogg",
+      "tracks": [
+        {
+          "id": "genji-radio1",
+          "file": "genji-radio1.ogg",
+          "title": "花村月下",
+          "artist": "Will Theme Radio",
+          "seconds": 68
+        },
+        {
+          "id": "genji-radio2",
+          "file": "genji-radio2.ogg",
+          "title": "龙刃回鞘",
+          "artist": "Will Theme Radio",
+          "seconds": 53
+        }
+      ]
+    },
+    {
+      "id": "pikachu",
+      "name": "宝可梦 · 皮卡丘",
+      "short": "皮卡丘",
+      "description": "取关都初代动画。大木研究所中初见时的眨眼，与雷雨里跃过小智、保护他的放电动作呼应。 电台收录《真新镇的草坡》《雷雨中的约定》。",
+      "tone": "light",
+      "base": "#f7efd9",
+      "accent": "#a33832",
+      "tag": "themes-character-cinema",
+      "file": "Will-Theme-pikachu.willtheme",
+      "bytes": 3131315,
+      "sha256": "43a79aaa8920cf0506b88232807edec7f227582828cfdeadf488d3a95b72746b",
+      "entries": {
+        "radio/audio/pikachu-radio1.ogg": [
+          0,
+          624686
+        ],
+        "radio/audio/pikachu-radio2.ogg": [
+          624686,
+          702062
+        ],
+        "renderer/appearance/media/editions/pikachu-action.webp": [
+          1326748,
+          61848
+        ],
+        "renderer/appearance/media/editions/pikachu-detail.webp": [
+          1388596,
+          8924
+        ],
+        "renderer/appearance/media/editions/pikachu-hero.webp": [
+          1397520,
+          32790
+        ],
+        "renderer/appearance/media/editions/pikachu-idle.webp": [
+          1430310,
+          699334
+        ],
+        "renderer/appearance/media/editions/pikachu-mark.webp": [
+          2129644,
+          1836
+        ],
+        "renderer/appearance/media/editions/pikachu-reel.webp": [
+          2131480,
+          918094
+        ],
+        "renderer/appearance/media/sounds/pikachu-cue.ogg": [
+          3049574,
+          70457
+        ],
+        "renderer/appearance/themes/pikachu.css": [
+          3120031,
+          11284
+        ]
+      },
+      "preview": {
+        "image": "pikachu-9cb5f6a734411fe3a70187233970beb9993bced8f45a5d819bb5bc2d4e3d8fd6.webp",
+        "audio": "pikachu-f1726cea4d283a4e6bd8a7eb59b8a34e8680c3fb92752c8cc29c055c8d0aaf36.ogg"
+      },
+      "hero": "pikachu-hero.webp",
+      "cue": "pikachu-cue.ogg",
+      "tracks": [
+        {
+          "id": "pikachu-radio1",
+          "file": "pikachu-radio1.ogg",
+          "title": "真新镇的草坡",
+          "artist": "Will Theme Radio",
+          "seconds": 62
+        },
+        {
+          "id": "pikachu-radio2",
+          "file": "pikachu-radio2.ogg",
+          "title": "雷雨中的约定",
+          "artist": "Will Theme Radio",
+          "seconds": 51
+        }
+      ]
+    },
+    {
+      "id": "batman",
+      "name": "DC · 蝙蝠侠（扎克·施奈德电影版）",
+      "short": "蝙蝠侠",
+      "description": "本·阿弗莱克的短耳战衣与雨夜重装亮眼特写交替，蝙蝠灯照亮对峙。 电台收录《布鲁斯的地下车库》《装甲雨夜》。",
+      "tone": "dark",
+      "base": "#151a1c",
+      "accent": "#bfdbdc",
+      "tag": "themes-character-cinema",
+      "file": "Will-Theme-batman.willtheme",
+      "bytes": 3193779,
+      "sha256": "3ad1127812c1bc6fb2606615ac4638a904a4e1d9956c16d4039a3b6533241576",
+      "entries": {
+        "radio/audio/batman-radio1.ogg": [
+          0,
+          586973
+        ],
+        "radio/audio/batman-radio2.ogg": [
+          586973,
+          796829
+        ],
+        "renderer/appearance/media/editions/batman-action.webp": [
+          1383802,
+          86822
+        ],
+        "renderer/appearance/media/editions/batman-detail.webp": [
+          1470624,
+          8774
+        ],
+        "renderer/appearance/media/editions/batman-hero.webp": [
+          1479398,
+          27470
+        ],
+        "renderer/appearance/media/editions/batman-idle.webp": [
+          1506868,
+          678584
+        ],
+        "renderer/appearance/media/editions/batman-mark.webp": [
+          2185452,
+          1038
+        ],
+        "renderer/appearance/media/editions/batman-reel.webp": [
+          2186490,
+          937332
+        ],
+        "renderer/appearance/media/sounds/batman-cue.ogg": [
+          3123822,
+          58634
+        ],
+        "renderer/appearance/themes/batman.css": [
+          3182456,
+          11323
+        ]
+      },
+      "preview": {
+        "image": "batman-ea745256eb9e6d509003032b0253ef3fc3e2c275a806ac284a0669872e562c82.webp",
+        "audio": "batman-6cda592176b1ffa7500616ae067d0ca51711c4e0c3086e4847729c8ad672f505.ogg"
+      },
+      "hero": "batman-hero.webp",
+      "cue": "batman-cue.ogg",
+      "tracks": [
+        {
+          "id": "batman-radio1",
+          "file": "batman-radio1.ogg",
+          "title": "布鲁斯的地下车库",
+          "artist": "Will Theme Radio",
+          "seconds": 94
+        },
+        {
+          "id": "batman-radio2",
+          "file": "batman-radio2.ogg",
+          "title": "装甲雨夜",
+          "artist": "Will Theme Radio",
+          "seconds": 69
+        }
+      ]
     }
   ]
 }
