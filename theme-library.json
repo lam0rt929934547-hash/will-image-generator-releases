@@ -966,14 +966,14 @@
       "id": "ironman",
       "name": "漫威 · 钢铁侠",
       "short": "钢铁侠",
-      "description": "托尼在马里布工作室首次试穿 Mark 42，单膝落地。金红装甲缓缓起伏，点击听他的经典宣言。",
+      "description": "托尼在马里布工作室试穿 Mark 42，单膝落地。点击切到《复仇者联盟4》响指前的一刻，听他亲口说出“And I… am… Iron Man.”",
       "tone": "dark",
       "base": "#1a1717",
       "accent": "#e9b666",
-      "tag": "themes-ironman-1",
+      "tag": "themes-ironman-2",
       "file": "Will-Theme-ironman.willtheme",
-      "bytes": 11439020,
-      "sha256": "2acea05b33cc2d4be4683ec11b33f43cc4e1fdcb3459697695f315a346264027",
+      "bytes": 13373149,
+      "sha256": "7f725e04bc51dcefbb5ea6950b9c092da3d1715abbb6e6d7584d3deabaac6ad7",
       "entries": {
         "radio/audio/ironman-dig.m4a": [
           0,
@@ -987,22 +987,26 @@
           5691851,
           5380580
         ],
-        "renderer/appearance/media/editions/ironman-hero.webp": [
+        "renderer/appearance/media/editions/ironman-endgame.webp": [
           11072431,
+          277686
+        ],
+        "renderer/appearance/media/editions/ironman-hero.webp": [
+          11350117,
           99164
         ],
         "renderer/appearance/media/sounds/ironman-cue.wav": [
-          11171595,
-          262914
+          11449281,
+          1918158
         ],
         "renderer/appearance/themes/ironman.css": [
-          11434509,
-          4511
+          13367439,
+          5710
         ]
       },
       "preview": {
         "image": "ironman-0deb1affeb7a6e8ae433b97bd82b1652ec70e7d16dd640cdbc7f7272da7f435e.webp",
-        "audio": "ironman-bee315f12973e26872cfe54898ce02279a655fdf64caa4981fe7117cfebe9a62.wav"
+        "audio": "ironman-8084dc3bf9e82627585d66a5a8a79511e482237dff41c8cba8d498dee7c30f5d.wav"
       },
       "hero": "ironman-hero.webp",
       "cue": "ironman-cue.wav",
