@@ -1296,14 +1296,14 @@
       "id": "gojo",
       "name": "咒术回战 · 五条悟",
       "short": "五条悟",
-      "description": "白发随风轻动，肩领随呼吸起伏。点击摘下眼罩，展开「无量空处」。保留第 7 话日语原声和三首电台曲目。",
+      "description": "眼罩掠过，苍蓝光环打开。画面停在第 221 话那句「会赢的」和五条悟的笑容上。保留日语原声与三首电台曲。",
       "tone": "dark",
       "base": "#10182a",
       "accent": "#a1dcff",
-      "tag": "themes-full120-20261203",
+      "tag": "themes-still-reveals-20261203",
       "file": "Will-Theme-gojo.willtheme",
-      "bytes": 18515697,
-      "sha256": "867ef58c8443a2063c80eb1f4dba6eb1f90ca16caa3b4cde38fe3efb01ee10b3",
+      "bytes": 16392049,
+      "sha256": "b9ba231075b93b159718e1e5fb1cfbd88832602c88dc265656311a91fc4e5718",
       "entries": {
         "radio/audio/gojo-hollow-purple.ogg": [
           0,
@@ -1325,25 +1325,25 @@
           11613755,
           80282
         ],
-        "renderer/appearance/media/editions/gojo-domain.webp": [
-          11694037,
-          2328766
-        ],
         "renderer/appearance/media/sounds/gojo-domain.wav": [
-          14022803,
+          11694037,
           1761358
         ],
-        "renderer/appearance/themes/gojo.css": [
-          15784161,
-          18164
-        ],
         "renderer/appearance/media/editions/gojo-portrait.webp": [
-          15802325,
+          13455395,
           43746
         ],
         "renderer/appearance/media/editions/gojo-living.webp": [
-          15846071,
+          13499141,
           2669626
+        ],
+        "renderer/appearance/media/editions/gojo-victory.jpg": [
+          16168767,
+          211345
+        ],
+        "renderer/appearance/themes/gojo.css": [
+          16380112,
+          11937
         ]
       },
       "preview": {
@@ -1472,14 +1472,14 @@
       "id": "soul-zero",
       "name": "影之刃零 · 魂",
       "short": "魂",
-      "description": "斗笠下的银发与护领微动。点击听魔渊中文原声，双刃收势。电台收录古琴与尺八合奏、战斗配乐及《心湖》。",
+      "description": "两道朱红残光划过墨色，画面停在斗笠下的魂。保留中文原声与三首游戏原声。",
       "tone": "dark",
       "base": "#121616",
       "accent": "#d7c9a7",
-      "tag": "themes-soul-zero-20261203",
+      "tag": "themes-still-reveals-20261203",
       "file": "Will-Theme-soul-zero.willtheme",
-      "bytes": 25520737,
-      "sha256": "08e741a3af06ad2a2be88779fb859c3789ce3f4863014b846354fe619e4ddf19",
+      "bytes": 20910364,
+      "sha256": "5b9c3ffbf57a12895afe6d29d504c49daa87d4677492db1a7e4ec782becf193e",
       "entries": {
         "renderer/appearance/media/editions/soul-zero-detail.webp": [
           0,
@@ -1493,37 +1493,37 @@
           141648,
           1364
         ],
-        "renderer/appearance/themes/soul-zero.css": [
-          143012,
-          21114
-        ],
         "renderer/appearance/media/sounds/soul-zero-blade.wav": [
-          164126,
+          143012,
           2046318
         ],
-        "renderer/appearance/media/editions/soul-zero-blade.webp": [
-          2210444,
-          5090794
-        ],
         "renderer/appearance/media/editions/soul-zero-portrait.webp": [
-          7301238,
+          2189330,
           26628
         ],
         "renderer/appearance/media/editions/soul-zero-living.webp": [
-          7327866,
+          2215958,
           1248360
         ],
         "radio/audio/soul-zero-moon.ogg": [
-          8576226,
+          3464318,
           4464358
         ],
         "radio/audio/soul-zero-blaze.ogg": [
-          13040584,
+          7928676,
           6967373
         ],
         "radio/audio/soul-zero-heart.ogg": [
-          20007957,
+          14896049,
           5512780
+        ],
+        "renderer/appearance/media/editions/soul-zero-crimson.webp": [
+          20408829,
+          488828
+        ],
+        "renderer/appearance/themes/soul-zero.css": [
+          20897657,
+          12707
         ]
       },
       "preview": {
@@ -1560,14 +1560,14 @@
       "id": "gta-vi",
       "name": "GTA VI · 杰森和露西娅",
       "short": "杰森和露西娅",
-      "description": "杰森与露西娅倚在老车旁，棕榈叶轻摆。点击播放「Trust」原声片段。电台从两首预告片原曲切到罪城 Flash FM 的《Out of Touch》。",
+      "description": "霓虹街头切到逆光店门。玻璃门向两侧弹开，定格在露西娅和杰森一起闯入的瞬间。保留「Trust」原声和三首电台曲。",
       "tone": "dark",
       "base": "#201b35",
       "accent": "#7ee9dc",
-      "tag": "themes-gta-vi-20261203",
+      "tag": "themes-still-reveals-20261203",
       "file": "Will-Theme-gta-vi.willtheme",
-      "bytes": 27533741,
-      "sha256": "4e0274d1e4a7cd1cd1e227c560864de4cf7cc0cc3f042fd833e6674855d5d06f",
+      "bytes": 22842825,
+      "sha256": "56de814f393247b7bf14920f2db7f69eefdaf1bbbdc48f052b812ea862cb909f",
       "entries": {
         "renderer/appearance/media/editions/gta-vi-mark.webp": [
           0,
@@ -1581,29 +1581,33 @@
           815136,
           4265272
         ],
-        "renderer/appearance/media/editions/gta-vi-trust.webp": [
-          5080408,
-          5004630
-        ],
         "renderer/appearance/media/sounds/gta-vi-trust.wav": [
-          10085038,
+          5080408,
           1464198
         ],
-        "renderer/appearance/themes/gta-vi.css": [
-          11549236,
-          19120
-        ],
         "radio/audio/gta-vi-long-road.ogg": [
-          11568356,
+          6544606,
           5107917
         ],
         "radio/audio/gta-vi-hot-together.ogg": [
-          16676273,
+          11652523,
           5497125
         ],
         "radio/audio/gta-vi-out-of-touch.ogg": [
-          22173398,
+          17149648,
           5360343
+        ],
+        "renderer/appearance/media/editions/gta-vi-entrance.jpg": [
+          22509991,
+          218241
+        ],
+        "renderer/appearance/media/editions/gta-vi-glass.jpg": [
+          22728232,
+          102293
+        ],
+        "renderer/appearance/themes/gta-vi.css": [
+          22830525,
+          12300
         ]
       },
       "preview": {
@@ -1640,14 +1644,14 @@
       "id": "zhenhuan",
       "name": "甄嬛传 · 甄嬛",
       "short": "甄嬛",
-      "description": "孙俪饰演的甄嬛先垂眸静立，点击接入宫宴中的惊鸿舞。长袖上扬时入笛，回身时落板。 电台收录《倚梅听雪》《一袖惊鸿》。",
+      "description": "惊鸿舞回眸，金羽开宫门。果郡王宣读封号中的姓名，甄嬛以太后之身回应。电台保留《倚梅听雪》《一袖惊鸿》。",
       "tone": "light",
-      "base": "#efe9dd",
-      "accent": "#863e50",
-      "tag": "themes-character-cinema",
+      "base": "#f4e6dd",
+      "accent": "#963356",
+      "tag": "themes-still-reveals-20261203",
       "file": "Will-Theme-zhenhuan.willtheme",
-      "bytes": 4060678,
-      "sha256": "c0c02d83b072b67bbeaba506797072f2b8a2d70e016c880b3e939fd818123516",
+      "bytes": 10199001,
+      "sha256": "6228f74060a695751adbd2d09bfb83e1089d844b25a94a31fa2deab122f29946",
       "entries": {
         "radio/audio/zhenhuan-radio1.ogg": [
           0,
@@ -1657,45 +1661,41 @@
           643621,
           650521
         ],
-        "renderer/appearance/media/editions/zhenhuan-action.webp": [
-          1294142,
-          91994
-        ],
-        "renderer/appearance/media/editions/zhenhuan-detail.webp": [
-          1386136,
-          29332
-        ],
-        "renderer/appearance/media/editions/zhenhuan-hero.webp": [
-          1415468,
-          46962
-        ],
-        "renderer/appearance/media/editions/zhenhuan-idle.webp": [
-          1462430,
-          1157506
-        ],
         "renderer/appearance/media/editions/zhenhuan-mark.webp": [
-          2619936,
+          1294142,
           1906
         ],
-        "renderer/appearance/media/editions/zhenhuan-reel.webp": [
-          2621842,
-          1367914
+        "renderer/appearance/media/editions/zhenhuan-portrait.webp": [
+          1296048,
+          128632
         ],
-        "renderer/appearance/media/sounds/zhenhuan-cue.ogg": [
-          3989756,
-          59480
+        "renderer/appearance/media/editions/zhenhuan-living.webp": [
+          1424680,
+          5298462
+        ],
+        "renderer/appearance/media/editions/zhenhuan-phoenix.webp": [
+          6723142,
+          191892
+        ],
+        "renderer/appearance/media/editions/zhenhuan-wings.webp": [
+          6915034,
+          2510880
+        ],
+        "renderer/appearance/media/sounds/zhenhuan-decree.wav": [
+          9425914,
+          762126
         ],
         "renderer/appearance/themes/zhenhuan.css": [
-          4049236,
-          11442
+          10188040,
+          10961
         ]
       },
       "preview": {
-        "image": "zhenhuan-50e4cee98ffb70fcf8078ab5eeede245ee9e5601d1361686ad1de7fd267ce3ab.webp",
-        "audio": "zhenhuan-c04c8493aafb038d09a74886bf7d786290e061677c7016aeeb2ba9b6c3a25700.ogg"
+        "image": "zhenhuan-e21aba67436659950454013b83173597c201695c409330d5a252f23e738dc84e.webp",
+        "audio": "zhenhuan-48337ccb3f7bd0b92926535dc33b007ddcda7585c1de41df36ed8f419e032573.wav"
       },
-      "hero": "zhenhuan-hero.webp",
-      "cue": "zhenhuan-cue.ogg",
+      "hero": "zhenhuan-portrait.webp",
+      "cue": "zhenhuan-decree.wav",
       "tracks": [
         {
           "id": "zhenhuan-radio1",
