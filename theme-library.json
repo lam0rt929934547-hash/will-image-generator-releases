@@ -1296,76 +1296,75 @@
       "id": "gojo",
       "name": "咒术回战 · 五条悟",
       "short": "五条悟",
-      "description": "取五条悟对伏黑甚尔觉醒后的原画面。六眼近景、苍赫合流、指尖虚式「茈」分三拍衔接。 电台收录《无量的间拍》《六眼回声》。",
+      "description": "五条悟 · 高专制服。点击摘下眼罩，展开无量空处。第 7 话日语原声与三首离线电台曲目。",
       "tone": "dark",
-      "base": "#10131e",
-      "accent": "#94e5ff",
-      "tag": "themes-character-cinema",
+      "base": "#10182a",
+      "accent": "#a1dcff",
+      "tag": "themes-gojo-20261203",
       "file": "Will-Theme-gojo.willtheme",
-      "bytes": 3492955,
-      "sha256": "e322085361ff30b4e01b7b68527e25304828be94d9cfa12b8e3cca46091b0bdc",
+      "bytes": 15800100,
+      "sha256": "e926ab443a6f7f5ddcb578f0130c05b44e813a4e2f81bf3872e9eb8e8c85bbc3",
       "entries": {
-        "radio/audio/gojo-radio1.ogg": [
+        "radio/audio/gojo-hollow-purple.ogg": [
           0,
-          610435
+          2828215
         ],
-        "radio/audio/gojo-radio2.ogg": [
-          610435,
-          720182
+        "radio/audio/gojo-where-our-blue-is.ogg": [
+          2828215,
+          3868354
         ],
-        "renderer/appearance/media/editions/gojo-action.webp": [
-          1330617,
-          57610
-        ],
-        "renderer/appearance/media/editions/gojo-detail.webp": [
-          1388227,
-          21464
-        ],
-        "renderer/appearance/media/editions/gojo-hero.webp": [
-          1409691,
-          40424
-        ],
-        "renderer/appearance/media/editions/gojo-idle.webp": [
-          1450115,
-          903864
+        "radio/audio/gojo-judas.ogg": [
+          6696569,
+          4914890
         ],
         "renderer/appearance/media/editions/gojo-mark.webp": [
-          2353979,
+          11611459,
           2296
         ],
-        "renderer/appearance/media/editions/gojo-reel.webp": [
-          2356275,
-          1057970
+        "renderer/appearance/media/editions/gojo-hero.jpg": [
+          11613755,
+          80282
         ],
-        "renderer/appearance/media/sounds/gojo-cue.ogg": [
-          3414245,
-          67763
+        "renderer/appearance/media/editions/gojo-domain.webp": [
+          11694037,
+          2328766
+        ],
+        "renderer/appearance/media/sounds/gojo-domain.wav": [
+          14022803,
+          1761358
         ],
         "renderer/appearance/themes/gojo.css": [
-          3482008,
-          10947
+          15784161,
+          15939
         ]
       },
       "preview": {
-        "image": "gojo-572cfa678ae86e719ff9609f323c28f642f6e935d05e2894b834f289e09e8a2e.webp",
-        "audio": "gojo-2ad167c266191b970f52a75bb7d260fb085be44217a709cb0e0e554e9460913c.ogg"
+        "image": "gojo-d601db7f95c3349456b77a82182bbe88fcec158401d98e9c0aaa92c54fe89a20.jpg",
+        "audio": "gojo-e0b8ce197c5d28f8c94eaace9029cced8b14c85cd5023d04ebde291d3fcd714f.wav"
       },
-      "hero": "gojo-hero.webp",
-      "cue": "gojo-cue.ogg",
+      "hero": "gojo-hero.jpg",
+      "cue": "gojo-domain.wav",
       "tracks": [
         {
-          "id": "gojo-radio1",
-          "file": "gojo-radio1.ogg",
-          "title": "无量的间拍",
-          "artist": "Will Theme Radio",
-          "seconds": 60
+          "id": "gojo-hollow-purple",
+          "file": "gojo-hollow-purple.ogg",
+          "title": "虚式「茈」",
+          "artist": "桶狭間ありさ",
+          "seconds": 138
         },
         {
-          "id": "gojo-radio2",
-          "file": "gojo-radio2.ogg",
-          "title": "六眼回声",
-          "artist": "Will Theme Radio",
-          "seconds": 54
+          "id": "gojo-where-our-blue-is",
+          "file": "gojo-where-our-blue-is.ogg",
+          "title": "青のすみか",
+          "artist": "キタニタツヤ",
+          "seconds": 194
+        },
+        {
+          "id": "gojo-judas",
+          "file": "gojo-judas.ogg",
+          "title": "Judas",
+          "artist": "Lady Gaga",
+          "seconds": 247
         }
       ]
     },
