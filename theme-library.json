@@ -1717,76 +1717,61 @@
       "id": "daenerys",
       "name": "权力的游戏 · 龙妈",
       "short": "龙妈",
-      "description": "阿斯塔波的令杖、丹妮莉丝回望和身后龙焰，配以低鼓、吸气与火声。 电台收录《无垢者之城》《龙焰过铜门》。",
+      "description": "丹妮莉丝银发正面肖像，幼龙留在任务队列。电台仅收录 Ramin Djawadi 的《Main Title》。点击后响起「Dracarys」，火光划过，定格在成年卓耿喷吐龙焰的瞬间。",
       "tone": "dark",
-      "base": "#1c1c1d",
-      "accent": "#e8c37e",
-      "tag": "themes-character-cinema",
+      "base": "#151517",
+      "accent": "#f7c092",
+      "tag": "themes-dragon-hogwarts-20261204",
       "file": "Will-Theme-daenerys.willtheme",
-      "bytes": 3386139,
-      "sha256": "f3cae66438f02fc15ba1e5cbdc8c7f04ef9e195131dc6fc67e2dac42c08aad80",
+      "bytes": 10483902,
+      "sha256": "b0097cbf20836713db4cf8bbb74f9e4d1e7b6375de76e0af2e2b15712894f308",
       "entries": {
-        "radio/audio/daenerys-radio1.ogg": [
-          0,
-          757286
-        ],
-        "radio/audio/daenerys-radio2.ogg": [
-          757286,
-          631731
-        ],
-        "renderer/appearance/media/editions/daenerys-action.webp": [
-          1389017,
-          42652
-        ],
-        "renderer/appearance/media/editions/daenerys-detail.webp": [
-          1431669,
-          13954
-        ],
-        "renderer/appearance/media/editions/daenerys-hero.webp": [
-          1445623,
-          50052
-        ],
-        "renderer/appearance/media/editions/daenerys-idle.webp": [
-          1495675,
-          1005540
-        ],
         "renderer/appearance/media/editions/daenerys-mark.webp": [
-          2501215,
+          0,
           1322
         ],
-        "renderer/appearance/media/editions/daenerys-reel.webp": [
-          2502537,
-          814632
+        "renderer/appearance/media/editions/daenerys-portrait.webp": [
+          1322,
+          301542
         ],
-        "renderer/appearance/media/sounds/daenerys-cue.ogg": [
-          3317169,
-          57706
+        "renderer/appearance/media/editions/daenerys-living.webp": [
+          302864,
+          7222728
+        ],
+        "renderer/appearance/media/editions/daenerys-flame.webp": [
+          7525592,
+          105328
+        ],
+        "renderer/appearance/media/editions/daenerys-hatchling.webp": [
+          7630920,
+          54546
+        ],
+        "radio/audio/daenerys-main-title.ogg": [
+          7685466,
+          2077740
+        ],
+        "renderer/appearance/media/sounds/daenerys-dracarys.wav": [
+          9763206,
+          707442
         ],
         "renderer/appearance/themes/daenerys.css": [
-          3374875,
-          11264
+          10470648,
+          13254
         ]
       },
       "preview": {
-        "image": "daenerys-44a4facfc735e0a9add1342e53f772617ea13fd0e5f46a39c2e7adedaac7dbe9.webp",
-        "audio": "daenerys-bcd9fe2c5311fcca0464997d6490e87262a2505787b0b310f2e7709da5d3a6b7.ogg"
+        "image": "daenerys-7b844d6f05f51c6f4e5066ad04c58bf3c46b8c7f0a610ce92f177f7f7b9ac3f9.webp",
+        "audio": "daenerys-4eb0ae71a5ea2c8f4fb3cae2e8a86917ac3a8bec11c61f7b9021fc68ca127723.wav"
       },
-      "hero": "daenerys-hero.webp",
-      "cue": "daenerys-cue.ogg",
+      "hero": "daenerys-portrait.webp",
+      "cue": "daenerys-dracarys.wav",
       "tracks": [
         {
-          "id": "daenerys-radio1",
-          "file": "daenerys-radio1.ogg",
-          "title": "无垢者之城",
-          "artist": "Will Theme Radio",
-          "seconds": 73
-        },
-        {
-          "id": "daenerys-radio2",
-          "file": "daenerys-radio2.ogg",
-          "title": "龙焰过铜门",
-          "artist": "Will Theme Radio",
-          "seconds": 54
+          "id": "daenerys-main-title",
+          "file": "daenerys-main-title.ogg",
+          "title": "Main Title",
+          "artist": "Ramin Djawadi",
+          "seconds": 110
         }
       ]
     },
@@ -1794,76 +1779,178 @@
       "id": "harry",
       "name": "哈利波特 · 哈利",
       "short": "哈利",
-      "description": "黑湖边的哈利抬眼，随后举杖念出呼神护卫；白银色的守护神光波越过湖面。 电台收录《天文塔夜课》《黑湖银光》。",
+      "description": "红金围巾、海德薇和初入学的哈利。点击听分院帽喊出「Gryffindor!」，定格在大礼堂的笑容。电台收录八部电影的 12 首原声。",
       "tone": "dark",
-      "base": "#14202b",
-      "accent": "#b0dde9",
-      "tag": "themes-character-cinema",
+      "base": "#33191f",
+      "accent": "#eac284",
+      "tag": "themes-dragon-hogwarts-20261204",
       "file": "Will-Theme-harry.willtheme",
-      "bytes": 3134156,
-      "sha256": "ded32a282eb22b0476f38aca59797bd4961287efe4f01eb061d6b903503ad476",
+      "bytes": 49999428,
+      "sha256": "c89b37df01c1c5f16f6c6ab8ca0c3b46d1991dfc62135b23ef065b6c5bd4e7b0",
       "entries": {
-        "radio/audio/harry-radio1.ogg": [
-          0,
-          684094
-        ],
-        "radio/audio/harry-radio2.ogg": [
-          684094,
-          680521
-        ],
-        "renderer/appearance/media/editions/harry-action.webp": [
-          1364615,
-          46844
-        ],
-        "renderer/appearance/media/editions/harry-detail.webp": [
-          1411459,
-          9066
-        ],
-        "renderer/appearance/media/editions/harry-hero.webp": [
-          1420525,
-          26024
-        ],
-        "renderer/appearance/media/editions/harry-idle.webp": [
-          1446549,
-          621230
-        ],
         "renderer/appearance/media/editions/harry-mark.webp": [
-          2067779,
+          0,
           1332
         ],
-        "renderer/appearance/media/editions/harry-reel.webp": [
-          2069111,
-          994390
+        "renderer/appearance/media/editions/harry-portrait.webp": [
+          1332,
+          70822
         ],
-        "renderer/appearance/media/sounds/harry-cue.ogg": [
-          3063501,
-          59643
+        "renderer/appearance/media/editions/harry-living.webp": [
+          72154,
+          3838182
+        ],
+        "renderer/appearance/media/editions/harry-sorting.webp": [
+          3910336,
+          80074
+        ],
+        "renderer/appearance/media/sounds/harry-sorting.wav": [
+          3990410,
+          740958
         ],
         "renderer/appearance/themes/harry.css": [
-          3123144,
-          11012
+          4731368,
+          16130
+        ],
+        "radio/audio/harry-hedwig.ogg": [
+          4747498,
+          6226723
+        ],
+        "radio/audio/harry-wondrous.ogg": [
+          10974221,
+          6356282
+        ],
+        "radio/audio/harry-fawkes.ogg": [
+          17330503,
+          4436323
+        ],
+        "radio/audio/harry-buckbeak.ogg": [
+          21766826,
+          2670534
+        ],
+        "radio/audio/harry-window.ogg": [
+          24437360,
+          4615425
+        ],
+        "radio/audio/harry-waltz.ogg": [
+          29052785,
+          2943205
+        ],
+        "radio/audio/harry-army.ogg": [
+          31995990,
+          3181547
+        ],
+        "radio/audio/harry-farewell.ogg": [
+          35177537,
+          2985154
+        ],
+        "radio/audio/harry-obliviate.ogg": [
+          38162691,
+          3570184
+        ],
+        "radio/audio/harry-lily.ogg": [
+          41732875,
+          2865599
+        ],
+        "radio/audio/harry-statues.ogg": [
+          44598474,
+          2741816
+        ],
+        "radio/audio/harry-leaving.ogg": [
+          47340290,
+          2659138
         ]
       },
       "preview": {
-        "image": "harry-0940ef27ccf1eeba9d5e3775fa73b722593010f7e5d88dfe5e611d972a89c352.webp",
-        "audio": "harry-45b923623dfc16055b5a35822d04aaa8d6626910d7fb827a2968bbeead9f0646.ogg"
+        "image": "harry-f3e39db29301ebf63f063f206c0fe92b2466ae17815ded71aa0e5fb2922fd445.webp",
+        "audio": "harry-4809e79e157341e2c1c31d609cedef866684f3737e880de037488605ea8ec896.wav"
       },
-      "hero": "harry-hero.webp",
-      "cue": "harry-cue.ogg",
+      "hero": "harry-portrait.webp",
+      "cue": "harry-sorting.wav",
       "tracks": [
         {
-          "id": "harry-radio1",
-          "file": "harry-radio1.ogg",
-          "title": "天文塔夜课",
-          "artist": "Will Theme Radio",
-          "seconds": 66
+          "id": "harry-hedwig",
+          "file": "harry-hedwig.ogg",
+          "title": "Hedwig's Theme",
+          "artist": "John Williams",
+          "seconds": 303
         },
         {
-          "id": "harry-radio2",
-          "file": "harry-radio2.ogg",
-          "title": "黑湖银光",
-          "artist": "Will Theme Radio",
-          "seconds": 53
+          "id": "harry-wondrous",
+          "file": "harry-wondrous.ogg",
+          "title": "Harry's Wondrous World",
+          "artist": "John Williams",
+          "seconds": 299
+        },
+        {
+          "id": "harry-fawkes",
+          "file": "harry-fawkes.ogg",
+          "title": "Fawkes the Phoenix",
+          "artist": "John Williams",
+          "seconds": 226
+        },
+        {
+          "id": "harry-buckbeak",
+          "file": "harry-buckbeak.ogg",
+          "title": "Buckbeak's Flight",
+          "artist": "John Williams",
+          "seconds": 128
+        },
+        {
+          "id": "harry-window",
+          "file": "harry-window.ogg",
+          "title": "A Window to the Past",
+          "artist": "John Williams",
+          "seconds": 234
+        },
+        {
+          "id": "harry-waltz",
+          "file": "harry-waltz.ogg",
+          "title": "Potter Waltz",
+          "artist": "Patrick Doyle",
+          "seconds": 137
+        },
+        {
+          "id": "harry-army",
+          "file": "harry-army.ogg",
+          "title": "Dumbledore's Army",
+          "artist": "Nicholas Hooper",
+          "seconds": 160
+        },
+        {
+          "id": "harry-farewell",
+          "file": "harry-farewell.ogg",
+          "title": "Dumbledore's Farewell",
+          "artist": "Nicholas Hooper",
+          "seconds": 141
+        },
+        {
+          "id": "harry-obliviate",
+          "file": "harry-obliviate.ogg",
+          "title": "Obliviate",
+          "artist": "Alexandre Desplat",
+          "seconds": 181
+        },
+        {
+          "id": "harry-lily",
+          "file": "harry-lily.ogg",
+          "title": "Lily's Theme",
+          "artist": "Alexandre Desplat",
+          "seconds": 142
+        },
+        {
+          "id": "harry-statues",
+          "file": "harry-statues.ogg",
+          "title": "Statues",
+          "artist": "Alexandre Desplat",
+          "seconds": 140
+        },
+        {
+          "id": "harry-leaving",
+          "file": "harry-leaving.ogg",
+          "title": "Leaving Hogwarts",
+          "artist": "John Williams",
+          "seconds": 134
         }
       ]
     },
