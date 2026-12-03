@@ -1871,76 +1871,1080 @@
       "id": "genji",
       "name": "守望先锋 · 源氏",
       "short": "源氏",
-      "description": "取花村《双龙》中的转头近景，点击后接目镜、拔刀和绿色神龙迎上蓝龙的原场景。 电台收录《花村月下》《龙刃回鞘》。",
+      "description": "花村夜樱下，源氏面罩微光起伏。点击展开《双龙》绿龙定格与日语原声。电台收录 94 首系列配乐。",
       "tone": "dark",
-      "base": "#142125",
-      "accent": "#b1f56c",
-      "tag": "themes-character-cinema",
+      "base": "#201d32",
+      "accent": "#c1f953",
+      "tag": "themes-genji-hanamura-20261204",
       "file": "Will-Theme-genji.willtheme",
-      "bytes": 3769903,
-      "sha256": "99da00b2ce26e5841d710ddb43eeeab5eebb5732778146502a18f781a30d1ea2",
+      "bytes": 287282968,
+      "sha256": "9126f14043803b77a5071cd2cf1b16db6dd6eb453cd22b08b1ec21b3a514f14c",
       "entries": {
-        "radio/audio/genji-radio1.ogg": [
-          0,
-          888012
-        ],
-        "radio/audio/genji-radio2.ogg": [
-          888012,
-          787115
-        ],
-        "renderer/appearance/media/editions/genji-action.webp": [
-          1675127,
-          68938
-        ],
-        "renderer/appearance/media/editions/genji-detail.webp": [
-          1744065,
-          11646
-        ],
-        "renderer/appearance/media/editions/genji-hero.webp": [
-          1755711,
-          36842
-        ],
-        "renderer/appearance/media/editions/genji-idle.webp": [
-          1792553,
-          873566
-        ],
         "renderer/appearance/media/editions/genji-mark.webp": [
-          2666119,
+          0,
           1456
         ],
-        "renderer/appearance/media/editions/genji-reel.webp": [
-          2667575,
-          1024226
+        "renderer/appearance/media/editions/genji-portrait.webp": [
+          1456,
+          50496
         ],
-        "renderer/appearance/media/sounds/genji-cue.ogg": [
-          3691801,
-          66864
+        "renderer/appearance/media/editions/genji-living.webp": [
+          51952,
+          3592884
+        ],
+        "renderer/appearance/media/editions/genji-dragon.webp": [
+          3644836,
+          182392
+        ],
+        "renderer/appearance/media/sounds/genji-dragon.wav": [
+          3827228,
+          740958
         ],
         "renderer/appearance/themes/genji.css": [
-          3758665,
-          11238
+          4568186,
+          16644
+        ],
+        "radio/audio/genji-ow1-8.ogg": [
+          4584830,
+          2078077
+        ],
+        "radio/audio/genji-shorts-2.ogg": [
+          6662907,
+          7998764
+        ],
+        "radio/audio/genji-ow2-18.ogg": [
+          14661671,
+          2616215
+        ],
+        "radio/audio/genji-ow1-1.ogg": [
+          17277886,
+          1932928
+        ],
+        "radio/audio/genji-ow2-1.ogg": [
+          19210814,
+          1956886
+        ],
+        "radio/audio/genji-ow1-2.ogg": [
+          21167700,
+          2345330
+        ],
+        "radio/audio/genji-ow2-3.ogg": [
+          23513030,
+          7796450
+        ],
+        "radio/audio/genji-shorts-4.ogg": [
+          31309480,
+          6428101
+        ],
+        "radio/audio/genji-shorts-3.ogg": [
+          37737581,
+          6911901
+        ],
+        "radio/audio/genji-shorts-6.ogg": [
+          44649482,
+          7189223
+        ],
+        "radio/audio/genji-ow1-17.ogg": [
+          51838705,
+          3154984
+        ],
+        "radio/audio/genji-ow1-19.ogg": [
+          54993689,
+          1067764
+        ],
+        "radio/audio/genji-ow2-8.ogg": [
+          56061453,
+          3275792
+        ],
+        "radio/audio/genji-ow2-2.ogg": [
+          59337245,
+          2091298
+        ],
+        "radio/audio/genji-ow2-4.ogg": [
+          61428543,
+          2956898
+        ],
+        "radio/audio/genji-ow2-5.ogg": [
+          64385441,
+          2813429
+        ],
+        "radio/audio/genji-ow2-6.ogg": [
+          67198870,
+          2350106
+        ],
+        "radio/audio/genji-ow2-7.ogg": [
+          69548976,
+          8167841
+        ],
+        "radio/audio/genji-ow2-9.ogg": [
+          77716817,
+          2727058
+        ],
+        "radio/audio/genji-ow2-10.ogg": [
+          80443875,
+          1512605
+        ],
+        "radio/audio/genji-ow2-11.ogg": [
+          81956480,
+          2371485
+        ],
+        "radio/audio/genji-ow2-12.ogg": [
+          84327965,
+          2055802
+        ],
+        "radio/audio/genji-ow2-13.ogg": [
+          86383767,
+          3503888
+        ],
+        "radio/audio/genji-ow2-14.ogg": [
+          89887655,
+          1340969
+        ],
+        "radio/audio/genji-ow2-15.ogg": [
+          91228624,
+          2817806
+        ],
+        "radio/audio/genji-ow2-16.ogg": [
+          94046430,
+          2489085
+        ],
+        "radio/audio/genji-ow2-17.ogg": [
+          96535515,
+          3252250
+        ],
+        "radio/audio/genji-ow2-19.ogg": [
+          99787765,
+          3198986
+        ],
+        "radio/audio/genji-ow2-20.ogg": [
+          102986751,
+          2015923
+        ],
+        "radio/audio/genji-ow2-21.ogg": [
+          105002674,
+          1596875
+        ],
+        "radio/audio/genji-ow2-22.ogg": [
+          106599549,
+          1547570
+        ],
+        "radio/audio/genji-ow2-23.ogg": [
+          108147119,
+          1754080
+        ],
+        "radio/audio/genji-ow2-24.ogg": [
+          109901199,
+          7726107
+        ],
+        "radio/audio/genji-ow2-25.ogg": [
+          117627306,
+          1659774
+        ],
+        "radio/audio/genji-ow2-26.ogg": [
+          119287080,
+          3197260
+        ],
+        "radio/audio/genji-ow1-3.ogg": [
+          122484340,
+          2099170
+        ],
+        "radio/audio/genji-ow1-4.ogg": [
+          124583510,
+          6020074
+        ],
+        "radio/audio/genji-ow1-5.ogg": [
+          130603584,
+          1768039
+        ],
+        "radio/audio/genji-ow1-6.ogg": [
+          132371623,
+          1820212
+        ],
+        "radio/audio/genji-ow1-7.ogg": [
+          134191835,
+          5855039
+        ],
+        "radio/audio/genji-ow1-9.ogg": [
+          140046874,
+          1804626
+        ],
+        "radio/audio/genji-ow1-10.ogg": [
+          141851500,
+          1297122
+        ],
+        "radio/audio/genji-ow1-11.ogg": [
+          143148622,
+          1167762
+        ],
+        "radio/audio/genji-ow1-12.ogg": [
+          144316384,
+          4863733
+        ],
+        "radio/audio/genji-ow1-13.ogg": [
+          149180117,
+          1360352
+        ],
+        "radio/audio/genji-ow1-14.ogg": [
+          150540469,
+          2752673
+        ],
+        "radio/audio/genji-ow1-15.ogg": [
+          153293142,
+          1914111
+        ],
+        "radio/audio/genji-ow1-16.ogg": [
+          155207253,
+          1769635
+        ],
+        "radio/audio/genji-ow1-18.ogg": [
+          156976888,
+          1458615
+        ],
+        "radio/audio/genji-ow1-20.ogg": [
+          158435503,
+          2259701
+        ],
+        "radio/audio/genji-ow1-21.ogg": [
+          160695204,
+          2206929
+        ],
+        "radio/audio/genji-shorts-1.ogg": [
+          162902133,
+          5831218
+        ],
+        "radio/audio/genji-shorts-5.ogg": [
+          168733351,
+          6920593
+        ],
+        "radio/audio/genji-shorts-7.ogg": [
+          175653944,
+          6503273
+        ],
+        "radio/audio/genji-shorts-8.ogg": [
+          182157217,
+          5850073
+        ],
+        "radio/audio/genji-shorts-9.ogg": [
+          188007290,
+          5937183
+        ],
+        "radio/audio/genji-shorts-10.ogg": [
+          193944473,
+          9535666
+        ],
+        "radio/audio/genji-shorts-11.ogg": [
+          203480139,
+          5709816
+        ],
+        "radio/audio/genji-heroes-1.ogg": [
+          209189955,
+          1485425
+        ],
+        "radio/audio/genji-heroes-2.ogg": [
+          210675380,
+          1852583
+        ],
+        "radio/audio/genji-heroes-3.ogg": [
+          212527963,
+          1176438
+        ],
+        "radio/audio/genji-heroes-4.ogg": [
+          213704401,
+          1498257
+        ],
+        "radio/audio/genji-heroes-5.ogg": [
+          215202658,
+          2990007
+        ],
+        "radio/audio/genji-heroes-6.ogg": [
+          218192665,
+          2069214
+        ],
+        "radio/audio/genji-heroes-7.ogg": [
+          220261879,
+          1878834
+        ],
+        "radio/audio/genji-heroes-8.ogg": [
+          222140713,
+          3703144
+        ],
+        "radio/audio/genji-heroes-9.ogg": [
+          225843857,
+          2708487
+        ],
+        "radio/audio/genji-heroes-10.ogg": [
+          228552344,
+          2524507
+        ],
+        "radio/audio/genji-heroes-11.ogg": [
+          231076851,
+          2836361
+        ],
+        "radio/audio/genji-heroes-12.ogg": [
+          233913212,
+          1641274
+        ],
+        "radio/audio/genji-heroes-13.ogg": [
+          235554486,
+          1763566
+        ],
+        "radio/audio/genji-heroes-14.ogg": [
+          237318052,
+          1369615
+        ],
+        "radio/audio/genji-heroes-15.ogg": [
+          238687667,
+          5677785
+        ],
+        "radio/audio/genji-heroes-16.ogg": [
+          244365452,
+          1662930
+        ],
+        "radio/audio/genji-heroes-17.ogg": [
+          246028382,
+          1476372
+        ],
+        "radio/audio/genji-heroes-19.ogg": [
+          247504754,
+          1638931
+        ],
+        "radio/audio/genji-heroes-20.ogg": [
+          249143685,
+          3998058
+        ],
+        "radio/audio/genji-heroes-21.ogg": [
+          253141743,
+          2572197
+        ],
+        "radio/audio/genji-heroes-22.ogg": [
+          255713940,
+          3214387
+        ],
+        "radio/audio/genji-heroes-23.ogg": [
+          258928327,
+          1332863
+        ],
+        "radio/audio/genji-cities-1.ogg": [
+          260261190,
+          480411
+        ],
+        "radio/audio/genji-cities-2.ogg": [
+          260741601,
+          2276958
+        ],
+        "radio/audio/genji-cities-4.ogg": [
+          263018559,
+          1848905
+        ],
+        "radio/audio/genji-cities-5.ogg": [
+          264867464,
+          1105955
+        ],
+        "radio/audio/genji-cities-6.ogg": [
+          265973419,
+          1862867
+        ],
+        "radio/audio/genji-cities-7.ogg": [
+          267836286,
+          2414087
+        ],
+        "radio/audio/genji-cities-11.ogg": [
+          270250373,
+          2701883
+        ],
+        "radio/audio/genji-cities-12.ogg": [
+          272952256,
+          1746589
+        ],
+        "radio/audio/genji-cities-15.ogg": [
+          274698845,
+          1594444
+        ],
+        "radio/audio/genji-cities-16.ogg": [
+          276293289,
+          3575483
+        ],
+        "radio/audio/genji-cities-19.ogg": [
+          279868772,
+          1535434
+        ],
+        "radio/audio/genji-cities-20.ogg": [
+          281404206,
+          849029
+        ],
+        "radio/audio/genji-cities-22.ogg": [
+          282253235,
+          3028220
+        ],
+        "radio/audio/genji-cities-24.ogg": [
+          285281455,
+          2001513
         ]
       },
       "preview": {
-        "image": "genji-8008368046ec30bb61c8e87aa13d65bd614190489dca7ee46d0ff1e35e0b1eb9.webp",
-        "audio": "genji-86252467d62e12cb53b13047112f6a8ef332e148210360021c62904594128704.ogg"
+        "image": "genji-557069d0a40895ff0c3ca3a52627afcc75223d986d35b03715dc0f252f1242ab.webp",
+        "audio": "genji-c48cb467f73043c80c2d1f60cd5244acfcd7523df53607a1d2f14e65778879b1.wav"
       },
-      "hero": "genji-hero.webp",
-      "cue": "genji-cue.ogg",
+      "hero": "genji-portrait.webp",
+      "cue": "genji-dragon.wav",
       "tracks": [
         {
-          "id": "genji-radio1",
-          "file": "genji-radio1.ogg",
-          "title": "花村月下",
-          "artist": "Will Theme Radio",
-          "seconds": 68
+          "id": "genji-ow1-8",
+          "file": "genji-ow1-8.ogg",
+          "title": "Hanamura",
+          "artist": "Derek Duke",
+          "seconds": 112
         },
         {
-          "id": "genji-radio2",
-          "file": "genji-radio2.ogg",
-          "title": "龙刃回鞘",
-          "artist": "Will Theme Radio",
-          "seconds": 53
+          "id": "genji-shorts-2",
+          "file": "genji-shorts-2.ogg",
+          "title": "Dragons",
+          "artist": "Neal Acree",
+          "seconds": 464
+        },
+        {
+          "id": "genji-ow2-18",
+          "file": "genji-ow2-18.ogg",
+          "title": "Cyber Demon Genji",
+          "artist": "Adam Burgess",
+          "seconds": 143
+        },
+        {
+          "id": "genji-ow1-1",
+          "file": "genji-ow1-1.ogg",
+          "title": "Overture",
+          "artist": "Sam Cardon",
+          "seconds": 112
+        },
+        {
+          "id": "genji-ow2-1",
+          "file": "genji-ow2-1.ogg",
+          "title": "A New Era",
+          "artist": "Adam Burgess, Mark Petrie",
+          "seconds": 116
+        },
+        {
+          "id": "genji-ow1-2",
+          "file": "genji-ow1-2.ogg",
+          "title": "Rally the Heroes",
+          "artist": "Derek Duke",
+          "seconds": 129
+        },
+        {
+          "id": "genji-ow2-3",
+          "file": "genji-ow2-3.ogg",
+          "title": "Zero Hour",
+          "artist": "Adam Burgess, Neal Acree, Sam Cardon",
+          "seconds": 453
+        },
+        {
+          "id": "genji-shorts-4",
+          "file": "genji-shorts-4.ogg",
+          "title": "Honor and Glory",
+          "artist": "Neal Acree",
+          "seconds": 390
+        },
+        {
+          "id": "genji-shorts-3",
+          "file": "genji-shorts-3.ogg",
+          "title": "The Last Bastion",
+          "artist": "Sam Cardon, Jaroslav Beck",
+          "seconds": 396
+        },
+        {
+          "id": "genji-shorts-6",
+          "file": "genji-shorts-6.ogg",
+          "title": "Recall",
+          "artist": "Sam Cardon",
+          "seconds": 441
+        },
+        {
+          "id": "genji-ow1-17",
+          "file": "genji-ow1-17.ogg",
+          "title": "Victory",
+          "artist": "Neal Acree, Derek Duke",
+          "seconds": 178
+        },
+        {
+          "id": "genji-ow1-19",
+          "file": "genji-ow1-19.ogg",
+          "title": "We Are Overwatch",
+          "artist": "Neal Acree, Derek Duke",
+          "seconds": 62
+        },
+        {
+          "id": "genji-ow2-8",
+          "file": "genji-ow2-8.ogg",
+          "title": "We Press On",
+          "artist": "Adam Burgess, Derek Duke, Neal Acree",
+          "seconds": 179
+        },
+        {
+          "id": "genji-ow2-2",
+          "file": "genji-ow2-2.ogg",
+          "title": "Midtown",
+          "artist": "Adam Burgess",
+          "seconds": 115
+        },
+        {
+          "id": "genji-ow2-4",
+          "file": "genji-ow2-4.ogg",
+          "title": "Kiriko Origin",
+          "artist": "Justin Welgraven, Adam Burgess",
+          "seconds": 175
+        },
+        {
+          "id": "genji-ow2-5",
+          "file": "genji-ow2-5.ogg",
+          "title": "Answering The Call",
+          "artist": "Adam Burgess",
+          "seconds": 162
+        },
+        {
+          "id": "genji-ow2-6",
+          "file": "genji-ow2-6.ogg",
+          "title": "Esperança",
+          "artist": "Edouard Brenneisen",
+          "seconds": 123
+        },
+        {
+          "id": "genji-ow2-7",
+          "file": "genji-ow2-7.ogg",
+          "title": "Kiriko",
+          "artist": "Justin Welgraven, Adam Burgess",
+          "seconds": 487
+        },
+        {
+          "id": "genji-ow2-9",
+          "file": "genji-ow2-9.ogg",
+          "title": "Antarctic Peninsula",
+          "artist": "Jon Everist",
+          "seconds": 153
+        },
+        {
+          "id": "genji-ow2-10",
+          "file": "genji-ow2-10.ogg",
+          "title": "Colosseo",
+          "artist": "Adam Burgess",
+          "seconds": 83
+        },
+        {
+          "id": "genji-ow2-11",
+          "file": "genji-ow2-11.ogg",
+          "title": "Lifeweaver Origin",
+          "artist": "Richard Jacques",
+          "seconds": 131
+        },
+        {
+          "id": "genji-ow2-12",
+          "file": "genji-ow2-12.ogg",
+          "title": "Circuit Royal",
+          "artist": "Adam Burgess",
+          "seconds": 115
+        },
+        {
+          "id": "genji-ow2-13",
+          "file": "genji-ow2-13.ogg",
+          "title": "Null Sector",
+          "artist": "David Arkenstone, Jon Everist",
+          "seconds": 202
+        },
+        {
+          "id": "genji-ow2-14",
+          "file": "genji-ow2-14.ogg",
+          "title": "Junker Queen Origin",
+          "artist": "Adam Burgess, Adam Gubman",
+          "seconds": 82
+        },
+        {
+          "id": "genji-ow2-15",
+          "file": "genji-ow2-15.ogg",
+          "title": "Loverwatch",
+          "artist": "Adam Burgess",
+          "seconds": 169
+        },
+        {
+          "id": "genji-ow2-16",
+          "file": "genji-ow2-16.ogg",
+          "title": "Shambali Monastery",
+          "artist": "Adam Burgess",
+          "seconds": 148
+        },
+        {
+          "id": "genji-ow2-17",
+          "file": "genji-ow2-17.ogg",
+          "title": "New Blood",
+          "artist": "Adam Burgess",
+          "seconds": 182
+        },
+        {
+          "id": "genji-ow2-19",
+          "file": "genji-ow2-19.ogg",
+          "title": "Paraíso",
+          "artist": "Adam Burgess",
+          "seconds": 165
+        },
+        {
+          "id": "genji-ow2-20",
+          "file": "genji-ow2-20.ogg",
+          "title": "New Queen Street",
+          "artist": "Adam Burgess",
+          "seconds": 107
+        },
+        {
+          "id": "genji-ow2-21",
+          "file": "genji-ow2-21.ogg",
+          "title": "Starwatch",
+          "artist": "Adam Burgess",
+          "seconds": 89
+        },
+        {
+          "id": "genji-ow2-22",
+          "file": "genji-ow2-22.ogg",
+          "title": "Ramattra Origin",
+          "artist": "Adam Burgess, David Arkenstone",
+          "seconds": 92
+        },
+        {
+          "id": "genji-ow2-23",
+          "file": "genji-ow2-23.ogg",
+          "title": "Wrath of the Bride",
+          "artist": "Jon Everist",
+          "seconds": 110
+        },
+        {
+          "id": "genji-ow2-24",
+          "file": "genji-ow2-24.ogg",
+          "title": "The Wastelander",
+          "artist": "Adam Burgess",
+          "seconds": 437
+        },
+        {
+          "id": "genji-ow2-25",
+          "file": "genji-ow2-25.ogg",
+          "title": "Sojourn Origin",
+          "artist": "Adam Burgess",
+          "seconds": 96
+        },
+        {
+          "id": "genji-ow2-26",
+          "file": "genji-ow2-26.ogg",
+          "title": "Flow (Bonus Track)",
+          "artist": "Adam Burgess",
+          "seconds": 194
+        },
+        {
+          "id": "genji-ow1-3",
+          "file": "genji-ow1-3.ogg",
+          "title": "Temple of Anubis",
+          "artist": "Derek Duke",
+          "seconds": 118
+        },
+        {
+          "id": "genji-ow1-4",
+          "file": "genji-ow1-4.ogg",
+          "title": "The World Could Always Use More Heroes (Cinematic Intro)",
+          "artist": "Neal Acree, Sam Cardon, Derek Duke, Cris Velasco",
+          "seconds": 348
+        },
+        {
+          "id": "genji-ow1-5",
+          "file": "genji-ow1-5.ogg",
+          "title": "King's Row",
+          "artist": "Derek Duke",
+          "seconds": 99
+        },
+        {
+          "id": "genji-ow1-6",
+          "file": "genji-ow1-6.ogg",
+          "title": "Legacy",
+          "artist": "Cris Velasco",
+          "seconds": 106
+        },
+        {
+          "id": "genji-ow1-7",
+          "file": "genji-ow1-7.ogg",
+          "title": "Prepare to Attack",
+          "artist": "Neal Acree, Derek Duke",
+          "seconds": 327
+        },
+        {
+          "id": "genji-ow1-9",
+          "file": "genji-ow1-9.ogg",
+          "title": "Old Soldier",
+          "artist": "Derek Duke",
+          "seconds": 105
+        },
+        {
+          "id": "genji-ow1-10",
+          "file": "genji-ow1-10.ogg",
+          "title": "Watchpoint: Gibraltar",
+          "artist": "Derek Duke",
+          "seconds": 65
+        },
+        {
+          "id": "genji-ow1-11",
+          "file": "genji-ow1-11.ogg",
+          "title": "Numbani",
+          "artist": "Derek Duke",
+          "seconds": 70
+        },
+        {
+          "id": "genji-ow1-12",
+          "file": "genji-ow1-12.ogg",
+          "title": "Situation Critical",
+          "artist": "Derek Duke",
+          "seconds": 270
+        },
+        {
+          "id": "genji-ow1-13",
+          "file": "genji-ow1-13.ogg",
+          "title": "Hollywood",
+          "artist": "Derek Duke, Adam Burgess",
+          "seconds": 77
+        },
+        {
+          "id": "genji-ow1-14",
+          "file": "genji-ow1-14.ogg",
+          "title": "A Future Worth Fight For",
+          "artist": "Derek Duke",
+          "seconds": 158
+        },
+        {
+          "id": "genji-ow1-15",
+          "file": "genji-ow1-15.ogg",
+          "title": "Volskaya Industries",
+          "artist": "Derek Duke",
+          "seconds": 113
+        },
+        {
+          "id": "genji-ow1-16",
+          "file": "genji-ow1-16.ogg",
+          "title": "Dorado",
+          "artist": "Derek Duke",
+          "seconds": 102
+        },
+        {
+          "id": "genji-ow1-18",
+          "file": "genji-ow1-18.ogg",
+          "title": "Route 66",
+          "artist": "Derek Duke",
+          "seconds": 81
+        },
+        {
+          "id": "genji-ow1-20",
+          "file": "genji-ow1-20.ogg",
+          "title": "Nepal",
+          "artist": "Derek Duke",
+          "seconds": 125
+        },
+        {
+          "id": "genji-ow1-21",
+          "file": "genji-ow1-21.ogg",
+          "title": "…And Overwatch for All",
+          "artist": "Sam Cardon, Cris Velasco, Derek Duke",
+          "seconds": 124
+        },
+        {
+          "id": "genji-shorts-1",
+          "file": "genji-shorts-1.ogg",
+          "title": "The Exhibit",
+          "artist": "Neal Acree, Sam Cardon, Derek Duke, Cris Velasco",
+          "seconds": 349
+        },
+        {
+          "id": "genji-shorts-5",
+          "file": "genji-shorts-5.ogg",
+          "title": "Shooting Star",
+          "artist": "Neal Acree, Jaroslav Beck, Adam Burgess",
+          "seconds": 414
+        },
+        {
+          "id": "genji-shorts-7",
+          "file": "genji-shorts-7.ogg",
+          "title": "Reunion",
+          "artist": "Adam Burgess, Sam Cardon",
+          "seconds": 386
+        },
+        {
+          "id": "genji-shorts-8",
+          "file": "genji-shorts-8.ogg",
+          "title": "Alive",
+          "artist": "Jaroslav Beck, Derek Duke",
+          "seconds": 364
+        },
+        {
+          "id": "genji-shorts-9",
+          "file": "genji-shorts-9.ogg",
+          "title": "Infiltration",
+          "artist": "Neal Acree",
+          "seconds": 365
+        },
+        {
+          "id": "genji-shorts-10",
+          "file": "genji-shorts-10.ogg",
+          "title": "Rise and Shine",
+          "artist": "Sam Cardon, Derek Duke",
+          "seconds": 566
+        },
+        {
+          "id": "genji-shorts-11",
+          "file": "genji-shorts-11.ogg",
+          "title": "Hero",
+          "artist": "Neal Acree, Jaroslav Beck",
+          "seconds": 370
+        },
+        {
+          "id": "genji-heroes-1",
+          "file": "genji-heroes-1.ogg",
+          "title": "Overwatch Fanfare",
+          "artist": "Sam Cardon, Cris Velasco",
+          "seconds": 83
+        },
+        {
+          "id": "genji-heroes-2",
+          "file": "genji-heroes-2.ogg",
+          "title": "Wrecking Ball",
+          "artist": "Adam Burgess",
+          "seconds": 114
+        },
+        {
+          "id": "genji-heroes-3",
+          "file": "genji-heroes-3.ogg",
+          "title": "Brigitte",
+          "artist": "Neal Acree",
+          "seconds": 66
+        },
+        {
+          "id": "genji-heroes-4",
+          "file": "genji-heroes-4.ogg",
+          "title": "Orisa",
+          "artist": "Derek Duke, Neal Acree",
+          "seconds": 92
+        },
+        {
+          "id": "genji-heroes-5",
+          "file": "genji-heroes-5.ogg",
+          "title": "Retribution",
+          "artist": "Adam Burgess",
+          "seconds": 174
+        },
+        {
+          "id": "genji-heroes-6",
+          "file": "genji-heroes-6.ogg",
+          "title": "Theme From Storm Rising",
+          "artist": "Adam Burgess",
+          "seconds": 117
+        },
+        {
+          "id": "genji-heroes-7",
+          "file": "genji-heroes-7.ogg",
+          "title": "Doomfist",
+          "artist": "Neal Acree",
+          "seconds": 116
+        },
+        {
+          "id": "genji-heroes-8",
+          "file": "genji-heroes-8.ogg",
+          "title": "Uprising",
+          "artist": "Adam Burgess",
+          "seconds": 210
+        },
+        {
+          "id": "genji-heroes-9",
+          "file": "genji-heroes-9.ogg",
+          "title": "Ashe",
+          "artist": "Adam Burgess",
+          "seconds": 152
+        },
+        {
+          "id": "genji-heroes-10",
+          "file": "genji-heroes-10.ogg",
+          "title": "Ana",
+          "artist": "Derek Duke",
+          "seconds": 145
+        },
+        {
+          "id": "genji-heroes-11",
+          "file": "genji-heroes-11.ogg",
+          "title": "Echo",
+          "artist": "Adam Burgess",
+          "seconds": 181
+        },
+        {
+          "id": "genji-heroes-12",
+          "file": "genji-heroes-12.ogg",
+          "title": "Talon",
+          "artist": "Derek Duke, Cris Velasco, Adam Burgess",
+          "seconds": 101
+        },
+        {
+          "id": "genji-heroes-13",
+          "file": "genji-heroes-13.ogg",
+          "title": "Sombra",
+          "artist": "Derek Duke",
+          "seconds": 95
+        },
+        {
+          "id": "genji-heroes-14",
+          "file": "genji-heroes-14.ogg",
+          "title": "Sigma",
+          "artist": "Mark Petrie",
+          "seconds": 98
+        },
+        {
+          "id": "genji-heroes-15",
+          "file": "genji-heroes-15.ogg",
+          "title": "Storm Rising Suite",
+          "artist": "Adam Burgess",
+          "seconds": 318
+        },
+        {
+          "id": "genji-heroes-16",
+          "file": "genji-heroes-16.ogg",
+          "title": "Baptiste",
+          "artist": "Neal Acree",
+          "seconds": 98
+        },
+        {
+          "id": "genji-heroes-17",
+          "file": "genji-heroes-17.ogg",
+          "title": "Moira",
+          "artist": "Derek Duke, Leo Kaliski",
+          "seconds": 88
+        },
+        {
+          "id": "genji-heroes-19",
+          "file": "genji-heroes-19.ogg",
+          "title": "Are You With Us?",
+          "artist": "Neal Acree",
+          "seconds": 96
+        },
+        {
+          "id": "genji-heroes-20",
+          "file": "genji-heroes-20.ogg",
+          "title": "Heroes Among Us (Bonus Track)",
+          "artist": "Derek Duke, Neal Acree, Adam Burgess, Sam Cardon",
+          "seconds": 221
+        },
+        {
+          "id": "genji-heroes-21",
+          "file": "genji-heroes-21.ogg",
+          "title": "Anthem (Bonus Track)",
+          "artist": "Jaroslav Beck, Derek Duke, Sam Cardon, Adam Burgess",
+          "seconds": 150
+        },
+        {
+          "id": "genji-heroes-22",
+          "file": "genji-heroes-22.ogg",
+          "title": "The Essence of Discovery (Bonus Track)",
+          "artist": "Sam Cardon, Adam Burgess",
+          "seconds": 193
+        },
+        {
+          "id": "genji-heroes-23",
+          "file": "genji-heroes-23.ogg",
+          "title": "Summertime (Bonus Track)",
+          "artist": "Sam Cardon",
+          "seconds": 67
+        },
+        {
+          "id": "genji-cities-1",
+          "file": "genji-cities-1.ogg",
+          "title": "Opening",
+          "artist": "Derek Duke, Adam Burgess",
+          "seconds": 28
+        },
+        {
+          "id": "genji-cities-2",
+          "file": "genji-cities-2.ogg",
+          "title": "Busan",
+          "artist": "Adam Burgess",
+          "seconds": 124
+        },
+        {
+          "id": "genji-cities-4",
+          "file": "genji-cities-4.ogg",
+          "title": "Blizzard World",
+          "artist": "Adam Burgess, Jason Hayes",
+          "seconds": 105
+        },
+        {
+          "id": "genji-cities-5",
+          "file": "genji-cities-5.ogg",
+          "title": "Eichenwalde",
+          "artist": "Adam Burgess",
+          "seconds": 64
+        },
+        {
+          "id": "genji-cities-6",
+          "file": "genji-cities-6.ogg",
+          "title": "Ayutthaya",
+          "artist": "Adam Burgess",
+          "seconds": 98
+        },
+        {
+          "id": "genji-cities-7",
+          "file": "genji-cities-7.ogg",
+          "title": "Oasis",
+          "artist": "Adam Burgess",
+          "seconds": 141
+        },
+        {
+          "id": "genji-cities-11",
+          "file": "genji-cities-11.ogg",
+          "title": "Paris",
+          "artist": "Adam Burgess",
+          "seconds": 152
+        },
+        {
+          "id": "genji-cities-12",
+          "file": "genji-cities-12.ogg",
+          "title": "Ilios",
+          "artist": "Adam Burgess",
+          "seconds": 97
+        },
+        {
+          "id": "genji-cities-15",
+          "file": "genji-cities-15.ogg",
+          "title": "Lijiang Tower",
+          "artist": "Adam Burgess, Derek Duke",
+          "seconds": 87
+        },
+        {
+          "id": "genji-cities-16",
+          "file": "genji-cities-16.ogg",
+          "title": "Rialto",
+          "artist": "Adam Burgess",
+          "seconds": 200
+        },
+        {
+          "id": "genji-cities-19",
+          "file": "genji-cities-19.ogg",
+          "title": "Chateau Gilliard",
+          "artist": "Derek Duke, Adam Burgess",
+          "seconds": 86
+        },
+        {
+          "id": "genji-cities-20",
+          "file": "genji-cities-20.ogg",
+          "title": "Junkertown",
+          "artist": "Adam Burgess",
+          "seconds": 51
+        },
+        {
+          "id": "genji-cities-22",
+          "file": "genji-cities-22.ogg",
+          "title": "Havana",
+          "artist": "Adam Burgess",
+          "seconds": 173
+        },
+        {
+          "id": "genji-cities-24",
+          "file": "genji-cities-24.ogg",
+          "title": "Horizon Lunar Colony",
+          "artist": "Adam Burgess, Sam Cardon",
+          "seconds": 116
         }
       ]
     },
