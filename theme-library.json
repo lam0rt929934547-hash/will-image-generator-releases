@@ -1560,76 +1560,79 @@
       "id": "gta-vi",
       "name": "GTA VI · 杰森和露西娅",
       "short": "杰森和露西娅",
-      "description": "以落日双人特写起画，点击接回预告片旅馆内的「Trust?」「Trust.」和紧接的双人破门。 电台收录《汽车旅馆的黄昏》《跨海桥夜车》。",
+      "description": "杰森与露西娅倚在老车旁，棕榈叶轻摆。点击播放「Trust」原声片段。电台从两首预告片原曲切到罪城 Flash FM 的《Out of Touch》。",
       "tone": "dark",
-      "base": "#211828",
-      "accent": "#ffada1",
-      "tag": "themes-character-cinema",
+      "base": "#201b35",
+      "accent": "#7ee9dc",
+      "tag": "themes-gta-vi-20261203",
       "file": "Will-Theme-gta-vi.willtheme",
-      "bytes": 5701297,
-      "sha256": "fd81a7b17953cbb6ddf6fd08d6fde808ff3e44b6daf12256b65cea2f2a9e6bb1",
+      "bytes": 27533741,
+      "sha256": "4e0274d1e4a7cd1cd1e227c560864de4cf7cc0cc3f042fd833e6674855d5d06f",
       "entries": {
-        "radio/audio/gta-vi-radio1.ogg": [
-          0,
-          661688
-        ],
-        "radio/audio/gta-vi-radio2.ogg": [
-          661688,
-          691438
-        ],
-        "renderer/appearance/media/editions/gta-vi-action.webp": [
-          1353126,
-          66708
-        ],
-        "renderer/appearance/media/editions/gta-vi-detail.webp": [
-          1419834,
-          41066
-        ],
-        "renderer/appearance/media/editions/gta-vi-hero.webp": [
-          1460900,
-          122558
-        ],
-        "renderer/appearance/media/editions/gta-vi-idle.webp": [
-          1583458,
-          3199600
-        ],
         "renderer/appearance/media/editions/gta-vi-mark.webp": [
-          4783058,
+          0,
           1034
         ],
-        "renderer/appearance/media/editions/gta-vi-reel.webp": [
-          4784092,
-          840122
+        "renderer/appearance/media/editions/gta-vi-street.jpg": [
+          1034,
+          814102
         ],
-        "renderer/appearance/media/sounds/gta-vi-cue.ogg": [
-          5624214,
-          65926
+        "renderer/appearance/media/editions/gta-vi-street.webp": [
+          815136,
+          4265272
+        ],
+        "renderer/appearance/media/editions/gta-vi-trust.webp": [
+          5080408,
+          5004630
+        ],
+        "renderer/appearance/media/sounds/gta-vi-trust.wav": [
+          10085038,
+          1464198
         ],
         "renderer/appearance/themes/gta-vi.css": [
-          5690140,
-          11157
+          11549236,
+          19120
+        ],
+        "radio/audio/gta-vi-long-road.ogg": [
+          11568356,
+          5107917
+        ],
+        "radio/audio/gta-vi-hot-together.ogg": [
+          16676273,
+          5497125
+        ],
+        "radio/audio/gta-vi-out-of-touch.ogg": [
+          22173398,
+          5360343
         ]
       },
       "preview": {
-        "image": "gta-vi-db9fbfead76ecffa2508d2a9482ef224be7f8cef1b8e4e112da81ec86c148776.webp",
-        "audio": "gta-vi-fc7d3588e689479e77fc73a55a165798afd61151047dfcadbc4d6f82e3546787.ogg"
+        "image": "gta-vi-ce0f12e8b46011eaa69161c031d23d10e545f9b89f2f49a6effb11f34640dcfe.jpg",
+        "audio": "gta-vi-c71c2c6a170531e581d0fb9ae52d564722fca59a91842c02753e6104369cb136.wav"
       },
-      "hero": "gta-vi-hero.webp",
-      "cue": "gta-vi-cue.ogg",
+      "hero": "gta-vi-street.jpg",
+      "cue": "gta-vi-trust.wav",
       "tracks": [
         {
-          "id": "gta-vi-radio1",
-          "file": "gta-vi-radio1.ogg",
-          "title": "汽车旅馆的黄昏",
-          "artist": "Will Theme Radio",
-          "seconds": 70
+          "id": "gta-vi-long-road",
+          "file": "gta-vi-long-road.ogg",
+          "title": "Love Is a Long Road",
+          "artist": "Tom Petty",
+          "seconds": 245
         },
         {
-          "id": "gta-vi-radio2",
-          "file": "gta-vi-radio2.ogg",
-          "title": "跨海桥夜车",
-          "artist": "Will Theme Radio",
-          "seconds": 65
+          "id": "gta-vi-hot-together",
+          "file": "gta-vi-hot-together.ogg",
+          "title": "Hot Together",
+          "artist": "The Pointer Sisters",
+          "seconds": 253
+        },
+        {
+          "id": "gta-vi-out-of-touch",
+          "file": "gta-vi-out-of-touch.ogg",
+          "title": "Out of Touch",
+          "artist": "Daryl Hall & John Oates",
+          "seconds": 259
         }
       ]
     },
