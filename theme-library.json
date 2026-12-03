@@ -2952,76 +2952,211 @@
       "id": "pikachu",
       "name": "宝可梦 · 皮卡丘",
       "short": "皮卡丘",
-      "description": "取关都初代动画。大木研究所中初见时的眨眼，与雷雨里跃过小智、保护他的放电动作呼应。 电台收录《真新镇的草坡》《雷雨中的约定》。",
+      "description": "小智和皮卡丘笑着靠在一起。点击打开精灵球，重现决赛放电瞬间。电台含 15 首日英动画歌曲和游戏原声。",
       "tone": "light",
-      "base": "#f7efd9",
-      "accent": "#a33832",
-      "tag": "themes-character-cinema",
+      "base": "#eaf7ff",
+      "accent": "#145984",
+      "tag": "themes-pikachu-partners-20261204",
       "file": "Will-Theme-pikachu.willtheme",
-      "bytes": 3131315,
-      "sha256": "43a79aaa8920cf0506b88232807edec7f227582828cfdeadf488d3a95b72746b",
+      "bytes": 49567385,
+      "sha256": "cd1962b8f7e0a87df5cf6dd87a5bd2bfe21ccdda1cac4e7155e75d952d55ab63",
       "entries": {
-        "radio/audio/pikachu-radio1.ogg": [
-          0,
-          624686
-        ],
-        "radio/audio/pikachu-radio2.ogg": [
-          624686,
-          702062
-        ],
-        "renderer/appearance/media/editions/pikachu-action.webp": [
-          1326748,
-          61848
-        ],
-        "renderer/appearance/media/editions/pikachu-detail.webp": [
-          1388596,
-          8924
-        ],
-        "renderer/appearance/media/editions/pikachu-hero.webp": [
-          1397520,
-          32790
-        ],
-        "renderer/appearance/media/editions/pikachu-idle.webp": [
-          1430310,
-          699334
-        ],
         "renderer/appearance/media/editions/pikachu-mark.webp": [
-          2129644,
+          0,
           1836
         ],
-        "renderer/appearance/media/editions/pikachu-reel.webp": [
-          2131480,
-          918094
+        "renderer/appearance/media/editions/pikachu-portrait.webp": [
+          1836,
+          81270
         ],
-        "renderer/appearance/media/sounds/pikachu-cue.ogg": [
-          3049574,
-          70457
+        "renderer/appearance/media/editions/pikachu-living.webp": [
+          83106,
+          6354674
+        ],
+        "renderer/appearance/media/editions/pikachu-finals.webp": [
+          6437780,
+          245780
+        ],
+        "renderer/appearance/media/sounds/pikachu-finals.wav": [
+          6683560,
+          740958
         ],
         "renderer/appearance/themes/pikachu.css": [
-          3120031,
-          11284
+          7424518,
+          14012
+        ],
+        "radio/audio/pikachu-master.ogg": [
+          7438530,
+          4080694
+        ],
+        "radio/audio/pikachu-theme.ogg": [
+          11519224,
+          3139502
+        ],
+        "radio/audio/pikachu-wild.ogg": [
+          14658726,
+          3530588
+        ],
+        "radio/audio/pikachu-ok.ogg": [
+          18189314,
+          3469359
+        ],
+        "radio/audio/pikachu-advance.ogg": [
+          21658673,
+          3519574
+        ],
+        "radio/audio/pikachu-together.ogg": [
+          25178247,
+          3651611
+        ],
+        "radio/audio/pikachu-onetwothree.ogg": [
+          28829858,
+          5293761
+        ],
+        "radio/audio/pikachu-opening.ogg": [
+          34123619,
+          1978655
+        ],
+        "radio/audio/pikachu-pallet.ogg": [
+          36102274,
+          1436713
+        ],
+        "radio/audio/pikachu-route.ogg": [
+          37538987,
+          1059765
+        ],
+        "radio/audio/pikachu-center.ogg": [
+          38598752,
+          1349201
+        ],
+        "radio/audio/pikachu-trainer.ogg": [
+          39947953,
+          3471487
+        ],
+        "radio/audio/pikachu-final.ogg": [
+          43419440,
+          2840816
+        ],
+        "radio/audio/pikachu-hall.ogg": [
+          46260256,
+          1174993
+        ],
+        "radio/audio/pikachu-ending.ogg": [
+          47435249,
+          2132136
         ]
       },
       "preview": {
-        "image": "pikachu-9cb5f6a734411fe3a70187233970beb9993bced8f45a5d819bb5bc2d4e3d8fd6.webp",
-        "audio": "pikachu-f1726cea4d283a4e6bd8a7eb59b8a34e8680c3fb92752c8cc29c055c8d0aaf36.ogg"
+        "image": "pikachu-e64e661da14999d60b1a617b065e99959671a5185089b17daae08ef0835facd0.webp",
+        "audio": "pikachu-f81c2302c5c5e78ec26b7611afb86836c071b1be10f58c340d329227c84f72f8.wav"
       },
-      "hero": "pikachu-hero.webp",
-      "cue": "pikachu-cue.ogg",
+      "hero": "pikachu-portrait.webp",
+      "cue": "pikachu-finals.wav",
       "tracks": [
         {
-          "id": "pikachu-radio1",
-          "file": "pikachu-radio1.ogg",
-          "title": "真新镇的草坡",
-          "artist": "Will Theme Radio",
-          "seconds": 62
+          "id": "pikachu-master",
+          "file": "pikachu-master.ogg",
+          "title": "めざせポケモンマスター",
+          "artist": "松本梨香",
+          "seconds": 248
         },
         {
-          "id": "pikachu-radio2",
-          "file": "pikachu-radio2.ogg",
-          "title": "雷雨中的约定",
-          "artist": "Will Theme Radio",
-          "seconds": 51
+          "id": "pikachu-theme",
+          "file": "pikachu-theme.ogg",
+          "title": "Pokémon Theme",
+          "artist": "Jason Paige",
+          "seconds": 196
+        },
+        {
+          "id": "pikachu-wild",
+          "file": "pikachu-wild.ogg",
+          "title": "タイプ：ワイルド",
+          "artist": "松本梨香",
+          "seconds": 201
+        },
+        {
+          "id": "pikachu-ok",
+          "file": "pikachu-ok.ogg",
+          "title": "OK!",
+          "artist": "松本梨香",
+          "seconds": 204
+        },
+        {
+          "id": "pikachu-advance",
+          "file": "pikachu-advance.ogg",
+          "title": "アドバンス・アドベンチャー",
+          "artist": "GARDEN",
+          "seconds": 249
+        },
+        {
+          "id": "pikachu-together",
+          "file": "pikachu-together.ogg",
+          "title": "Together",
+          "artist": "あきよしふみえ",
+          "seconds": 236
+        },
+        {
+          "id": "pikachu-onetwothree",
+          "file": "pikachu-onetwothree.ogg",
+          "title": "１・２・３",
+          "artist": "After the Rain",
+          "seconds": 297
+        },
+        {
+          "id": "pikachu-opening",
+          "file": "pikachu-opening.ogg",
+          "title": "开场主题",
+          "artist": "宝可梦 红／绿",
+          "seconds": 113
+        },
+        {
+          "id": "pikachu-pallet",
+          "file": "pikachu-pallet.ogg",
+          "title": "真新镇",
+          "artist": "宝可梦 红／绿",
+          "seconds": 73
+        },
+        {
+          "id": "pikachu-route",
+          "file": "pikachu-route.ogg",
+          "title": "前往常青市",
+          "artist": "宝可梦 红／绿",
+          "seconds": 55
+        },
+        {
+          "id": "pikachu-center",
+          "file": "pikachu-center.ogg",
+          "title": "宝可梦中心",
+          "artist": "宝可梦 红／绿",
+          "seconds": 69
+        },
+        {
+          "id": "pikachu-trainer",
+          "file": "pikachu-trainer.ogg",
+          "title": "训练家对战",
+          "artist": "宝可梦 红／绿",
+          "seconds": 192
+        },
+        {
+          "id": "pikachu-final",
+          "file": "pikachu-final.ogg",
+          "title": "最终对战 · 劲敌",
+          "artist": "宝可梦 红／绿",
+          "seconds": 146
+        },
+        {
+          "id": "pikachu-hall",
+          "file": "pikachu-hall.ogg",
+          "title": "荣誉殿堂",
+          "artist": "宝可梦 红／绿",
+          "seconds": 58
+        },
+        {
+          "id": "pikachu-ending",
+          "file": "pikachu-ending.ogg",
+          "title": "片尾曲",
+          "artist": "宝可梦 红／绿",
+          "seconds": 101
         }
       ]
     },
