@@ -3162,78 +3162,374 @@
     },
     {
       "id": "batman",
-      "name": "DC · 蝙蝠侠（扎克·施奈德电影版）",
-      "short": "蝙蝠侠",
-      "description": "本·阿弗莱克的短耳战衣与雨夜重装亮眼特写交替，蝙蝠灯照亮对峙。 电台收录《布鲁斯的地下车库》《装甲雨夜》。",
+      "name": "DC · 新蝙蝠侠（罗伯特·帕丁森）",
+      "short": "新蝙蝠侠",
+      "description": "红雨笼罩哥谭，披风随呼吸起伏。点击听帕丁森原声，视角翻转，定格在倒悬的火海。电台收录 29 首电影配乐与 Nirvana《Something in the Way》。",
       "tone": "dark",
-      "base": "#151a1c",
-      "accent": "#bfdbdc",
-      "tag": "themes-character-cinema",
+      "base": "#211416",
+      "accent": "#ff8073",
+      "tag": "themes-batman-gotham-20261204",
       "file": "Will-Theme-batman.willtheme",
-      "bytes": 3193779,
-      "sha256": "3ad1127812c1bc6fb2606615ac4638a904a4e1d9956c16d4039a3b6533241576",
+      "bytes": 130592731,
+      "sha256": "3cf91ca1648e8661c252d5431f6eb11d8e217b85268fa3fdd60851d310e408c2",
       "entries": {
-        "radio/audio/batman-radio1.ogg": [
+        "renderer/appearance/media/editions/batman-portrait.webp": [
           0,
-          586973
+          92690
         ],
-        "radio/audio/batman-radio2.ogg": [
-          586973,
-          796829
+        "renderer/appearance/media/editions/batman-living.webp": [
+          92690,
+          7465054
         ],
-        "renderer/appearance/media/editions/batman-action.webp": [
-          1383802,
-          86822
+        "renderer/appearance/media/editions/batman-inferno.webp": [
+          7557744,
+          100530
         ],
-        "renderer/appearance/media/editions/batman-detail.webp": [
-          1470624,
-          8774
-        ],
-        "renderer/appearance/media/editions/batman-hero.webp": [
-          1479398,
-          27470
-        ],
-        "renderer/appearance/media/editions/batman-idle.webp": [
-          1506868,
-          678584
-        ],
-        "renderer/appearance/media/editions/batman-mark.webp": [
-          2185452,
-          1038
-        ],
-        "renderer/appearance/media/editions/batman-reel.webp": [
-          2186490,
-          937332
-        ],
-        "renderer/appearance/media/sounds/batman-cue.ogg": [
-          3123822,
-          58634
+        "renderer/appearance/media/sounds/batman-vengeance.wav": [
+          7658274,
+          740958
         ],
         "renderer/appearance/themes/batman.css": [
-          3182456,
-          11323
+          8399232,
+          13829
+        ],
+        "radio/audio/batman-ost26.ogg": [
+          8413061,
+          6970952
+        ],
+        "radio/audio/batman-nirvana.ogg": [
+          15384013,
+          3429787
+        ],
+        "radio/audio/batman-ost01.ogg": [
+          18813800,
+          4149286
+        ],
+        "radio/audio/batman-ost02.ogg": [
+          22963086,
+          2577264
+        ],
+        "radio/audio/batman-ost03.ogg": [
+          25540350,
+          4635222
+        ],
+        "radio/audio/batman-ost04.ogg": [
+          30175572,
+          2644242
+        ],
+        "radio/audio/batman-ost05.ogg": [
+          32819814,
+          1991099
+        ],
+        "radio/audio/batman-ost06.ogg": [
+          34810913,
+          2523056
+        ],
+        "radio/audio/batman-ost07.ogg": [
+          37333969,
+          4275840
+        ],
+        "radio/audio/batman-ost08.ogg": [
+          41609809,
+          1803286
+        ],
+        "radio/audio/batman-ost09.ogg": [
+          43413095,
+          1248541
+        ],
+        "radio/audio/batman-ost10.ogg": [
+          44661636,
+          2698096
+        ],
+        "radio/audio/batman-ost11.ogg": [
+          47359732,
+          4062674
+        ],
+        "radio/audio/batman-ost12.ogg": [
+          51422406,
+          5822704
+        ],
+        "radio/audio/batman-ost13.ogg": [
+          57245110,
+          3744018
+        ],
+        "radio/audio/batman-ost14.ogg": [
+          60989128,
+          1874780
+        ],
+        "radio/audio/batman-ost15.ogg": [
+          62863908,
+          5345206
+        ],
+        "radio/audio/batman-ost16.ogg": [
+          68209114,
+          2606712
+        ],
+        "radio/audio/batman-ost17.ogg": [
+          70815826,
+          5895892
+        ],
+        "radio/audio/batman-ost18.ogg": [
+          76711718,
+          4078398
+        ],
+        "radio/audio/batman-ost19.ogg": [
+          80790116,
+          2250850
+        ],
+        "radio/audio/batman-ost20.ogg": [
+          83040966,
+          4885488
+        ],
+        "radio/audio/batman-ost21.ogg": [
+          87926454,
+          4527767
+        ],
+        "radio/audio/batman-ost22.ogg": [
+          92454221,
+          4815080
+        ],
+        "radio/audio/batman-ost23.ogg": [
+          97269301,
+          7175286
+        ],
+        "radio/audio/batman-ost24.ogg": [
+          104444587,
+          3245495
+        ],
+        "radio/audio/batman-ost25.ogg": [
+          107690082,
+          2782241
+        ],
+        "radio/audio/batman-ost27.ogg": [
+          110472323,
+          3200759
+        ],
+        "radio/audio/batman-ost28.ogg": [
+          113673082,
+          5095467
+        ],
+        "radio/audio/batman-ost29.ogg": [
+          118768549,
+          11824182
         ]
       },
       "preview": {
-        "image": "batman-ea745256eb9e6d509003032b0253ef3fc3e2c275a806ac284a0669872e562c82.webp",
-        "audio": "batman-6cda592176b1ffa7500616ae067d0ca51711c4e0c3086e4847729c8ad672f505.ogg"
+        "image": "batman-5509492206a0f8d4d54ecdd0ab9e4c0d89918a374272cc3d10f456785d1a37a7.webp",
+        "audio": "batman-f2993c60645a36218c40a6a12be230888f60f3b78e854ace8439d33bc87c48c3.wav"
       },
-      "hero": "batman-hero.webp",
-      "cue": "batman-cue.ogg",
+      "hero": "batman-portrait.webp",
+      "cue": "batman-vengeance.wav",
       "tracks": [
         {
-          "id": "batman-radio1",
-          "file": "batman-radio1.ogg",
-          "title": "布鲁斯的地下车库",
-          "artist": "Will Theme Radio",
-          "seconds": 94
+          "id": "batman-ost26",
+          "file": "batman-ost26.ogg",
+          "title": "The Batman",
+          "artist": "Michael Giacchino",
+          "seconds": 406
         },
         {
-          "id": "batman-radio2",
-          "file": "batman-radio2.ogg",
-          "title": "装甲雨夜",
-          "artist": "Will Theme Radio",
-          "seconds": 69
+          "id": "batman-nirvana",
+          "file": "batman-nirvana.ogg",
+          "title": "Something in the Way",
+          "artist": "Nirvana",
+          "seconds": 229
+        },
+        {
+          "id": "batman-ost01",
+          "file": "batman-ost01.ogg",
+          "title": "Can't Fight City Halloween",
+          "artist": "Michael Giacchino",
+          "seconds": 243
+        },
+        {
+          "id": "batman-ost02",
+          "file": "batman-ost02.ogg",
+          "title": "Mayoral Ducting",
+          "artist": "Michael Giacchino",
+          "seconds": 151
+        },
+        {
+          "id": "batman-ost03",
+          "file": "batman-ost03.ogg",
+          "title": "It's Raining Vengeance",
+          "artist": "Michael Giacchino",
+          "seconds": 270
+        },
+        {
+          "id": "batman-ost04",
+          "file": "batman-ost04.ogg",
+          "title": "Don't Be Voyeur with Me",
+          "artist": "Michael Giacchino",
+          "seconds": 155
+        },
+        {
+          "id": "batman-ost05",
+          "file": "batman-ost05.ogg",
+          "title": "Crossing the Feline",
+          "artist": "Michael Giacchino",
+          "seconds": 104
+        },
+        {
+          "id": "batman-ost06",
+          "file": "batman-ost06.ogg",
+          "title": "Gannika Girl",
+          "artist": "Michael Giacchino",
+          "seconds": 145
+        },
+        {
+          "id": "batman-ost07",
+          "file": "batman-ost07.ogg",
+          "title": "Moving in for the Gil",
+          "artist": "Michael Giacchino",
+          "seconds": 262
+        },
+        {
+          "id": "batman-ost08",
+          "file": "batman-ost08.ogg",
+          "title": "Funeral and Far Between",
+          "artist": "Michael Giacchino",
+          "seconds": 105
+        },
+        {
+          "id": "batman-ost09",
+          "file": "batman-ost09.ogg",
+          "title": "Collar ID",
+          "artist": "Michael Giacchino",
+          "seconds": 75
+        },
+        {
+          "id": "batman-ost10",
+          "file": "batman-ost10.ogg",
+          "title": "Escaped Crusader",
+          "artist": "Michael Giacchino",
+          "seconds": 164
+        },
+        {
+          "id": "batman-ost11",
+          "file": "batman-ost11.ogg",
+          "title": "Penguin of Guilt",
+          "artist": "Michael Giacchino",
+          "seconds": 222
+        },
+        {
+          "id": "batman-ost12",
+          "file": "batman-ost12.ogg",
+          "title": "Highway to the Anger Zone",
+          "artist": "Michael Giacchino",
+          "seconds": 319
+        },
+        {
+          "id": "batman-ost13",
+          "file": "batman-ost13.ogg",
+          "title": "World's Worst Translator",
+          "artist": "Michael Giacchino",
+          "seconds": 213
+        },
+        {
+          "id": "batman-ost14",
+          "file": "batman-ost14.ogg",
+          "title": "Riddles, Riddles Everywhere",
+          "artist": "Michael Giacchino",
+          "seconds": 113
+        },
+        {
+          "id": "batman-ost15",
+          "file": "batman-ost15.ogg",
+          "title": "Meow and You and Everyone We Know",
+          "artist": "Michael Giacchino",
+          "seconds": 316
+        },
+        {
+          "id": "batman-ost16",
+          "file": "batman-ost16.ogg",
+          "title": "For All Your Pennyworth",
+          "artist": "Michael Giacchino",
+          "seconds": 155
+        },
+        {
+          "id": "batman-ost17",
+          "file": "batman-ost17.ogg",
+          "title": "Are You a Kenzie or a Can't-zie?",
+          "artist": "Michael Giacchino",
+          "seconds": 345
+        },
+        {
+          "id": "batman-ost18",
+          "file": "batman-ost18.ogg",
+          "title": "An Im-purr-fect Murder",
+          "artist": "Michael Giacchino",
+          "seconds": 227
+        },
+        {
+          "id": "batman-ost19",
+          "file": "batman-ost19.ogg",
+          "title": "The Great Pumpkin Pie",
+          "artist": "Michael Giacchino",
+          "seconds": 140
+        },
+        {
+          "id": "batman-ost20",
+          "file": "batman-ost20.ogg",
+          "title": "Hoarding School",
+          "artist": "Michael Giacchino",
+          "seconds": 293
+        },
+        {
+          "id": "batman-ost21",
+          "file": "batman-ost21.ogg",
+          "title": "A Flood of Terrors",
+          "artist": "Michael Giacchino",
+          "seconds": 268
+        },
+        {
+          "id": "batman-ost22",
+          "file": "batman-ost22.ogg",
+          "title": "A Bat in the Rafters, Pt. 1",
+          "artist": "Michael Giacchino",
+          "seconds": 272
+        },
+        {
+          "id": "batman-ost23",
+          "file": "batman-ost23.ogg",
+          "title": "A Bat in the Rafters, Pt. 2",
+          "artist": "Michael Giacchino",
+          "seconds": 400
+        },
+        {
+          "id": "batman-ost24",
+          "file": "batman-ost24.ogg",
+          "title": "The Bat's True Calling",
+          "artist": "Michael Giacchino",
+          "seconds": 183
+        },
+        {
+          "id": "batman-ost25",
+          "file": "batman-ost25.ogg",
+          "title": "All's Well That Ends Farewell",
+          "artist": "Michael Giacchino",
+          "seconds": 161
+        },
+        {
+          "id": "batman-ost27",
+          "file": "batman-ost27.ogg",
+          "title": "Catwoman",
+          "artist": "Michael Giacchino",
+          "seconds": 184
+        },
+        {
+          "id": "batman-ost28",
+          "file": "batman-ost28.ogg",
+          "title": "The Riddler",
+          "artist": "Michael Giacchino",
+          "seconds": 299
+        },
+        {
+          "id": "batman-ost29",
+          "file": "batman-ost29.ogg",
+          "title": "Sonata in Darkness",
+          "artist": "Michael Giacchino",
+          "seconds": 730
         }
       ]
     }
