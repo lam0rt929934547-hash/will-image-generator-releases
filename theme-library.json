@@ -1296,14 +1296,14 @@
       "id": "gojo",
       "name": "咒术回战 · 五条悟",
       "short": "五条悟",
-      "description": "五条悟 · 高专制服。点击摘下眼罩，展开无量空处。第 7 话日语原声与三首离线电台曲目。",
+      "description": "白发随风轻动，肩领随呼吸起伏。点击摘下眼罩，展开「无量空处」。保留第 7 话日语原声和三首电台曲目。",
       "tone": "dark",
       "base": "#10182a",
       "accent": "#a1dcff",
-      "tag": "themes-gojo-20261203",
+      "tag": "themes-full120-20261203",
       "file": "Will-Theme-gojo.willtheme",
-      "bytes": 15800100,
-      "sha256": "e926ab443a6f7f5ddcb578f0130c05b44e813a4e2f81bf3872e9eb8e8c85bbc3",
+      "bytes": 18515697,
+      "sha256": "867ef58c8443a2063c80eb1f4dba6eb1f90ca16caa3b4cde38fe3efb01ee10b3",
       "entries": {
         "radio/audio/gojo-hollow-purple.ogg": [
           0,
@@ -1335,14 +1335,22 @@
         ],
         "renderer/appearance/themes/gojo.css": [
           15784161,
-          15939
+          18164
+        ],
+        "renderer/appearance/media/editions/gojo-portrait.webp": [
+          15802325,
+          43746
+        ],
+        "renderer/appearance/media/editions/gojo-living.webp": [
+          15846071,
+          2669626
         ]
       },
       "preview": {
-        "image": "gojo-d601db7f95c3349456b77a82182bbe88fcec158401d98e9c0aaa92c54fe89a20.jpg",
+        "image": "gojo-6d5c9793a3154676db2712b177acac3a76337324156e918f526116289753c3ac.webp",
         "audio": "gojo-e0b8ce197c5d28f8c94eaace9029cced8b14c85cd5023d04ebde291d3fcd714f.wav"
       },
-      "hero": "gojo-hero.jpg",
+      "hero": "gojo-portrait.webp",
       "cue": "gojo-domain.wav",
       "tracks": [
         {
@@ -1372,14 +1380,14 @@
       "id": "saitama",
       "name": "一拳超人 · 埼玉",
       "short": "埼玉",
-      "description": "拎菜回家的埼玉。点击触发「认真一拳」和片头原声。电台收录《THE HERO!!》《正義執行》和《Painkiller》。",
+      "description": "埼玉拎菜回家，白披风和购物袋随风轻摆。点击触发「认真一拳」和片头原声，电台收录《THE HERO!!》《正義執行》和《Painkiller》。",
       "tone": "light",
       "base": "#f1e5cd",
       "accent": "#a22320",
-      "tag": "themes-saitama-20261203",
+      "tag": "themes-full120-20261203",
       "file": "Will-Theme-saitama.willtheme",
-      "bytes": 12706221,
-      "sha256": "a4386f209651276cd21547ffa2aee7514ded0cc7b72fddc026da6238ce23a13d",
+      "bytes": 16893170,
+      "sha256": "5de3af95bb3df4eead8522d4a4cd29f2c9b497b9923599cc0dc52833b5e393b9",
       "entries": {
         "radio/audio/saitama-the-hero.ogg": [
           0,
@@ -1409,28 +1417,32 @@
           10669619,
           93868
         ],
-        "renderer/appearance/media/editions/saitama-idle.webp": [
-          10763487,
-          1299094
-        ],
         "renderer/appearance/media/editions/saitama-mark.webp": [
-          12062581,
+          10763487,
           2232
         ],
         "renderer/appearance/media/sounds/saitama-one-punch.wav": [
-          12064813,
+          10765719,
           628062
         ],
         "renderer/appearance/themes/saitama.css": [
-          12692875,
-          13346
+          11393781,
+          15569
+        ],
+        "renderer/appearance/media/editions/saitama-portrait.webp": [
+          11409350,
+          84700
+        ],
+        "renderer/appearance/media/editions/saitama-living.webp": [
+          11494050,
+          5399120
         ]
       },
       "preview": {
-        "image": "saitama-f32ea425d0da657eeab8fe6bcc8c30dbc385455428bafaa19e3e7d5653616af9.webp",
+        "image": "saitama-bce47ff8f9454845de648e0688e66fa94415d052b5b2f60b7416a18d23a10bdc.webp",
         "audio": "saitama-5a0827e9ed8174618906c3fe69924e06f7fc18260bf7eef4f4398a9280569fd9.wav"
       },
-      "hero": "saitama-hero.webp",
+      "hero": "saitama-portrait.webp",
       "cue": "saitama-one-punch.wav",
       "tracks": [
         {
