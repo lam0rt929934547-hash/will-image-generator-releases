@@ -1472,76 +1472,87 @@
       "id": "soul-zero",
       "name": "影之刃零 · 魂",
       "short": "魂",
-      "description": "从斗笠下魂的眼神，切入红线悬傀与七星剑阵；钢刃交错时重拍落下。 电台收录《雨落刀背》《七线悬丝》。",
+      "description": "斗笠下的银发与护领微动。点击听魔渊中文原声，双刃收势。电台收录古琴与尺八合奏、战斗配乐及《心湖》。",
       "tone": "dark",
       "base": "#121616",
       "accent": "#d7c9a7",
-      "tag": "themes-character-cinema",
+      "tag": "themes-soul-zero-20261203",
       "file": "Will-Theme-soul-zero.willtheme",
-      "bytes": 4319577,
-      "sha256": "3fe5d3dd86d7e209ced62d98c0b760da4ab0a7ade58e3194eb96f93d2f4589fb",
+      "bytes": 25520737,
+      "sha256": "08e741a3af06ad2a2be88779fb859c3789ce3f4863014b846354fe619e4ddf19",
       "entries": {
-        "radio/audio/soul-zero-radio1.ogg": [
-          0,
-          810960
-        ],
-        "radio/audio/soul-zero-radio2.ogg": [
-          810960,
-          821744
-        ],
-        "renderer/appearance/media/editions/soul-zero-action.webp": [
-          1632704,
-          56420
-        ],
         "renderer/appearance/media/editions/soul-zero-detail.webp": [
-          1689124,
+          0,
           28460
         ],
         "renderer/appearance/media/editions/soul-zero-hero.webp": [
-          1717584,
-          88824
-        ],
-        "renderer/appearance/media/editions/soul-zero-idle.webp": [
-          1806408,
-          1613800
+          28460,
+          113188
         ],
         "renderer/appearance/media/editions/soul-zero-mark.webp": [
-          3420208,
+          141648,
           1364
         ],
-        "renderer/appearance/media/editions/soul-zero-reel.webp": [
-          3421572,
-          811832
-        ],
-        "renderer/appearance/media/sounds/soul-zero-cue.ogg": [
-          4233404,
-          74756
-        ],
         "renderer/appearance/themes/soul-zero.css": [
-          4308160,
-          11417
+          143012,
+          21114
+        ],
+        "renderer/appearance/media/sounds/soul-zero-blade.wav": [
+          164126,
+          2046318
+        ],
+        "renderer/appearance/media/editions/soul-zero-blade.webp": [
+          2210444,
+          5090794
+        ],
+        "renderer/appearance/media/editions/soul-zero-portrait.webp": [
+          7301238,
+          26628
+        ],
+        "renderer/appearance/media/editions/soul-zero-living.webp": [
+          7327866,
+          1248360
+        ],
+        "radio/audio/soul-zero-moon.ogg": [
+          8576226,
+          4464358
+        ],
+        "radio/audio/soul-zero-blaze.ogg": [
+          13040584,
+          6967373
+        ],
+        "radio/audio/soul-zero-heart.ogg": [
+          20007957,
+          5512780
         ]
       },
       "preview": {
-        "image": "soul-zero-003bc3413353f159fe806dfab04b85a91c30e655020642ed74a84cb1387ff8d5.webp",
-        "audio": "soul-zero-c6e013ec47b1b3d7eb3bbb01e170c042569b27525924e6aaa49a051b475836bd.ogg"
+        "image": "soul-zero-fecf0e8b6add169aa211b219fdbd898c16baa0f032d78f63d0b63fa01c9224f1.webp",
+        "audio": "soul-zero-bc81dcf31dc885ac12d0565430eb8a3a616445cb5bbf5f8c56718678093d75f4.wav"
       },
-      "hero": "soul-zero-hero.webp",
-      "cue": "soul-zero-cue.ogg",
+      "hero": "soul-zero-portrait.webp",
+      "cue": "soul-zero-blade.wav",
       "tracks": [
         {
-          "id": "soul-zero-radio1",
-          "file": "soul-zero-radio1.ogg",
-          "title": "雨落刀背",
-          "artist": "Will Theme Radio",
-          "seconds": 93
+          "id": "soul-zero-moon",
+          "file": "soul-zero-moon.ogg",
+          "title": "Before the Moon Is Whole (Guqin & Chiba Duet)",
+          "artist": "薄彩生",
+          "seconds": 226
         },
         {
-          "id": "soul-zero-radio2",
-          "file": "soul-zero-radio2.ogg",
-          "title": "七线悬丝",
-          "artist": "Will Theme Radio",
-          "seconds": 58
+          "id": "soul-zero-blaze",
+          "file": "soul-zero-blaze.ogg",
+          "title": "Blaze of Vengeance",
+          "artist": "薄彩生",
+          "seconds": 331
+        },
+        {
+          "id": "soul-zero-heart",
+          "file": "soul-zero-heart.ogg",
+          "title": "心湖",
+          "artist": "张靓颖",
+          "seconds": 278
         }
       ]
     },
