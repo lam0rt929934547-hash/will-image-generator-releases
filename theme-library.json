@@ -102,7 +102,32 @@
       "preview": {
         "image": "kittens-f1a4f87541591f10b3e9398420f2d37ab49dc09c344fa4a9a21666ff7f24254e.webp",
         "audio": "kittens-0e8790c599e5146f6f057eb640f9b63cfcd3353dd4be6f368769c4eb5d29aa25.wav"
-      }
+      },
+      "categories": [
+        "动物",
+        "治愈"
+      ],
+      "colors": [
+        "米色",
+        "白色",
+        "粉色",
+        "橙色"
+      ],
+      "tags": [
+        "猫咪",
+        "橘猫",
+        "奶牛猫",
+        "狸花猫",
+        "布偶猫",
+        "暹罗猫",
+        "治愈",
+        "Q版",
+        "Cat",
+        "小猫午后",
+        "猫猫",
+        "cat",
+        "kitten"
+      ]
     },
     {
       "id": "cyber",
@@ -189,7 +214,26 @@
       "preview": {
         "image": "cyber-89872fcb7e4bc0d70d3b4d249559814ce5dbeea491567e58b6bee9410762b881.webp",
         "audio": "cyber-d3f9684096fe5d1ec4e9886240d3bf2645e5caea7b0fdb0147c9475466e1e485.wav"
-      }
+      },
+      "categories": [
+        "游戏"
+      ],
+      "colors": [
+        "黑色",
+        "红色",
+        "青色",
+        "黄色"
+      ],
+      "tags": [
+        "Cyberpunk 2077",
+        "夜之城",
+        "Night City",
+        "科幻",
+        "霓虹",
+        "赛博朋克2077",
+        "Cyberpunk",
+        "NightCity"
+      ]
     },
     {
       "id": "kda",
@@ -276,7 +320,27 @@
       "preview": {
         "image": "kda-887b51a88a46b7d482f65d21c82a4f126d30b7a583d7659eeafc5897c2a10625.webp",
         "audio": "kda-b6ae8b210ab9012e60cee042233e8b4bea739c183956946d0f8a09a7d8c3cfbd.wav"
-      }
+      },
+      "categories": [
+        "游戏",
+        "音乐"
+      ],
+      "colors": [
+        "紫色",
+        "粉色",
+        "银色",
+        "黑色"
+      ],
+      "tags": [
+        "英雄联盟",
+        "K/DA",
+        "League of Legends",
+        "LOL",
+        "女团",
+        "舞台",
+        "KDA",
+        "偶像"
+      ]
     },
     {
       "id": "elden",
@@ -379,7 +443,22 @@
       "preview": {
         "image": "elden-08fcf848f1bfb6035e458dda1c40f7d9d5743755aa7d5df6977fb2fa4e4f4ea6.webp",
         "audio": "elden-45a3ecd63bb3051134b3d81e23e90363ac8311541d2846cd0f16e04d8a2badd5.wav"
-      }
+      },
+      "categories": [
+        "游戏"
+      ],
+      "colors": [
+        "金色",
+        "黑色"
+      ],
+      "tags": [
+        "艾尔登法环",
+        "EldenRing",
+        "法环",
+        "黄金树",
+        "奇幻",
+        "魂系"
+      ]
     },
     {
       "id": "anpan",
@@ -494,7 +573,25 @@
       "preview": {
         "image": "anpan-d43a3278aaa68cee2dabc742d723489d8cd605ddeb8a6e795f0b1d6a6e0dccc9.webp",
         "audio": "anpan-b853babcedc4fd8f34da24da9958b6218686915c83e7f46a23ddc434129a5722.wav"
-      }
+      },
+      "categories": [
+        "动漫",
+        "治愈"
+      ],
+      "colors": [
+        "红色",
+        "橙色",
+        "米色"
+      ],
+      "tags": [
+        "Anpanman",
+        "麵包超人",
+        "烘焙",
+        "可爱",
+        "面包超人",
+        "儿童",
+        "治愈"
+      ]
     },
     {
       "id": "star",
@@ -589,7 +686,23 @@
       "preview": {
         "image": "star-54dc0a11f3f0b6dc81be454ff9f00d8a8517d3b65868e2975abc4e4ab21e4d6a.webp",
         "audio": "star-75726af8ecd8a8f9fd4bcc5ae19ffec18785c57d0a24eb94d11db9e8045b6721.wav"
-      }
+      },
+      "categories": [
+        "游戏"
+      ],
+      "colors": [
+        "粉色",
+        "紫色",
+        "蓝色"
+      ],
+      "tags": [
+        "星之守护者",
+        "StarGuardian",
+        "英雄联盟",
+        "LOL",
+        "魔法少女",
+        "云海"
+      ]
     },
     {
       "id": "kitty",
@@ -684,7 +797,25 @@
       "preview": {
         "image": "kitty-20d63a476b5d9cdc3260cd621b4593df52878b5ff286ef96ea474bb5a097790b.webp",
         "audio": "kitty-3fe6df888875e179d3757db0cf91e3837282bcc0a851b8e78bcbf7d2a9ce9ad8.wav"
-      }
+      },
+      "categories": [
+        "动漫",
+        "治愈"
+      ],
+      "colors": [
+        "红色",
+        "粉色",
+        "米色"
+      ],
+      "tags": [
+        "Hello Kitty",
+        "凯蒂猫",
+        "三丽鸥",
+        "Sanrio",
+        "蝴蝶结",
+        "HelloKitty",
+        "可爱"
+      ]
     },
     {
       "id": "daidai",
@@ -779,7 +910,20 @@
       "preview": {
         "image": "daidai-665ce1d68c686dd0e98ff7e8d85d17a733f47805bb669177ff6b8d0ae2aef647.webp",
         "audio": "daidai-30726e13ab7d118a8cd2b5cc2018e3c76fe062f8f041728a011368b844b670e6.wav"
-      }
+      },
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "绿色",
+        "黄色"
+      ],
+      "tags": [
+        "小呆呆",
+        "猪猪侠",
+        "GGBond",
+        "国产动画"
+      ]
     },
     {
       "id": "hawkins",
@@ -918,7 +1062,21 @@
       "preview": {
         "image": "hawkins-f7c95f5ca4b136f3ff3239676472cde0155f7a31a8cb2d98b64e890e6228097c.webp",
         "audio": "hawkins-e3e74ec51efb01cb7bbdd83f386f6961ae8a1f9c2443b09f40fe9504fe156a97.wav"
-      }
+      },
+      "categories": [
+        "影视"
+      ],
+      "colors": [
+        "红色",
+        "黑色"
+      ],
+      "tags": [
+        "怪奇物语",
+        "StrangerThings",
+        "霍金斯",
+        "美剧",
+        "科幻"
+      ]
     },
     {
       "id": "pochacco",
@@ -977,7 +1135,25 @@
       "preview": {
         "image": "pochacco-79d210edd86393ae143ba8e8f8e56a058716229be8e87a5da9dfa0245ff8f7e4.webp",
         "audio": "pochacco-ec73621157d739e362117b9d1ff2097705506f5e24bb591c7229c02ac0b7a0d4.wav"
-      }
+      },
+      "categories": [
+        "动漫",
+        "治愈"
+      ],
+      "colors": [
+        "绿色",
+        "白色",
+        "米色"
+      ],
+      "tags": [
+        "Pochacco",
+        "三丽鸥",
+        "Sanrio",
+        "帕恰",
+        "足球",
+        "可爱",
+        "帕恰狗"
+      ]
     },
     {
       "id": "milkfrog",
@@ -1076,7 +1252,24 @@
       "preview": {
         "image": "milkfrog-101db79b7e08fdae311c5231947a26c82a372b786051851e9eada04a264b68d3.webp",
         "audio": "milkfrog-4bad86d7b1ca5f434040fcec6bc6408b31c1ada62d6638ebde9fda2e1c9bad2f.wav"
-      }
+      },
+      "categories": [
+        "动物",
+        "治愈"
+      ],
+      "colors": [
+        "黄色",
+        "绿色",
+        "米色"
+      ],
+      "tags": [
+        "奶蛙",
+        "奶龙",
+        "表情包",
+        "偷看",
+        "治愈",
+        "青蛙"
+      ]
     },
     {
       "id": "tiga",
@@ -1160,6 +1353,20 @@
           "artist": "LINE",
           "seconds": 270
         }
+      ],
+      "categories": [
+        "影视"
+      ],
+      "colors": [
+        "紫色",
+        "银色",
+        "红色"
+      ],
+      "tags": [
+        "迪迦奥特曼",
+        "UltramanTiga",
+        "特摄",
+        "光之巨人"
       ]
     },
     {
@@ -1307,6 +1514,23 @@
           "artist": "Alan Silvestri",
           "seconds": 353
         }
+      ],
+      "categories": [
+        "影视"
+      ],
+      "colors": [
+        "红色",
+        "金色"
+      ],
+      "tags": [
+        "漫威",
+        "钢铁侠",
+        "IronMan",
+        "TonyStark",
+        "托尼斯塔克",
+        "复仇者联盟",
+        "复联",
+        "Marvel"
       ]
     },
     {
@@ -1498,6 +1722,22 @@
           "artist": "Michael Giacchino",
           "seconds": 606
         }
+      ],
+      "categories": [
+        "影视"
+      ],
+      "colors": [
+        "红色",
+        "蓝色"
+      ],
+      "tags": [
+        "漫威",
+        "蜘蛛侠",
+        "SpiderMan",
+        "NoWayHome",
+        "英雄无归",
+        "荷兰弟",
+        "Marvel"
       ]
     },
     {
@@ -1579,6 +1819,28 @@
           "artist": "TheFatRat",
           "seconds": 297
         }
+      ],
+      "categories": [
+        "电竞",
+        "体育"
+      ],
+      "colors": [
+        "绿色",
+        "金色",
+        "黑色"
+      ],
+      "tags": [
+        "Team Falcons",
+        "猎鹰",
+        "CS2",
+        "Counter-Strike",
+        "Major",
+        "科隆",
+        "NiKo",
+        "Falcon",
+        "Falcons",
+        "CounterStrike",
+        "反恐精英"
       ]
     },
     {
@@ -1667,6 +1929,23 @@
           "artist": "My Little Pony",
           "seconds": 241
         }
+      ],
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "粉色",
+        "紫色",
+        "多彩"
+      ],
+      "tags": [
+        "小马宝莉",
+        "彩虹小马",
+        "MyLittlePony",
+        "ManeSix",
+        "MLP",
+        "友谊",
+        "魔法"
       ]
     },
     {
@@ -1728,7 +2007,24 @@
         "audio": "makima-a50a904c7717af467aa1883ebbfe89badac77786e1d20f47d02c4ec7a72ce6e0.wav"
       },
       "hero": "makima-hero.webp",
-      "cue": "makima-cue.wav"
+      "cue": "makima-cue.wav",
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "黑色",
+        "白色",
+        "灰色"
+      ],
+      "tags": [
+        "电锯人",
+        "链锯人",
+        "Chainsaw Man",
+        "玛奇玛",
+        "Makima",
+        "漫画",
+        "黑白"
+      ]
     },
     {
       "id": "gojo",
@@ -1828,6 +2124,22 @@
           "artist": "Lady Gaga",
           "seconds": 247
         }
+      ],
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "蓝色",
+        "青色",
+        "黑色"
+      ],
+      "tags": [
+        "咒术回战",
+        "五条悟",
+        "Gojo Satoru",
+        "Jujutsu Kaisen",
+        "六眼",
+        "苍蓝"
       ]
     },
     {
@@ -1936,6 +2248,23 @@
           "artist": "Three Days Grace",
           "seconds": 178
         }
+      ],
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "黄色",
+        "红色",
+        "米色"
+      ],
+      "tags": [
+        "一拳超人",
+        "一击男",
+        "琦玉",
+        "埼玉",
+        "Saitama",
+        "One Punch Man",
+        "认真一拳"
       ]
     },
     {
@@ -2040,6 +2369,22 @@
           "artist": "张靓颖",
           "seconds": 278
         }
+      ],
+      "categories": [
+        "游戏"
+      ],
+      "colors": [
+        "黑色",
+        "红色",
+        "米色"
+      ],
+      "tags": [
+        "影之刃零",
+        "Phantom Blade Zero",
+        "魂",
+        "武侠",
+        "水墨",
+        "国产游戏"
       ]
     },
     {
@@ -2140,6 +2485,24 @@
           "artist": "Daryl Hall & John Oates",
           "seconds": 259
         }
+      ],
+      "categories": [
+        "游戏"
+      ],
+      "colors": [
+        "青色",
+        "紫色",
+        "粉色"
+      ],
+      "tags": [
+        "GTA 6",
+        "GTA VI",
+        "侠盗猎车手",
+        "Grand Theft Auto",
+        "罪恶都市",
+        "露西娅",
+        "杰森",
+        "Rockstar"
       ]
     },
     {
@@ -2229,6 +2592,23 @@
           "artist": "Will Theme Radio",
           "seconds": 64
         }
+      ],
+      "categories": [
+        "影视"
+      ],
+      "colors": [
+        "粉色",
+        "金色",
+        "米色"
+      ],
+      "tags": [
+        "甄嬛传",
+        "后宫甄嬛传",
+        "古装",
+        "宫廷",
+        "国剧",
+        "惊鸿舞",
+        "Empresses in the Palace"
       ]
     },
     {
@@ -2307,6 +2687,23 @@
           "artist": "Ramin Djawadi",
           "seconds": 110
         }
+      ],
+      "categories": [
+        "影视"
+      ],
+      "colors": [
+        "黑色",
+        "金色",
+        "银色"
+      ],
+      "tags": [
+        "权力的游戏",
+        "权游",
+        "龙妈",
+        "丹妮莉丝",
+        "Game of Thrones",
+        "Daenerys Targaryen",
+        "奇幻"
       ]
     },
     {
@@ -2502,6 +2899,22 @@
           "artist": "John Williams",
           "seconds": 134
         }
+      ],
+      "categories": [
+        "影视"
+      ],
+      "colors": [
+        "红色",
+        "金色",
+        "黑色"
+      ],
+      "tags": [
+        "哈利波特",
+        "Harry Potter",
+        "霍格沃茨",
+        "Hogwarts",
+        "格兰芬多",
+        "魔法"
       ]
     },
     {
@@ -3599,6 +4012,23 @@
           "artist": "Adam Burgess, Sam Cardon",
           "seconds": 116
         }
+      ],
+      "categories": [
+        "游戏"
+      ],
+      "colors": [
+        "绿色",
+        "紫色",
+        "黑色"
+      ],
+      "tags": [
+        "守望先锋",
+        "Overwatch",
+        "OW",
+        "源氏",
+        "Genji",
+        "花村",
+        "双龙"
       ]
     },
     {
@@ -3827,6 +4257,27 @@
           "artist": "宝可梦 红／绿",
           "seconds": 101
         }
+      ],
+      "categories": [
+        "动漫",
+        "游戏",
+        "治愈"
+      ],
+      "colors": [
+        "黄色",
+        "蓝色",
+        "白色"
+      ],
+      "tags": [
+        "宝可梦",
+        "精灵宝可梦",
+        "神奇宝贝",
+        "口袋妖怪",
+        "Pokemon",
+        "Pokémon",
+        "Pikachu",
+        "皮卡丘",
+        "小智"
       ]
     },
     {
@@ -4216,6 +4667,22 @@
           "artist": "Michael Giacchino",
           "seconds": 730
         }
+      ],
+      "categories": [
+        "影视"
+      ],
+      "colors": [
+        "红色",
+        "黑色"
+      ],
+      "tags": [
+        "蝙蝠侠",
+        "新蝙蝠侠",
+        "The Batman",
+        "DC",
+        "罗伯特帕丁森",
+        "哥谭",
+        "黑暗骑士"
       ]
     },
     {
@@ -4273,7 +4740,23 @@
         "audio": "jotaro-feaa2a08d124fc7b7fa584100f42cba182e6ba55f778535601aec169a4b5d1bf.wav"
       },
       "hero": "jotaro-portrait.webp",
-      "cue": "jotaro-call.wav"
+      "cue": "jotaro-call.wav",
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "黑色",
+        "金色",
+        "紫色"
+      ],
+      "tags": [
+        "JOJO",
+        "JoJo’s Bizarre Adventure",
+        "空条承太郎",
+        "Jotaro Kujo",
+        "白金之星",
+        "星尘斗士"
+      ]
     },
     {
       "id": "classic-forest",
@@ -4317,7 +4800,26 @@
         "image": "classic-forest-c306be6b62da208c76d068d28a6c8fbb11755dd1dd3e7a685fb3b0a1acd79890.webp",
         "audio": "classic-forest-38b897621483571a9580e13af95b20dbcf49631d2e62faa9d8cee3ed469476ff.wav"
       },
-      "cue": "classic-forest-forest-chirp.wav"
+      "cue": "classic-forest-forest-chirp.wav",
+      "categories": [
+        "经典",
+        "自然"
+      ],
+      "colors": [
+        "绿色",
+        "白色",
+        "米色"
+      ],
+      "tags": [
+        "基础主题",
+        "浅色",
+        "暖白",
+        "森林绿",
+        "Forest",
+        "极简",
+        "自然",
+        "蕨叶"
+      ]
     },
     {
       "id": "classic-charcoal",
@@ -4361,7 +4863,25 @@
         "image": "classic-charcoal-819833cd5d92b44bd423a8ef27398fa44a1dcf82e6395ac3cdb25556a7613920.webp",
         "audio": "classic-charcoal-19fa58674547b32b40edf28720682720d75729d0064f1cc4c16b542e3c65f0d1.wav"
       },
-      "cue": "classic-charcoal-moon-chime.wav"
+      "cue": "classic-charcoal-moon-chime.wav",
+      "categories": [
+        "经典",
+        "自然"
+      ],
+      "colors": [
+        "黑色",
+        "金色",
+        "灰色"
+      ],
+      "tags": [
+        "基础主题",
+        "深色",
+        "夜间",
+        "暖炭",
+        "月相",
+        "Charcoal",
+        "极简"
+      ]
     },
     {
       "id": "luffy",
@@ -4461,6 +4981,23 @@
           "artist": "きただにひろし",
           "seconds": 299
         }
+      ],
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "青色",
+        "红色",
+        "蓝色"
+      ],
+      "tags": [
+        "海贼王",
+        "航海王",
+        "One Piece",
+        "路飞",
+        "Luffy",
+        "草帽",
+        "五档"
       ]
     },
     {
@@ -4557,6 +5094,23 @@
           "artist": "KANA-BOON",
           "seconds": 238
         }
+      ],
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "橙色",
+        "红色",
+        "黑色"
+      ],
+      "tags": [
+        "火影忍者",
+        "火影",
+        "Naruto",
+        "鸣人",
+        "漩涡鸣人",
+        "木叶",
+        "仙人模式"
       ]
     },
     {
@@ -4653,6 +5207,22 @@
           "artist": "YUI",
           "seconds": 188
         }
+      ],
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "黑色",
+        "橙色",
+        "白色"
+      ],
+      "tags": [
+        "死神",
+        "境·界",
+        "BLEACH",
+        "黑崎一护",
+        "Ichigo Kurosaki",
+        "卍解"
       ]
     },
     {
@@ -4749,6 +5319,23 @@
           "artist": "MAN WITH A MISSION × milet",
           "seconds": 219
         }
+      ],
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "红色",
+        "橙色",
+        "黑色"
+      ],
+      "tags": [
+        "鬼灭之刃",
+        "鬼滅の刃",
+        "Demon Slayer",
+        "Kimetsu no Yaiba",
+        "炭治郎",
+        "火之神神乐",
+        "无限城"
       ]
     },
     {
@@ -4845,6 +5432,23 @@
           "artist": "NICO Touches the Walls",
           "seconds": 258
         }
+      ],
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "红色",
+        "黑色",
+        "紫色"
+      ],
+      "tags": [
+        "火影忍者",
+        "火影",
+        "Naruto",
+        "宇智波鼬",
+        "Itachi Uchiha",
+        "晓",
+        "写轮眼"
       ]
     },
     {
@@ -4941,6 +5545,22 @@
           "artist": "LiSA",
           "seconds": 260
         }
+      ],
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "橙色",
+        "金色",
+        "红色"
+      ],
+      "tags": [
+        "鬼灭之刃",
+        "Demon Slayer",
+        "炼狱杏寿郎",
+        "Rengoku Kyojuro",
+        "炎柱",
+        "无限列车"
       ]
     },
     {
@@ -5037,6 +5657,22 @@
           "artist": "マキシマム ザ ホルモン",
           "seconds": 222
         }
+      ],
+      "categories": [
+        "动漫"
+      ],
+      "colors": [
+        "红色",
+        "黑色"
+      ],
+      "tags": [
+        "死亡笔记",
+        "Death Note",
+        "夜神月",
+        "Light Yagami",
+        "基拉",
+        "奇乐",
+        "悬疑"
       ]
     },
     {
@@ -5137,6 +5773,23 @@
           "artist": "Jesper Kyd",
           "seconds": 210
         }
+      ],
+      "categories": [
+        "游戏",
+        "奇幻科幻"
+      ],
+      "colors": [
+        "金色",
+        "黑色"
+      ],
+      "tags": [
+        "战锤40000",
+        "战锤40K",
+        "Warhammer 40000",
+        "Warhammer 40K",
+        "人类帝皇",
+        "帝国",
+        "桌游"
       ]
     },
     {
@@ -5233,6 +5886,23 @@
           "artist": "Nicolas Garcia",
           "seconds": 279
         }
+      ],
+      "categories": [
+        "奇幻科幻"
+      ],
+      "colors": [
+        "青色",
+        "绿色",
+        "黑色"
+      ],
+      "tags": [
+        "克苏鲁",
+        "Cthulhu",
+        "洛夫克拉夫特",
+        "Lovecraft",
+        "拉莱耶",
+        "海洋",
+        "怪谈"
       ]
     },
     {
@@ -5329,6 +5999,24 @@
           "artist": "Jacek “Fragik” Rogal",
           "seconds": 94
         }
+      ],
+      "categories": [
+        "奇幻科幻",
+        "游戏"
+      ],
+      "colors": [
+        "黑色",
+        "红色",
+        "灰色"
+      ],
+      "tags": [
+        "SCP基金会",
+        "SCP Foundation",
+        "收容失效",
+        "Containment Breach",
+        "九尾狐",
+        "异常",
+        "怪谈"
       ]
     }
   ]
