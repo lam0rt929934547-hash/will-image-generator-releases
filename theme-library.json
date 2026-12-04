@@ -6369,6 +6369,123 @@
         "爱心出动",
         "卡通频道"
       ]
+    },
+    {
+      "id": "sanrio",
+      "name": "三丽鸥",
+      "short": "三丽鸥",
+      "description": "草莓野餐 · Hello Kitty 和伙伴们 · 动画片头 电台收录《KAWAII FESTIVAL》、玉桂狗动画主题曲和美乐蒂角色曲。",
+      "tone": "light",
+      "base": "#fff8f2",
+      "accent": "#ff928f",
+      "tag": "themes-sanrio-strawberry-20261204",
+      "file": "Will-Theme-sanrio.willtheme",
+      "bytes": 13792281,
+      "sha256": "28069b8b793bb541a82c693eb6285be2df8bcffeaff3e0b3f724a7c8c3d3b71d",
+      "entries": {
+        "renderer/appearance/media/editions/sanrio-hero.jpg": [
+          0,
+          147893
+        ],
+        "renderer/appearance/media/editions/sanrio-memory.jpg": [
+          147893,
+          76027
+        ],
+        "renderer/appearance/media/editions/sanrio-queue.jpg": [
+          223920,
+          333988
+        ],
+        "renderer/appearance/media/editions/sanrio-mark.png": [
+          557908,
+          9150
+        ],
+        "renderer/appearance/media/editions/sanrio-rail.png": [
+          567058,
+          43413
+        ],
+        "renderer/appearance/media/editions/sanrio-stage.png": [
+          610471,
+          155560
+        ],
+        "renderer/appearance/media/editions/sanrio-seal.png": [
+          766031,
+          26716
+        ],
+        "renderer/appearance/media/editions/sanrio-rope.png": [
+          792747,
+          151
+        ],
+        "renderer/appearance/themes/sanrio.css": [
+          792898,
+          18068
+        ],
+        "radio/audio/sanrio-festival.ogg": [
+          810966,
+          3089126
+        ],
+        "radio/audio/sanrio-cinnamon.ogg": [
+          3900092,
+          4658135
+        ],
+        "radio/audio/sanrio-melody.ogg": [
+          8558227,
+          3926852
+        ],
+        "renderer/appearance/media/sounds/sanrio-memory.wav": [
+          12485079,
+          1307202
+        ]
+      },
+      "preview": {
+        "image": "sanrio-873d0d32e3659b6448c7c364dbf7489e3a5f2e08cb23d9dc4d60b1603391b509.webp",
+        "audio": "sanrio-6612d1ba326b2ce4b5027b91d11d0abb4046fc571353e3946d0f59da932d5c70.wav"
+      },
+      "hero": "sanrio-hero.jpg",
+      "cue": "sanrio-memory.wav",
+      "tracks": [
+        {
+          "id": "sanrio-festival",
+          "file": "sanrio-festival.ogg",
+          "title": "KAWAII FESTIVAL",
+          "artist": "Sanrio Puroland",
+          "seconds": 152
+        },
+        {
+          "id": "sanrio-cinnamon",
+          "file": "sanrio-cinnamon.ogg",
+          "title": "キミのこと、だいだいすきだもん☆",
+          "artist": "シナモロール",
+          "seconds": 214
+        },
+        {
+          "id": "sanrio-melody",
+          "file": "sanrio-melody.ogg",
+          "title": "めろめろ♡マイメロディ",
+          "artist": "マイメロディ",
+          "seconds": 192
+        }
+      ],
+      "categories": [
+        "动漫",
+        "治愈"
+      ],
+      "colors": [
+        "粉色",
+        "红色",
+        "白色"
+      ],
+      "tags": [
+        "三丽鸥",
+        "Sanrio",
+        "Hello Kitty",
+        "凯蒂猫",
+        "布丁狗",
+        "玉桂狗",
+        "美乐蒂",
+        "酷洛米",
+        "草莓野餐",
+        "大耳狗"
+      ]
     }
   ]
 }
