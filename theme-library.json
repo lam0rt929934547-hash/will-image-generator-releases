@@ -8750,6 +8750,144 @@
           "seconds": 213
         }
       ]
+    },
+    {
+      "id": "monaco",
+      "name": "F1 摩纳哥 · 红色杆位",
+      "short": "F1 摩纳哥",
+      "description": "16 号法拉利沿摩纳哥街道压上路肩。碳纤维底色上，赛道轮廓和方向盘分列两侧，队列里是勒克莱尔主场夺冠的瞬间。点击播放 8 秒冲线集锦，听引擎加速和夺冠无线电。电台收录 F1 主题曲、发车配乐与电影原声。",
+      "categories": [
+        "体育"
+      ],
+      "colors": [
+        "红色",
+        "黑色",
+        "黄色"
+      ],
+      "tags": [
+        "F1",
+        "Formula 1",
+        "一级方程式",
+        "赛车",
+        "GP",
+        "摩纳哥大奖赛",
+        "蒙特卡洛",
+        "Monaco",
+        "2024",
+        "Charles Leclerc",
+        "勒克莱尔",
+        "法拉利",
+        "Ferrari",
+        "16",
+        "SF-24",
+        "街道赛",
+        "Brian Tyler",
+        "Hans Zimmer",
+        "深色"
+      ],
+      "tone": "dark",
+      "base": "#101116",
+      "accent": "#ff5957",
+      "tag": "themes-monaco-20261205",
+      "file": "Will-Theme-monaco.willtheme",
+      "bytes": 23251081,
+      "sha256": "91a80a248f9ae3bb133c9cf55f5ac6942442adae3ecf7be5a8e4f804949bc2a9",
+      "entries": {
+        "renderer/appearance/themes/monaco.css": [
+          0,
+          21101
+        ],
+        "renderer/appearance/media/editions/monaco-stage.png": [
+          21101,
+          722257
+        ],
+        "renderer/appearance/media/editions/monaco-pulse.png": [
+          743358,
+          62394
+        ],
+        "renderer/appearance/media/editions/monaco-rail.png": [
+          805752,
+          151050
+        ],
+        "renderer/appearance/media/editions/monaco-mark.png": [
+          956802,
+          1933
+        ],
+        "renderer/appearance/media/editions/monaco-seal.png": [
+          958735,
+          42579
+        ],
+        "renderer/appearance/media/editions/monaco-rope.png": [
+          1001314,
+          433
+        ],
+        "renderer/appearance/media/editions/monaco-hero.jpg": [
+          1001747,
+          291252
+        ],
+        "renderer/appearance/media/editions/monaco-queue.jpg": [
+          1292999,
+          102487
+        ],
+        "renderer/appearance/media/editions/monaco-story.webp": [
+          1395486,
+          4671884
+        ],
+        "renderer/appearance/media/editions/monaco-memory.jpg": [
+          6067370,
+          70564
+        ],
+        "renderer/appearance/media/sounds/monaco-cue.wav": [
+          6137934,
+          1411278
+        ],
+        "radio/audio/monaco-main.m4a": [
+          7549212,
+          5470679
+        ],
+        "radio/audio/monaco-grid.m4a": [
+          13019891,
+          4880911
+        ],
+        "radio/audio/monaco-zimmer.m4a": [
+          17900802,
+          5350279
+        ]
+      },
+      "preview": {
+        "image": "monaco-6a507b24a28e92ce7b969eb05a70514a67a21296506aa7810e38369e0e5909d1.webp",
+        "audio": "monaco-063ef58c1421997265c45e284dadfd1eb072d5fd8ca2dfceaaaa26a0e43242dc.wav"
+      },
+      "paletteColors": [
+        "红色",
+        "黑色",
+        "黄色"
+      ],
+      "hero": "monaco-hero.jpg",
+      "cue": "monaco-cue.wav",
+      "tracks": [
+        {
+          "id": "monaco-main",
+          "file": "monaco-main.m4a",
+          "title": "Formula 1 Theme",
+          "artist": "Brian Tyler",
+          "seconds": 195
+        },
+        {
+          "id": "monaco-grid",
+          "file": "monaco-grid.m4a",
+          "title": "F1 Starting Grid · 2023",
+          "artist": "Formula 1",
+          "seconds": 174
+        },
+        {
+          "id": "monaco-zimmer",
+          "file": "monaco-zimmer.m4a",
+          "title": "F1 · The Movie",
+          "artist": "Hans Zimmer",
+          "seconds": 190
+        }
+      ]
     }
   ]
 }
