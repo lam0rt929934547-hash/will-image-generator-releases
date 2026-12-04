@@ -5,7 +5,7 @@
       "id": "kittens",
       "name": "小猫午后",
       "short": "小猫午后",
-      "description": "奶油色猫舍、草莓软垫与一窝可以轻轻点醒的小猫。",
+      "description": "午后的窗台上，小猫蜷在草莓软垫旁。轻点猫咪，听它们用不同的叫声回应。电台有 7 首轻快小曲。",
       "tone": "light",
       "base": "#ffe7d4",
       "accent": "#995069",
@@ -114,9 +114,11 @@
         "橙色"
       ],
       "tags": [
-        "猫咪",
         "橘猫",
         "奶牛猫",
+        "毛线球",
+        "猫爪",
+        "猫咪",
         "狸花猫",
         "布偶猫",
         "暹罗猫",
@@ -126,7 +128,18 @@
         "小猫午后",
         "猫猫",
         "cat",
-        "kitten"
+        "kitten",
+        "喵星人",
+        "小奶猫",
+        "猫叫",
+        "呼噜",
+        "Carefree",
+        "Fluffing a Duck",
+        "可爱",
+        "猫舍",
+        "Life of Riley",
+        "Monkeys Spinning Monkeys",
+        "浅色"
       ]
     },
     {
@@ -239,7 +252,7 @@
       "id": "kda",
       "name": "英雄联盟 · K/DA",
       "short": "K/DA",
-      "description": "酒紫秀场后台、斜裁铂银票根与样片选签。",
+      "description": "紫色棱镜折射出舞台星光，K/DA 四人站在聚光灯下。电台收录《POP/STARS》《MORE》等 10 首。",
       "tone": "dark",
       "base": "#281522",
       "accent": "#dfb5cc",
@@ -329,24 +342,37 @@
         "紫色",
         "粉色",
         "银色",
-        "黑色"
+        "黑色",
+        "蓝色"
       ],
       "tags": [
         "英雄联盟",
+        "女团",
+        "阿狸",
+        "舞台",
         "K/DA",
         "League of Legends",
         "LOL",
-        "女团",
-        "舞台",
         "KDA",
-        "偶像"
+        "偶像",
+        "卡莎",
+        "伊芙琳",
+        "阿卡丽",
+        "Ahri",
+        "Kai'Sa",
+        "Evelynn",
+        "Akali",
+        "虚拟偶像",
+        "K/DA · Seraphine",
+        "THE BADDEST",
+        "深色"
       ]
     },
     {
       "id": "elden",
       "name": "艾尔登法环",
       "short": "艾尔登法环",
-      "description": "封面收进装备抽屉，黄铜槽口和蚀刻内框标出选中的物品。",
+      "description": "金色树枝在黑底上交织，法环和赐福印记点亮装备栏。电台收录《Elden Ring》《The Final Battle》等 12 首配乐。",
       "tone": "dark",
       "base": "#222321",
       "accent": "#cfb27b",
@@ -445,26 +471,40 @@
         "audio": "elden-45a3ecd63bb3051134b3d81e23e90363ac8311541d2846cd0f16e04d8a2badd5.wav"
       },
       "categories": [
-        "游戏"
+        "游戏",
+        "奇幻科幻"
       ],
       "colors": [
         "金色",
         "黑色"
       ],
       "tags": [
+        "黄金树",
+        "交界地",
+        "赐福",
+        "魂系",
         "艾尔登法环",
         "EldenRing",
         "法环",
-        "黄金树",
         "奇幻",
-        "魂系"
+        "老头环",
+        "褪色者",
+        "Erdtree",
+        "宫崎英高",
+        "黑金",
+        "玛莲妮亚",
+        "Malenia",
+        "Tsukasa Saitoh",
+        "Malenia, Blade of Miquella",
+        "Yuka Kitamura",
+        "深色"
       ]
     },
     {
       "id": "anpan",
       "name": "面包超人 · 面包工房",
       "short": "面包超人",
-      "description": "带遮阳棚的烘焙柜台、烤盘和撕口取餐单，红色搪瓷按钮按下时会下沉。",
+      "description": "条纹雨棚下，面包超人在烘焙柜台前飞过，输入框旁还能找到他的小头像。电台收录《面包超人进行曲》等 14 首歌。",
       "tone": "light",
       "base": "#fff1cd",
       "accent": "#b93829",
@@ -581,23 +621,37 @@
       "colors": [
         "红色",
         "橙色",
-        "米色"
+        "米色",
+        "黄色"
       ],
       "tags": [
+        "面包房",
+        "麦穗",
+        "条纹雨棚",
+        "烘焙",
         "Anpanman",
         "麵包超人",
-        "烘焙",
         "可爱",
         "面包超人",
         "儿童",
-        "治愈"
+        "治愈",
+        "アンパンマン",
+        "红豆面包超人",
+        "面包侠",
+        "果酱叔叔",
+        "日漫",
+        "アンパンマンのマーチ",
+        "ドリーミング",
+        "勇気りんりん",
+        "アンパンマンたいそう",
+        "浅色"
       ]
     },
     {
       "id": "star",
       "name": "英雄联盟 · 星之守护者",
       "short": "星之守护者",
-      "description": "早樱色通信器使用成对导航键，当前图层和属性共享星徽。",
+      "description": "粉紫星轨环绕云海，翼形星徽点亮侧栏。电台收录《Burning Bright》和《Everything Goes On》。",
       "tone": "light",
       "base": "#f8eaf3",
       "accent": "#844474",
@@ -696,19 +750,30 @@
         "蓝色"
       ],
       "tags": [
+        "英雄联盟",
+        "魔法少女",
+        "星徽",
+        "云海",
         "星之守护者",
         "StarGuardian",
-        "英雄联盟",
         "LOL",
-        "魔法少女",
-        "云海"
+        "星守",
+        "League of Legends",
+        "拳头游戏",
+        "流星",
+        "拉克丝",
+        "星空",
+        "星之守护者2022",
+        "Porter Robinson",
+        "A New Horizon",
+        "浅色"
       ]
     },
     {
       "id": "kitty",
       "name": "Hello Kitty",
       "short": "Hello Kitty",
-      "description": "红蝴蝶结、格纹信封与烫红邮戳。轻点 Kitty 收下一封信。",
+      "description": "凯蒂猫守在红白格纹的小邮局里。轻点戴红蝴蝶结的 Kitty，收下一封信。电台收录《樱桃信笺》等 12 首。",
       "tone": "light",
       "base": "#fff3ed",
       "accent": "#af2244",
@@ -805,23 +870,32 @@
       "colors": [
         "红色",
         "粉色",
-        "米色"
+        "米色",
+        "白色"
       ],
       "tags": [
-        "Hello Kitty",
-        "凯蒂猫",
         "三丽鸥",
-        "Sanrio",
+        "凯蒂猫",
         "蝴蝶结",
+        "信封",
+        "Hello Kitty",
+        "Sanrio",
         "HelloKitty",
-        "可爱"
+        "可爱",
+        "吉蒂猫",
+        "ハローキティ",
+        "Kitty猫",
+        "Hello World",
+        "Hello, Friend! · Island Adventure",
+        "MYLK & Phill Boucher",
+        "浅色"
       ]
     },
     {
       "id": "daidai",
       "name": "猪猪侠 · 小呆呆",
       "short": "小呆呆",
-      "description": "薄荷绿实验桌、透明观察窗和小呆呆的泡泡。",
+      "description": "小呆呆在薄荷绿实验室里玩泡泡，量瓶与分子图案围着观察窗。电台收录《小英雄大肚腩》《超级棒棒糖》等 12 首。",
       "tone": "light",
       "base": "#e5f5ef",
       "accent": "#226345",
@@ -919,17 +993,26 @@
         "黄色"
       ],
       "tags": [
-        "小呆呆",
         "猪猪侠",
+        "泡泡",
+        "实验室",
+        "国漫",
+        "小呆呆",
         "GGBond",
-        "国产动画"
+        "国产动画",
+        "国产动漫",
+        "卡通",
+        "泡泡工作桌",
+        "陈洁丽",
+        "周游格",
+        "浅色"
       ]
     },
     {
       "id": "hawkins",
       "name": "怪奇物语",
       "short": "怪奇物语",
-      "description": "红色剧名与霍金斯群像。队列空闲时，Q 版小队会在右侧集合。",
+      "description": "霍金斯的松林在上下两个世界里倒映，红色裂隙穿过片名。队列空闲时，小队在右侧集合。电台有 22 首配乐和歌曲。",
       "tone": "dark",
       "base": "#101923",
       "accent": "#f8877c",
@@ -1064,25 +1147,41 @@
         "audio": "hawkins-e3e74ec51efb01cb7bbdd83f386f6961ae8a1f9c2443b09f40fe9504fe156a97.wav"
       },
       "categories": [
-        "影视"
+        "影视",
+        "奇幻科幻"
       ],
       "colors": [
         "红色",
         "黑色"
       ],
       "tags": [
+        "霍金斯",
+        "颠倒世界",
+        "美剧",
+        "彩灯",
         "怪奇物语",
         "StrangerThings",
-        "霍金斯",
-        "美剧",
-        "科幻"
+        "科幻",
+        "十一",
+        "小十一",
+        "Eleven",
+        "倒置世界",
+        "逆世界",
+        "Upside Down",
+        "惊悚",
+        "Netflix",
+        "悬疑",
+        "午夜转接台",
+        "Kyle Dixon & Michael Stein",
+        "Kids",
+        "深色"
       ]
     },
     {
       "id": "pochacco",
       "name": "帕恰狗 · 绿茵俱乐部",
       "short": "帕恰狗",
-      "description": "薄荷绿球场、球衣号码牌和帕恰狗的头球。",
+      "description": "帕恰狗在薄荷绿球场上跃起顶球，角旗和白线一路延伸到队列。打开电台，听一首《四叶草开球》。",
       "tone": "light",
       "base": "#faf3da",
       "accent": "#19584b",
@@ -1138,7 +1237,8 @@
       },
       "categories": [
         "动漫",
-        "治愈"
+        "治愈",
+        "体育"
       ],
       "colors": [
         "绿色",
@@ -1146,20 +1246,31 @@
         "米色"
       ],
       "tags": [
-        "Pochacco",
         "三丽鸥",
+        "足球",
+        "绿茵场",
+        "四叶草",
+        "Pochacco",
         "Sanrio",
         "帕恰",
-        "足球",
         "可爱",
-        "帕恰狗"
+        "帕恰狗",
+        "帕查狗",
+        "帕恰犬",
+        "波恰狗",
+        "ポチャッコ",
+        "帕洽狗",
+        "运动",
+        "小狗",
+        "Life of Riley",
+        "浅色"
       ]
     },
     {
       "id": "milkfrog",
       "name": "奶蛙 · 偷看俱乐部",
       "short": "奶蛙",
-      "description": "黄油色的肚皮、偷偷转动的绿眼睛。点一下听它捧腹大笑。",
+      "description": "奶龙从画布边缘探头，队列和输入框旁还藏着不同的表情。点一下听它捧腹大笑，电台里有《池边放空》等 5 首曲子。",
       "tone": "light",
       "base": "#fff3bc",
       "accent": "#315b32",
@@ -1263,19 +1374,30 @@
         "米色"
       ],
       "tags": [
-        "奶蛙",
         "奶龙",
         "表情包",
         "偷看",
+        "大笑",
+        "奶蛙",
         "治愈",
-        "青蛙"
+        "青蛙",
+        "Nailong",
+        "奶隆",
+        "小黄龙",
+        "黄胖子",
+        "奶龙表情包",
+        "搞笑",
+        "可爱",
+        "Sneaky Snitch",
+        "Fluffing a Duck",
+        "浅色"
       ]
     },
     {
       "id": "tiga",
       "name": "迪迦奥特曼",
       "short": "迪迦",
-      "description": "城市夜色里，迪迦侧身回望。银紫肩甲随呼吸起伏，流光掠过头盔。",
+      "description": "城市夜色里，迪迦侧身回望，银紫光带从计时器向两侧延伸。电台收录《TAKE ME HIGHER》《奇迹再现》和《永远的奥特曼》。",
       "tone": "dark",
       "base": "#111322",
       "accent": "#aa9bff",
@@ -1363,17 +1485,28 @@
         "红色"
       ],
       "tags": [
+        "光之巨人",
+        "特摄",
+        "大古",
+        "计时器",
         "迪迦奥特曼",
         "UltramanTiga",
-        "特摄",
-        "光之巨人"
+        "超人迪加",
+        "ウルトラマンティガ",
+        "圆大古",
+        "胜利队",
+        "童年",
+        "神光棒",
+        "V6",
+        "毛华锋",
+        "深色"
       ]
     },
     {
       "id": "ironman",
       "name": "漫威 · 钢铁侠",
       "short": "钢铁侠",
-      "description": "面甲升起，托尼胸口的弧光随呼吸明灭。点击展开红金面甲，定格在终局之战的最后一个响指，保留小罗伯特·唐尼的电影原声。电台共 8 首。",
+      "description": "红金面甲升起，胸口的反应堆亮起。点击重温《终局之战》的最后一个响指和唐尼的电影原声。电台精选 8 首歌曲与配乐。",
       "tone": "dark",
       "base": "#281619",
       "accent": "#ffc56b",
@@ -1524,20 +1657,34 @@
       ],
       "tags": [
         "漫威",
+        "托尼",
+        "复仇者联盟",
+        "响指",
         "钢铁侠",
         "IronMan",
         "TonyStark",
         "托尼斯塔克",
-        "复仇者联盟",
         "复联",
-        "Marvel"
+        "Marvel",
+        "小罗伯特唐尼",
+        "Robert Downey Jr",
+        "钢铁人",
+        "方舟反应堆",
+        "Avengers",
+        "MCU",
+        "ACDC",
+        "Back in Black",
+        "红金装甲",
+        "Shoot to Thrill",
+        "Black Sabbath",
+        "深色"
       ]
     },
     {
       "id": "spiderthree",
       "name": "漫威 · 蜘蛛侠：英雄无归",
       "short": "英雄无归",
-      "description": "月下落地，蛛丝拉开三代蜘蛛侠同框的瞬间。点击播放「能力越大，责任越大」英文电影对白。离线电台按三代彼得登场顺序，收录八部电影的十二首配乐和歌曲。",
+      "description": "蛛丝掠过城市上空，点击看三代蜘蛛侠同框，听「能力越大，责任越大」英文对白。电台精选八部电影的 12 首歌曲和配乐。",
       "tone": "dark",
       "base": "#101c31",
       "accent": "#9ccfff",
@@ -1732,19 +1879,35 @@
       ],
       "tags": [
         "漫威",
+        "三代同框",
+        "彼得帕克",
+        "蛛丝",
         "蜘蛛侠",
         "SpiderMan",
         "NoWayHome",
         "英雄无归",
         "荷兰弟",
-        "Marvel"
+        "Marvel",
+        "托比马奎尔",
+        "加菲",
+        "安德鲁加菲尔德",
+        "汤姆赫兰德",
+        "Peter Parker",
+        "蜘蛛人",
+        "超凡蜘蛛侠",
+        "蜘蛛侠3",
+        "Danny Elfman",
+        "Hero",
+        "Vindicated",
+        "Dashboard Confessional",
+        "深色"
       ]
     },
     {
       "id": "falcons",
       "name": "Team Falcons · 科隆 Major",
       "short": "科隆猎鹰",
-      "description": "黑金队服五人定妆照。点击展开金翼，定格科隆捧杯瞬间，响起 NiKo 夺冠时的现场解说与欢呼。",
+      "description": "五人身着黑金队服亮相。点击展开金翼，重温科隆捧杯时的解说与欢呼。电台收录《We Are Falcons》和科隆开场曲。",
       "tone": "dark",
       "base": "#10201f",
       "accent": "#f4cf89",
@@ -1830,24 +1993,35 @@
         "黑色"
       ],
       "tags": [
-        "Team Falcons",
         "猎鹰",
         "CS2",
-        "Counter-Strike",
-        "Major",
         "科隆",
         "NiKo",
+        "Team Falcons",
+        "Counter-Strike",
+        "Major",
         "Falcon",
         "Falcons",
         "CounterStrike",
-        "反恐精英"
+        "反恐精英",
+        "猎鹰队",
+        "猎鹰战队",
+        "反恐精英2",
+        "Counter Strike 2",
+        "CSGO",
+        "尼公子",
+        "电子竞技",
+        "冠军",
+        "ESL One Cologne 2017 · Opening Ceremony",
+        "TheFatRat",
+        "深色"
       ]
     },
     {
       "id": "mane-six",
       "name": "小马宝莉 · 友谊是魔法",
       "short": "小马宝莉",
-      "description": "六位伙伴在坎特洛特的朝阳里合影，轮流眨眼。点击重温片头曲。",
+      "description": "彩虹下，六位伙伴在坎特洛特合影。点击重温动画片头。电台另有《This Day Aria》和《Winter Wrap Up》。",
       "tone": "light",
       "base": "#fff4f6",
       "accent": "#884571",
@@ -1931,7 +2105,8 @@
         }
       ],
       "categories": [
-        "动漫"
+        "动漫",
+        "治愈"
       ],
       "colors": [
         "粉色",
@@ -1939,20 +2114,34 @@
         "多彩"
       ],
       "tags": [
-        "小马宝莉",
         "彩虹小马",
+        "紫悦",
+        "云宝",
+        "友谊",
+        "小马宝莉",
         "MyLittlePony",
         "ManeSix",
         "MLP",
-        "友谊",
-        "魔法"
+        "魔法",
+        "碧琪",
+        "苹果嘉儿",
+        "柔柔",
+        "珍奇",
+        "暮光闪闪",
+        "小马利亚",
+        "Twilight Sparkle",
+        "Rainbow Dash",
+        "Pinkie Pie",
+        "六主角",
+        "Friendship Is Magic · Theme Song",
+        "浅色"
       ]
     },
     {
       "id": "makima",
       "name": "电锯人 · 玛奇玛",
       "short": "玛奇玛",
-      "description": "环瞳注视、发梢轻摆。轻点画面，斜切分镜拉近双眼，玛奇玛在重拍上抬手「Bang」。黑白漫画纸面、锯齿控制条与公安档案风面板。",
+      "description": "黑白漫画分镜两侧垂着锁链。轻点画面，镜头拉近玛奇玛的环形瞳孔，她跟着重拍抬手说出「Bang」。",
       "tone": "light",
       "base": "#f4f4f4",
       "accent": "#171717",
@@ -2018,19 +2207,32 @@
       ],
       "tags": [
         "电锯人",
+        "环形瞳孔",
+        "锁链",
+        "Bang",
         "链锯人",
         "Chainsaw Man",
         "玛奇玛",
         "Makima",
         "漫画",
-        "黑白"
+        "黑白",
+        "玛奇马",
+        "玛琪玛",
+        "真纪真",
+        "マキマ",
+        "支配恶魔",
+        "支配之恶魔",
+        "藤本树",
+        "公安",
+        "红色同心环",
+        "浅色"
       ]
     },
     {
       "id": "gojo",
       "name": "咒术回战 · 五条悟",
       "short": "五条悟",
-      "description": "动画第七集，五条悟摘下眼罩，抬眼轻笑。点击后苍蓝光环从瞳孔展开，定格在他结印的瞬间。保留「领域展开·无量空处」日语原声和三首电台曲。",
+      "description": "五条悟摘下眼罩，抬眼轻笑。点击展开苍蓝光环，听「领域展开·无量空处」日语原声。电台有《青のすみか》等 3 首。",
       "tone": "dark",
       "base": "#0a1020",
       "accent": "#78e5fc",
@@ -2135,18 +2337,35 @@
       ],
       "tags": [
         "咒术回战",
+        "六眼",
+        "领域展开",
+        "无量空处",
         "五条悟",
         "Gojo Satoru",
         "Jujutsu Kaisen",
-        "六眼",
-        "苍蓝"
+        "苍蓝",
+        "五条老师",
+        "五條悟",
+        "Satoru Gojo",
+        "咒回",
+        "无下限",
+        "怀玉玉折",
+        "青之所在",
+        "虚式茈",
+        "Judas",
+        "最强",
+        "日漫",
+        "桶狭間ありさ",
+        "キタニタツヤ",
+        "Lady Gaga",
+        "深色"
       ]
     },
     {
       "id": "saitama",
       "name": "一拳超人 · 埼玉",
       "short": "埼玉",
-      "description": "埼玉拎菜回家，白披风和购物袋随风轻摆。点击触发「认真一拳」和片头原声，电台收录《THE HERO!!》《正義執行》和《Painkiller》。",
+      "description": "埼玉拎着购物袋回家，白披风在风里扬起。点击触发「认真一拳」和片头原声，电台收录《THE HERO!!》等 3 首。",
       "tone": "light",
       "base": "#f1e5cd",
       "accent": "#a22320",
@@ -2259,19 +2478,35 @@
       ],
       "tags": [
         "一拳超人",
+        "认真一拳",
+        "披风",
+        "漫画",
         "一击男",
         "琦玉",
         "埼玉",
         "Saitama",
         "One Punch Man",
-        "认真一拳"
+        "琦玉老师",
+        "埼玉老师",
+        "光头披风侠",
+        "秃头披风侠",
+        "OPM",
+        "ワンパンマン",
+        "正义执行",
+        "正義執行",
+        "Painkiller",
+        "JAM Project",
+        "Theme of ONE PUNCH MAN ～正義執行～",
+        "宮崎 誠",
+        "Three Days Grace",
+        "浅色"
       ]
     },
     {
       "id": "soul-zero",
       "name": "影之刃零 · 魂",
       "short": "魂",
-      "description": "两道朱红残光划过墨色，画面停在斗笠下的魂。点击只播放「灭烛见真火，忘剑得神兵」中文原声。电台保留三首游戏原曲。",
+      "description": "朱日悬在墨色山峦间，斗笠下露出魂的侧脸。点击听「灭烛见真火，忘剑得神兵」中文原声。电台收录 3 首游戏原曲。",
       "tone": "dark",
       "base": "#121616",
       "accent": "#d7c9a7",
@@ -2379,19 +2614,34 @@
         "米色"
       ],
       "tags": [
+        "武侠",
+        "水墨",
+        "斗笠",
+        "朱砂",
         "影之刃零",
         "Phantom Blade Zero",
         "魂",
-        "武侠",
-        "水墨",
-        "国产游戏"
+        "国产游戏",
+        "影之刃0",
+        "Phantom Blade 0",
+        "PBZero",
+        "国风",
+        "动作游戏",
+        "暗黑武侠",
+        "古琴",
+        "心湖",
+        "国产单机",
+        "薄彩生",
+        "Blaze of Vengeance",
+        "张靓颖",
+        "深色"
       ]
     },
     {
       "id": "gta-vi",
       "name": "GTA VI · 杰森和露西娅",
       "short": "杰森和露西娅",
-      "description": "玻璃门向两侧弹开，露西娅和杰森在逆光中并肩站定。点击播放 Tom Petty《Love Is a Long Road》短奏。电台保留三首原曲。",
+      "description": "落日下，杰森和露西娅倚着车身。点击切到推门后并肩站定的瞬间，响起《Love Is a Long Road》。电台有 3 首歌。",
       "tone": "dark",
       "base": "#201b35",
       "accent": "#7ee9dc",
@@ -2495,21 +2745,40 @@
         "粉色"
       ],
       "tags": [
+        "罪恶都市",
+        "侠盗猎车手",
+        "杰森",
+        "露西娅",
         "GTA 6",
         "GTA VI",
-        "侠盗猎车手",
         "Grand Theft Auto",
-        "罪恶都市",
-        "露西娅",
-        "杰森",
-        "Rockstar"
+        "Rockstar",
+        "Grand Theft Auto VI",
+        "Grand Theft Auto 6",
+        "侠盗飞车",
+        "侠盗猎车手6",
+        "给他爱6",
+        "迈阿密",
+        "Vice City",
+        "Lucia",
+        "Jason",
+        "R星",
+        "摇滚星",
+        "棕榈树",
+        "霓虹",
+        "Tom Petty",
+        "Hot Together",
+        "The Pointer Sisters",
+        "Out of Touch",
+        "Daryl Hall & John Oates",
+        "深色"
       ]
     },
     {
       "id": "zhenhuan",
       "name": "甄嬛传 · 甄嬛",
       "short": "甄嬛",
-      "description": "惊鸿舞回眸，金羽开宫门。果郡王宣读封号中的姓名，甄嬛以太后之身回应。电台保留《倚梅听雪》《一袖惊鸿》。",
+      "description": "海棠与金色窗棂衬着惊鸿舞回眸。点击听果郡王念出甄嬛的封号，再听太后回应。电台收录《倚梅听雪》和《一袖惊鸿》。",
       "tone": "light",
       "base": "#f4e6dd",
       "accent": "#963356",
@@ -2602,20 +2871,32 @@
         "米色"
       ],
       "tags": [
-        "甄嬛传",
-        "后宫甄嬛传",
         "古装",
         "宫廷",
-        "国剧",
         "惊鸿舞",
-        "Empresses in the Palace"
+        "果郡王",
+        "甄嬛传",
+        "后宫甄嬛传",
+        "国剧",
+        "Empresses in the Palace",
+        "甄环传",
+        "嬛嬛",
+        "孙俪",
+        "熹贵妃",
+        "宫斗",
+        "清宫",
+        "国风",
+        "古风",
+        "甄嬛傳",
+        "Will Theme Radio",
+        "浅色"
       ]
     },
     {
       "id": "daenerys",
       "name": "权力的游戏 · 龙妈",
       "short": "龙妈",
-      "description": "丹妮莉丝银发正面肖像，幼龙留在任务队列。电台仅收录 Ramin Djawadi 的《Main Title》。点击后响起「Dracarys」，火光划过，定格在成年卓耿喷吐龙焰的瞬间。",
+      "description": "银发的丹妮莉丝望向前方，幼龙守在队列里。点击听「Dracarys」，看成年卓耿喷出龙焰。电台播放剧集主题曲《Main Title》。",
       "tone": "dark",
       "base": "#151517",
       "accent": "#f7c092",
@@ -2689,7 +2970,8 @@
         }
       ],
       "categories": [
-        "影视"
+        "影视",
+        "奇幻科幻"
       ],
       "colors": [
         "黑色",
@@ -2698,19 +2980,32 @@
       ],
       "tags": [
         "权力的游戏",
-        "权游",
         "龙妈",
+        "卓耿",
+        "龙焰",
+        "权游",
         "丹妮莉丝",
         "Game of Thrones",
         "Daenerys Targaryen",
-        "奇幻"
+        "奇幻",
+        "权利的游戏",
+        "冰与火之歌",
+        "丹妮莉丝坦格利安",
+        "Khaleesi",
+        "Drogon",
+        "GOT",
+        "龙女",
+        "龙石岛",
+        "美剧",
+        "Ramin Djawadi",
+        "深色"
       ]
     },
     {
       "id": "harry",
       "name": "哈利波特 · 哈利",
       "short": "哈利",
-      "description": "红金围巾、海德薇和初入学的哈利。点击听分院帽喊出「Gryffindor!」，定格在大礼堂的笑容。电台收录八部电影的 12 首原声。",
+      "description": "哈利戴着红金围巾，海德薇陪在身边。点击听分院帽喊出「Gryffindor!」。电台精选八部电影的 12 首配乐。",
       "tone": "dark",
       "base": "#33191f",
       "accent": "#eac284",
@@ -2901,7 +3196,8 @@
         }
       ],
       "categories": [
-        "影视"
+        "影视",
+        "奇幻科幻"
       ],
       "colors": [
         "红色",
@@ -2909,19 +3205,35 @@
         "黑色"
       ],
       "tags": [
+        "霍格沃茨",
+        "格兰芬多",
+        "海德薇",
+        "分院帽",
         "哈利波特",
         "Harry Potter",
-        "霍格沃茨",
         "Hogwarts",
-        "格兰芬多",
-        "魔法"
+        "魔法",
+        "哈波",
+        "哈利波特与魔法石",
+        "哈利波特系列",
+        "Hedwig",
+        "HP",
+        "猫头鹰",
+        "金色飞贼",
+        "魔法世界",
+        "魔法学校",
+        "Hedwig's Theme",
+        "John Williams",
+        "Harry's Wondrous World",
+        "Fawkes the Phoenix",
+        "深色"
       ]
     },
     {
       "id": "genji",
       "name": "守望先锋 · 源氏",
       "short": "源氏",
-      "description": "花村夜樱下，源氏面罩微光起伏。点击展开《双龙》绿龙定格与日语原声。电台收录 94 首系列配乐。",
+      "description": "花村夜樱下，面罩泛起绿光。点击重温《双龙》中的绿龙和源氏的日语原声。电台收录《Hanamura》等 94 首系列配乐。",
       "tone": "dark",
       "base": "#201d32",
       "accent": "#c1f953",
@@ -4019,23 +4331,39 @@
       "colors": [
         "绿色",
         "紫色",
-        "黑色"
+        "黑色",
+        "粉色"
       ],
       "tags": [
         "守望先锋",
+        "花村",
+        "双龙",
+        "夜樱",
         "Overwatch",
         "OW",
         "源氏",
         "Genji",
-        "花村",
-        "双龙"
+        "岛田源氏",
+        "岛田兄弟",
+        "OW2",
+        "Overwatch 2",
+        "Genji Shimada",
+        "暴雪",
+        "忍者",
+        "樱花",
+        "Derek Duke",
+        "Dragons",
+        "Neal Acree",
+        "Cyber Demon Genji",
+        "Adam Burgess",
+        "深色"
       ]
     },
     {
       "id": "pikachu",
       "name": "宝可梦 · 皮卡丘",
       "short": "皮卡丘",
-      "description": "小智和皮卡丘笑着靠在一起。点击打开精灵球，重现决赛放电瞬间。电台含 15 首日英动画歌曲和游戏原声。",
+      "description": "小智和皮卡丘笑着靠在一起。点击打开精灵球，重温决赛放电的瞬间。电台收录 15 首日英动画歌曲和游戏配乐。",
       "tone": "light",
       "base": "#eaf7ff",
       "accent": "#145984",
@@ -4270,6 +4598,9 @@
       ],
       "tags": [
         "宝可梦",
+        "小智",
+        "精灵球",
+        "十万伏特",
         "精灵宝可梦",
         "神奇宝贝",
         "口袋妖怪",
@@ -4277,14 +4608,27 @@
         "Pokémon",
         "Pikachu",
         "皮卡丘",
-        "小智"
+        "宠物小精灵",
+        "比卡丘",
+        "皮神",
+        "ピカチュウ",
+        "ポケモン",
+        "皮卡丘和小智",
+        "Ash Ketchum",
+        "电气鼠",
+        "めざせポケモンマスター",
+        "松本梨香",
+        "Pokémon Theme",
+        "Jason Paige",
+        "タイプ：ワイルド",
+        "浅色"
       ]
     },
     {
       "id": "batman",
       "name": "DC · 新蝙蝠侠（罗伯特·帕丁森）",
       "short": "新蝙蝠侠",
-      "description": "红雨笼罩哥谭，披风随呼吸起伏。点击听帕丁森原声，视角翻转，定格在倒悬的火海。电台收录 29 首电影配乐与 Nirvana《Something in the Way》。",
+      "description": "红雨落在哥谭，蝙蝠灯穿过云层。点击听帕丁森的电影原声，看火海倒悬。电台共 30 首，含涅槃乐队的《Something in the Way》。",
       "tone": "dark",
       "base": "#211416",
       "accent": "#ff8073",
@@ -4676,20 +5020,31 @@
         "黑色"
       ],
       "tags": [
+        "DC",
+        "哥谭",
+        "黑暗骑士",
+        "帕丁森",
         "蝙蝠侠",
         "新蝙蝠侠",
         "The Batman",
-        "DC",
         "罗伯特帕丁森",
-        "哥谭",
-        "黑暗骑士"
+        "布鲁斯韦恩",
+        "Bruce Wayne",
+        "Robert Pattinson",
+        "Gotham",
+        "蝙蝠侠2022",
+        "雨夜",
+        "Nirvana",
+        "Michael Giacchino",
+        "Can't Fight City Halloween",
+        "深色"
       ]
     },
     {
       "id": "jotaro",
       "name": "JOJO 的奇妙冒险 · 空条承太郎",
       "short": "承太郎",
-      "description": "第三部开罗决战。黑色帽檐下，衣领和金链随呼吸微动。点击召唤白金之星，紫色光带掠过，接日语原声欧拉连喊。",
+      "description": "黑色帽檐、金链和紫色星纹勾勒出开罗决战。点击听承太郎召唤白金之星，紧接一连串日语原声「欧拉欧拉」。",
       "tone": "dark",
       "base": "#1a1720",
       "accent": "#f6cc7b",
@@ -4751,18 +5106,30 @@
       ],
       "tags": [
         "JOJO",
+        "白金之星",
+        "星尘斗士",
+        "欧拉",
         "JoJo’s Bizarre Adventure",
         "空条承太郎",
         "Jotaro Kujo",
-        "白金之星",
-        "星尘斗士"
+        "空條承太郎",
+        "乔乔的奇妙冒险",
+        "JOJO第三部",
+        "星尘远征军",
+        "星尘十字军",
+        "替身",
+        "Star Platinum",
+        "Stardust Crusaders",
+        "オラオラ",
+        "ORA ORA",
+        "深色"
       ]
     },
     {
       "id": "classic-forest",
       "name": "经典浅色 · 暖白森林绿",
       "short": "经典浅色",
-      "description": "暖白底色与森林绿，搭配远山、晨光和蕨叶。轻点新芽，听林间鸟鸣。独立安装后可在主题库更新。",
+      "description": "暖白纸面上，晨光越过层层山脊，蕨叶从两侧伸展。轻点新芽，听一声林间鸟鸣。安装后可从主题库更新。",
       "tone": "light",
       "base": "#f7f7f2",
       "accent": "#225a46",
@@ -4811,21 +5178,36 @@
         "米色"
       ],
       "tags": [
-        "基础主题",
         "浅色",
-        "暖白",
         "森林绿",
+        "蕨叶",
+        "鸟鸣",
+        "基础主题",
+        "暖白",
         "Forest",
         "极简",
         "自然",
-        "蕨叶"
+        "明亮",
+        "原版",
+        "默认",
+        "内置",
+        "自带",
+        "自然风",
+        "山林",
+        "经典白",
+        "浅色模式",
+        "Light",
+        "Forest Green",
+        "极简风",
+        "亮色",
+        "白天"
       ]
     },
     {
       "id": "classic-charcoal",
       "name": "经典深色 · 暖炭黑金",
       "short": "经典深色",
-      "description": "暖炭底色与哑金，搭配月相、星点和山际线。轻点弯月，听月光铃音。独立安装后可在主题库更新。",
+      "description": "暖炭色的夜空里，哑金弯月照着山脊。轻点月牙，听一声清亮的月光铃。安装后可从主题库更新。",
       "tone": "dark",
       "base": "#191918",
       "accent": "#d3b476",
@@ -4874,20 +5256,35 @@
         "灰色"
       ],
       "tags": [
-        "基础主题",
         "深色",
-        "夜间",
         "暖炭",
+        "弯月",
+        "星空",
+        "基础主题",
+        "夜间",
         "月相",
         "Charcoal",
-        "极简"
+        "极简",
+        "暗色",
+        "暗黑",
+        "夜间模式",
+        "默认",
+        "原版",
+        "内置",
+        "自带",
+        "深色模式",
+        "Dark",
+        "Charcoal Gold",
+        "经典黑",
+        "极简风",
+        "黑夜"
       ]
     },
     {
       "id": "luffy",
       "name": "海贼王 · 路飞",
       "short": "路飞",
-      "description": "向着新世界。海图、罗盘和草帽旗环绕草地上的路飞，点击切换五档大笑，播放第 1071 集日语原声。电台收录《We Are!》《We Go!》《OVER THE TOP》三首动画片头曲。",
+      "description": "路飞躺在草地上，海图和草帽旗分列两侧。点击切到五档大笑，听第 1071 集日语原声。电台收录《We Are!》等 3 首片头曲。",
       "tone": "dark",
       "base": "#071e2a",
       "accent": "#82e3d6",
@@ -4991,20 +5388,41 @@
         "蓝色"
       ],
       "tags": [
-        "海贼王",
         "航海王",
+        "草帽",
+        "五档",
+        "尼卡",
+        "海贼王",
         "One Piece",
         "路飞",
         "Luffy",
-        "草帽",
-        "五档"
+        "蒙奇D路飞",
+        "鲁夫",
+        "路飛",
+        "五挡",
+        "太阳神尼卡",
+        "草帽团",
+        "草帽海贼团",
+        "航海图",
+        "Monkey D Luffy",
+        "Gear 5",
+        "Gear Five",
+        "Nika",
+        "We Go!",
+        "OVER THE TOP",
+        "新世界",
+        "海贼王五档",
+        "ウィーアー！ (We Are!)",
+        "きただにひろし",
+        "ウィーゴー！ (We Go!)",
+        "深色"
       ]
     },
     {
       "id": "naruto",
       "name": "火影忍者 · 鸣人",
       "short": "鸣人",
-      "description": "木叶黄昏。点击鸣人，红袍仙人归来，响起「这就是我的忍道」日语原声。电台收录《青鸟》《Sign》《シルエット》。",
+      "description": "木叶村迎来黄昏。点击鸣人，切到红袍仙人归来的画面，听「这就是我的忍道」日语原声。电台收录《青鸟》《Sign》和《シルエット》。",
       "tone": "dark",
       "base": "#1c1822",
       "accent": "#ffaf50",
@@ -5105,19 +5523,36 @@
       ],
       "tags": [
         "火影忍者",
+        "木叶",
+        "仙人模式",
+        "忍道",
         "火影",
         "Naruto",
         "鸣人",
         "漩涡鸣人",
-        "木叶",
-        "仙人模式"
+        "仙人鸣人",
+        "旋涡鸣人",
+        "鸣人仙人模式",
+        "疾风传",
+        "火影忍者疾风传",
+        "Naruto Uzumaki",
+        "Sage Mode",
+        "Blue Bird",
+        "Silhouette",
+        "剪影",
+        "ブルーバード（青鸟）",
+        "いきものがかり",
+        "FLOW",
+        "シルエット (Silhouette)",
+        "KANA-BOON",
+        "深色"
       ]
     },
     {
       "id": "ichigo",
       "name": "死神 · 一护",
       "short": "一护",
-      "description": "死神代行。点击一护，在千本樱中卍解，播放日语原声。电台收录《＊〜アスタリスク〜》《D-tecnoLife》《Rolling Star》。",
+      "description": "橙黑漫画格里，一护回头一笑。点击看他在千本樱中卍解，听日语原声。电台收录《D-tecnoLife》等 3 首片头曲。",
       "tone": "dark",
       "base": "#181716",
       "accent": "#ffa62f",
@@ -5218,18 +5653,35 @@
       ],
       "tags": [
         "死神",
+        "卍解",
+        "千本樱",
+        "虚化面具",
         "境·界",
         "BLEACH",
         "黑崎一护",
         "Ichigo Kurosaki",
-        "卍解"
+        "死神代行",
+        "黑崎一護",
+        "万解",
+        "卍解一护",
+        "天锁斩月",
+        "朽木白哉",
+        "Kurosaki Ichigo",
+        "Bankai",
+        "アスタリスク",
+        "Asterisk",
+        "ORANGE RANGE",
+        "UVERworld",
+        "Rolling Star",
+        "YUI",
+        "深色"
       ]
     },
     {
       "id": "kimetsu",
       "name": "鬼灭之刃",
       "short": "鬼灭",
-      "description": "无限城 · 点击主画面触发火之神神乐。电台收录《紅蓮華》《残響散歌》《絆ノ奇跡》。",
+      "description": "无限城的灯笼照亮两排角色分镜。点击看炭治郎使出「火之神神乐·火车」，听日语原声。电台收录《紅蓮華》等 3 首动画歌曲。",
       "tone": "dark",
       "base": "#170f10",
       "accent": "#ffb958",
@@ -5329,20 +5781,36 @@
         "黑色"
       ],
       "tags": [
+        "无限城",
+        "炭治郎",
+        "火之神神乐",
+        "鬼杀队",
         "鬼灭之刃",
         "鬼滅の刃",
         "Demon Slayer",
         "Kimetsu no Yaiba",
-        "炭治郎",
-        "火之神神乐",
-        "无限城"
+        "灶门炭治郎",
+        "祢豆子",
+        "灶门祢豆子",
+        "水之呼吸",
+        "红莲华",
+        "残响散歌",
+        "残響散歌",
+        "絆ノ奇跡",
+        "Tanjiro",
+        "Nezuko",
+        "日之呼吸",
+        "LiSA",
+        "Aimer",
+        "MAN WITH A MISSION × milet",
+        "深色"
       ]
     },
     {
       "id": "itachi",
       "name": "火影忍者 · 宇智波鼬",
       "short": "鼬",
-      "description": "血月鸦影 · 点击鼬，重温最后一次点额与「原谅我，佐助。这是最后一次了。」日语原声。电台收录《Sign》《CLOSER》《ニワカ雨ニモ負ケズ》。",
+      "description": "血月下，乌鸦落在枝头。点击鼬，听他向佐助道别，重温最后一次点额。电台收录《Sign》《CLOSER》和《ニワカ雨ニモ負ケズ》。",
       "tone": "dark",
       "base": "#140f17",
       "accent": "#ff7c79",
@@ -5443,19 +5911,38 @@
       ],
       "tags": [
         "火影忍者",
+        "写轮眼",
+        "佐助",
+        "血月",
         "火影",
         "Naruto",
         "宇智波鼬",
         "Itachi Uchiha",
         "晓",
-        "写轮眼"
+        "鼬神",
+        "宇智波佐助",
+        "鼬哥哥",
+        "宇智波兄弟",
+        "万花筒写轮眼",
+        "晓组织",
+        "原谅我佐助",
+        "疾风传",
+        "火影忍者疾风传",
+        "Uchiha Itachi",
+        "Akatsuki",
+        "Sharingan",
+        "血月鸦影",
+        "FLOW",
+        "井上ジョー",
+        "NICO Touches the Walls",
+        "深色"
       ]
     },
     {
       "id": "rengoku",
       "name": "鬼灭之刃 · 炼狱杏寿郎",
       "short": "炎柱",
-      "description": "炎柱之誓 · 点击炼狱杏寿郎，重温黎明时的微笑和「燃烧你的心」日语原声。电台收录 LiSA《炎》《明け星》《白銀》。",
+      "description": "火焰环绕炎柱的脸。点击重温黎明时的微笑，听他叮嘱「燃烧你的心」。电台收录 LiSA 的《炎》《明け星》和《白銀》。",
       "tone": "dark",
       "base": "#1a0e13",
       "accent": "#ffbd56",
@@ -5556,18 +6043,33 @@
       ],
       "tags": [
         "鬼灭之刃",
+        "炎柱",
+        "无限列车",
+        "黎明",
         "Demon Slayer",
         "炼狱杏寿郎",
         "Rengoku Kyojuro",
-        "炎柱",
-        "无限列车"
+        "鬼滅の刃",
+        "大哥",
+        "炎之呼吸",
+        "炼狱大哥",
+        "煉獄杏寿郎",
+        "鬼杀队",
+        "心を燃やせ",
+        "无限列车篇",
+        "Kyojuro Rengoku",
+        "Mugen Train",
+        "Kimetsu no Yaiba",
+        "炎柱之誓",
+        "白银",
+        "深色"
       ]
     },
     {
       "id": "yagami",
       "name": "死亡笔记 · 夜神月",
       "short": "夜神月",
-      "description": "黑羽手记 · 赢了。一切都在计划之中。 电台收录《the WORLD》《アルミナ》《絶望ビリー》。",
+      "description": "黑羽和红苹果分列画面两侧。点击看夜神月露出冷笑，听「计划通」日语原声。电台收录《the WORLD》等 3 首。",
       "tone": "dark",
       "base": "#110d13",
       "accent": "#ff7981",
@@ -5667,19 +6169,36 @@
       ],
       "tags": [
         "死亡笔记",
+        "基拉",
+        "计划通",
+        "红苹果",
         "Death Note",
         "夜神月",
         "Light Yagami",
-        "基拉",
         "奇乐",
-        "悬疑"
+        "悬疑",
+        "死亡筆記",
+        "基拉大人",
+        "新世界的神",
+        "黑羽手记",
+        "按计划进行",
+        "一切都在计划之中",
+        "Kira",
+        "Yagami Light",
+        "デスノート",
+        "アルミナ",
+        "絶望ビリー",
+        "推理",
+        "NIGHTMARE",
+        "マキシマム ザ ホルモン",
+        "深色"
       ]
     },
     {
       "id": "emperor",
       "name": "战锤 40,000 · 人类帝皇",
       "short": "帝皇",
-      "description": "金冠之下 · 起来吧，基里曼之子。 电台收录《Immortal Imperium》《Darktide Main Theme》《Disposal Unit (Imperium Mix)》。",
+      "description": "金色双翼衬着帝皇的月桂冠。点击看帝皇与军团同框，听「起来吧，基里曼之子」英文原声。电台精选 3 首《暗潮》配乐。",
       "tone": "dark",
       "base": "#100f0d",
       "accent": "#f4c574",
@@ -5783,20 +6302,40 @@
         "黑色"
       ],
       "tags": [
-        "战锤40000",
         "战锤40K",
+        "帝皇",
+        "黄金王座",
+        "帝国",
+        "战锤40000",
         "Warhammer 40000",
         "Warhammer 40K",
         "人类帝皇",
-        "帝国",
-        "桌游"
+        "桌游",
+        "战锤四万",
+        "人类之主",
+        "人类帝国",
+        "神皇",
+        "帝皇陛下",
+        "泰拉",
+        "金冠之下",
+        "WH40K",
+        "God Emperor",
+        "Emperor of Mankind",
+        "Imperium",
+        "Darktide",
+        "Immortal Imperium",
+        "黑金",
+        "Jesper Kyd",
+        "Darktide Main Theme",
+        "Disposal Unit (Imperium Mix)",
+        "深色"
       ]
     },
     {
       "id": "cthulhu",
       "name": "克苏鲁神话",
       "short": "克苏鲁",
-      "description": "拉莱耶潮汐 · 浮起的终将沉没，沉没的也会再度浮起。 电台收录《Opening Titles》《R’Lyeh》《Ancient Voices》。",
+      "description": "海雾笼罩港口，灯塔外浮现巨大的触须。点击探入幽绿遗迹，听《克苏鲁的呼唤》预告原声。电台收录《R’Lyeh》等 3 首配乐。",
       "tone": "dark",
       "base": "#041416",
       "accent": "#80ecce",
@@ -5896,20 +6435,35 @@
         "黑色"
       ],
       "tags": [
+        "拉莱耶",
+        "旧日支配者",
+        "深海",
+        "怪谈",
         "克苏鲁",
         "Cthulhu",
         "洛夫克拉夫特",
         "Lovecraft",
-        "拉莱耶",
         "海洋",
-        "怪谈"
+        "克系",
+        "拉莱耶潮汐",
+        "触手",
+        "深潜者",
+        "洛氏恐怖",
+        "宇宙恐怖",
+        "神秘",
+        "Call of Cthulhu",
+        "H P Lovecraft",
+        "Opening Titles",
+        "Ancient Voices",
+        "Nicolas Garcia",
+        "深色"
       ]
     },
     {
       "id": "scp",
       "name": "SCP 基金会",
       "short": "SCP",
-      "description": "收容失效 · 机动特遣队「九尾狐」已进入设施。 电台收录《The Final Flash of Existence》《Light Containment Zone Ambient》《Doctor’s Lab》。",
+      "description": "19 号站点的舱门亮起红色警示。点击切到红光笼罩的控制室，听「九尾狐」进场广播。电台收录 3 首《秘密实验室》原声。",
       "tone": "dark",
       "base": "#0c0e11",
       "accent": "#ff8172",
@@ -6010,20 +6564,38 @@
         "灰色"
       ],
       "tags": [
+        "收容失效",
+        "九尾狐",
+        "基金会",
+        "异常",
         "SCP基金会",
         "SCP Foundation",
-        "收容失效",
         "Containment Breach",
-        "九尾狐",
-        "异常",
-        "怪谈"
+        "怪谈",
+        "SCP收容失效",
+        "控制收容保护",
+        "机动特遣队",
+        "收容物",
+        "设施",
+        "Site-19",
+        "SCP SL",
+        "SCP CB",
+        "Secret Laboratory",
+        "Nine Tailed Fox",
+        "恐怖",
+        "警报",
+        "The Final Flash of Existence",
+        "Jacek “Fragik” Rogal",
+        "Light Containment Zone Ambient",
+        "Doctor’s Lab",
+        "深色"
       ]
     },
     {
       "id": "interstellar",
       "name": "星际穿越",
       "short": "星际穿越",
-      "description": "卡冈图雅 · 这不可能。——不，非做不可。 电台收录《Day One》《Cornfield Chase》《No Time for Caution》。",
+      "description": "飞船仪表环绕黑洞卡冈图雅。点击重温永恒号旋转对接，听库珀的电影对白。电台精选《Cornfield Chase》等 3 首原声。",
       "tone": "dark",
       "base": "#050d16",
       "accent": "#9de8ff",
@@ -6124,23 +6696,39 @@
         "青色"
       ],
       "tags": [
+        "黑洞",
+        "永恒号",
+        "库珀",
+        "对接",
         "星际穿越",
         "Interstellar",
         "卡冈图雅",
         "Gargantua",
-        "黑洞",
-        "永恒号",
-        "库珀",
         "飞船仪表",
         "诺兰",
-        "Hans Zimmer"
+        "Hans Zimmer",
+        "星际效应",
+        "星際效應",
+        "太空",
+        "宇宙",
+        "航天",
+        "墨菲",
+        "汉斯季默",
+        "Christopher Nolan",
+        "Cooper",
+        "Endurance",
+        "No Time for Caution",
+        "Day One",
+        "玉米地",
+        "Day One (Interstellar Theme)",
+        "深色"
       ]
     },
     {
       "id": "threebody",
       "name": "三体",
       "short": "三体",
-      "description": "红岸回声 · 警告你们，不要回答！不要回答！不要回答！ 电台收录《永恒孤独》《The Day of Unknown》《A Matter of Time》。",
+      "description": "红岸基地的天线对着阴云，信号波形沿着屏幕起伏。点击切到叶文洁，听三声「不要回答」。电台收录周深《永恒孤独》等 3 首。",
       "tone": "dark",
       "base": "#071415",
       "accent": "#9fe5cd",
@@ -6241,23 +6829,38 @@
         "绿色"
       ],
       "tags": [
-        "三体",
-        "Three-Body",
-        "三体电视剧",
-        "刘慈欣",
         "红岸基地",
         "叶文洁",
         "不要回答",
+        "刘慈欣",
+        "三体",
+        "Three-Body",
+        "三体电视剧",
         "监听员",
         "红岸回声",
-        "周深"
+        "周深",
+        "三體",
+        "三体剧版",
+        "剧版三体",
+        "三体问题",
+        "红岸工程",
+        "监听员1379",
+        "中国科幻",
+        "科幻剧",
+        "Three Body Problem",
+        "3 Body Problem",
+        "The Day of Unknown",
+        "A Matter of Time",
+        "陈雪燃",
+        "Alexandra Lilly",
+        "深色"
       ]
     },
     {
       "id": "powerpuff",
       "name": "飞天小女警",
       "short": "小女警",
-      "description": "爱心出动 · 化学物 X！因此，飞天小女警就这么诞生了！ 电台收录经典片头曲、片尾曲与《Love Makes the World Go ’Round》。",
+      "description": "三姐妹从粉色爱心中飞出。点击看合影，听「化学物 X」国语片头。电台收录片头曲、片尾曲和三人合唱。",
       "tone": "light",
       "base": "#fff2f6",
       "accent": "#ff72ac",
@@ -6355,26 +6958,40 @@
       "colors": [
         "粉色",
         "蓝色",
-        "绿色"
+        "绿色",
+        "多彩"
       ],
       "tags": [
-        "飞天小女警",
-        "The Powerpuff Girls",
         "花花",
         "泡泡",
         "毛毛",
+        "化学物 X",
+        "飞天小女警",
+        "The Powerpuff Girls",
         "Blossom",
         "Bubbles",
         "Buttercup",
         "爱心出动",
-        "卡通频道"
+        "卡通频道",
+        "小镇村",
+        "尤教授",
+        "美漫",
+        "童年",
+        "化学物质X",
+        "PPG",
+        "Cartoon Network",
+        "Love Makes the World Go Round",
+        "The Powerpuff Girls (Main Theme)",
+        "The Powerpuff Girls (End Theme)",
+        "bis",
+        "浅色"
       ]
     },
     {
       "id": "sanrio",
       "name": "三丽鸥",
       "short": "三丽鸥",
-      "description": "草莓野餐 · Hello Kitty 和伙伴们 · 动画片头 电台收录《KAWAII FESTIVAL》、玉桂狗动画主题曲和美乐蒂角色曲。",
+      "description": "草莓格纹围着伙伴们的草地合影。点击看凯蒂猫挥手，听动画片头。电台收录《KAWAII FESTIVAL》等 3 首歌。",
       "tone": "light",
       "base": "#fff8f2",
       "accent": "#ff928f",
@@ -6472,19 +7089,164 @@
       "colors": [
         "粉色",
         "红色",
-        "白色"
+        "白色",
+        "米色"
       ],
       "tags": [
-        "三丽鸥",
-        "Sanrio",
-        "Hello Kitty",
         "凯蒂猫",
-        "布丁狗",
         "玉桂狗",
         "美乐蒂",
         "酷洛米",
+        "三丽鸥",
+        "Sanrio",
+        "Hello Kitty",
+        "布丁狗",
         "草莓野餐",
-        "大耳狗"
+        "大耳狗",
+        "三丽欧",
+        "三麗鷗",
+        "三丽鸥全家福",
+        "库洛米",
+        "美乐迪",
+        "伙伴合影",
+        "全员",
+        "Cinnamoroll",
+        "Kuromi",
+        "My Melody",
+        "Pompompurin",
+        "シナモロール",
+        "サンリオ",
+        "可爱",
+        "卡通",
+        "大耳狗喜拿",
+        "Sanrio Puroland",
+        "キミのこと、だいだいすきだもん☆",
+        "めろめろ♡マイメロディ",
+        "浅色"
+      ]
+    },
+    {
+      "id": "christmas",
+      "name": "圣诞节",
+      "short": "圣诞节",
+      "description": "灯串下的圣诞树照亮雪夜小镇。点击看驯鹿拉着雪橇掠过满月，听雪橇铃奏响《铃儿响叮当》。电台另有 3 首完整圣诞曲。 电台录音来自 Kevin MacLeod（incompetech.com，CC BY 4.0），已转码并调节音量。",
+      "categories": [
+        "节日",
+        "治愈"
+      ],
+      "colors": [
+        "绿色",
+        "红色",
+        "金色"
+      ],
+      "tags": [
+        "雪夜小镇",
+        "圣诞树",
+        "雪橇",
+        "圣诞老人",
+        "圣诞节",
+        "圣诞",
+        "Christmas",
+        "Xmas",
+        "Santa Claus",
+        "铃儿响叮当",
+        "驯鹿",
+        "雪花",
+        "灯串",
+        "冬日来信",
+        "飘雪",
+        "冬季",
+        "Jingle Bells"
+      ],
+      "tone": "dark",
+      "base": "#0e302b",
+      "accent": "#ffcb75",
+      "tag": "themes-christmas-village-20261204",
+      "file": "Will-Theme-christmas.willtheme",
+      "bytes": 11443947,
+      "sha256": "d40e85809af80017921af2bfcf4d5865716400ee90c9cd99c45f36d55ac7aac8",
+      "entries": {
+        "renderer/appearance/media/editions/christmas-hero.jpg": [
+          0,
+          392296
+        ],
+        "renderer/appearance/media/editions/christmas-memory.jpg": [
+          392296,
+          405146
+        ],
+        "renderer/appearance/media/editions/christmas-queue.jpg": [
+          797442,
+          316197
+        ],
+        "renderer/appearance/media/editions/christmas-mark.png": [
+          1113639,
+          44232
+        ],
+        "renderer/appearance/media/editions/christmas-rail.png": [
+          1157871,
+          89159
+        ],
+        "renderer/appearance/media/editions/christmas-stage.png": [
+          1247030,
+          543421
+        ],
+        "renderer/appearance/media/editions/christmas-seal.png": [
+          1790451,
+          81073
+        ],
+        "renderer/appearance/media/editions/christmas-rope.png": [
+          1871524,
+          175
+        ],
+        "renderer/appearance/themes/christmas.css": [
+          1871699,
+          19078
+        ],
+        "radio/audio/christmas-bells.ogg": [
+          1890777,
+          2575834
+        ],
+        "radio/audio/christmas-wish.ogg": [
+          4466611,
+          3057849
+        ],
+        "radio/audio/christmas-night.ogg": [
+          7524460,
+          2758697
+        ],
+        "renderer/appearance/media/sounds/christmas-memory.wav": [
+          10283157,
+          1160790
+        ]
+      },
+      "preview": {
+        "image": "christmas-81c04ce78437a91ed9f58638137bbcc705a9cc63cf1906411a9112eecb78b81a.webp",
+        "audio": "christmas-b0e99240580cb254e40af02c1650a08f7b7ad52ab612913df6e199ff301eca54.wav"
+      },
+      "hero": "christmas-hero.jpg",
+      "cue": "christmas-memory.wav",
+      "tracks": [
+        {
+          "id": "christmas-bells",
+          "file": "christmas-bells.ogg",
+          "title": "Jingle Bells",
+          "artist": "Kevin MacLeod",
+          "seconds": 102
+        },
+        {
+          "id": "christmas-wish",
+          "file": "christmas-wish.ogg",
+          "title": "We Wish you a Merry Christmas",
+          "artist": "Kevin MacLeod",
+          "seconds": 138
+        },
+        {
+          "id": "christmas-night",
+          "file": "christmas-night.ogg",
+          "title": "Silent Night",
+          "artist": "Kevin MacLeod",
+          "seconds": 131
+        }
       ]
     }
   ]
