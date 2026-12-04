@@ -8446,6 +8446,146 @@
           "seconds": 244
         }
       ]
+    },
+    {
+      "id": "daftpunk",
+      "name": "Daft Punk · 铬光双影",
+      "short": "Daft Punk",
+      "description": "金银头盔在闪光灯下并肩。红蓝三角灯阵沿工作台两侧展开，呼应《Alive 2007》的唱片封面。点击播放《Robot Rock / Oh Yeah》现场串剪，灯光跟随 16 拍亮起。电台收录《Alive 2007》四段完整串烧。",
+      "categories": [
+        "音乐"
+      ],
+      "colors": [
+        "蓝色",
+        "红色",
+        "黑色"
+      ],
+      "tags": [
+        "Daft Punk",
+        "蠢朋克",
+        "傻朋克",
+        "Alive 2007",
+        "法国电子",
+        "电子音乐",
+        "金字塔",
+        "机器人",
+        "双头盔",
+        "Robot Rock",
+        "Around the World",
+        "One More Time",
+        "Human After All",
+        "Epilogue",
+        "深色"
+      ],
+      "tone": "dark",
+      "base": "#080e19",
+      "accent": "#64d5ff",
+      "tag": "themes-daftpunk-20261205",
+      "file": "Will-Theme-daftpunk.willtheme",
+      "bytes": 35626719,
+      "sha256": "2accf26946fd12886e24750d4638757bc5e5ae91f000abb17f5c3aac0d954a8a",
+      "entries": {
+        "renderer/appearance/themes/daftpunk.css": [
+          0,
+          18535
+        ],
+        "renderer/appearance/media/editions/daftpunk-stage.png": [
+          18535,
+          777974
+        ],
+        "renderer/appearance/media/editions/daftpunk-pulse.png": [
+          796509,
+          473952
+        ],
+        "renderer/appearance/media/editions/daftpunk-rail.png": [
+          1270461,
+          315182
+        ],
+        "renderer/appearance/media/editions/daftpunk-mark.png": [
+          1585643,
+          17437
+        ],
+        "renderer/appearance/media/editions/daftpunk-seal.png": [
+          1603080,
+          89338
+        ],
+        "renderer/appearance/media/editions/daftpunk-rope.png": [
+          1692418,
+          331
+        ],
+        "renderer/appearance/media/editions/daftpunk-hero.jpg": [
+          1692749,
+          210125
+        ],
+        "renderer/appearance/media/editions/daftpunk-queue.jpg": [
+          1902874,
+          55304
+        ],
+        "renderer/appearance/media/editions/daftpunk-story.webp": [
+          1958178,
+          4972598
+        ],
+        "renderer/appearance/media/editions/daftpunk-memory.jpg": [
+          6930776,
+          41312
+        ],
+        "renderer/appearance/media/sounds/daftpunk-cue.wav": [
+          6972088,
+          1460782
+        ],
+        "radio/audio/daftpunk-robot.mp3": [
+          8432870,
+          6201303
+        ],
+        "radio/audio/daftpunk-around.mp3": [
+          14634173,
+          5483249
+        ],
+        "radio/audio/daftpunk-onemore.mp3": [
+          20117422,
+          5929630
+        ],
+        "radio/audio/daftpunk-finale.mp3": [
+          26047052,
+          9579667
+        ]
+      },
+      "preview": {
+        "image": "daftpunk-6ad08ba64a12ba11ce5f5b63f9824452fba47d05db2152528e283dba66c0aa92.webp",
+        "audio": "daftpunk-8fc2ce47f2da7a58400d2f7cbc59ac5d10ad1902ace1ea8550ed6f9f4ffd54ad.wav"
+      },
+      "hero": "daftpunk-hero.jpg",
+      "cue": "daftpunk-cue.wav",
+      "tracks": [
+        {
+          "id": "daftpunk-robot",
+          "file": "daftpunk-robot.mp3",
+          "title": "Robot Rock / Oh Yeah",
+          "artist": "Daft Punk",
+          "seconds": 388
+        },
+        {
+          "id": "daftpunk-around",
+          "file": "daftpunk-around.mp3",
+          "title": "Around the World / Harder, Better, Faster, Stronger",
+          "artist": "Daft Punk",
+          "seconds": 343
+        },
+        {
+          "id": "daftpunk-onemore",
+          "file": "daftpunk-onemore.mp3",
+          "title": "One More Time / Aerodynamic",
+          "artist": "Daft Punk",
+          "seconds": 371
+        },
+        {
+          "id": "daftpunk-finale",
+          "file": "daftpunk-finale.mp3",
+          "title": "Human After All / Together / One More Time / Music Sounds Better with You",
+          "artist": "Daft Punk",
+          "seconds": 599
+        }
+      ]
     }
   ]
 }
