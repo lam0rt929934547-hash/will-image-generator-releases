@@ -4846,6 +4846,102 @@
           "seconds": 258
         }
       ]
+    },
+    {
+      "id": "rengoku",
+      "name": "鬼灭之刃 · 炼狱杏寿郎",
+      "short": "炎柱",
+      "description": "炎柱之誓 · 点击炼狱杏寿郎，重温黎明时的微笑和「燃烧你的心」日语原声。电台收录 LiSA《炎》《明け星》《白銀》。",
+      "tone": "dark",
+      "base": "#1a0e13",
+      "accent": "#ffbd56",
+      "tag": "themes-rengoku-flame-vow-20261204",
+      "file": "Will-Theme-rengoku.willtheme",
+      "bytes": 18315753,
+      "sha256": "cb7afb9e4221fdb9840a06f635302d5e9c6bce659bcf5546c837e5f458d400cb",
+      "entries": {
+        "renderer/appearance/media/editions/rengoku-hero.jpg": [
+          0,
+          231821
+        ],
+        "renderer/appearance/media/editions/rengoku-memory.jpg": [
+          231821,
+          200946
+        ],
+        "renderer/appearance/media/editions/rengoku-queue.jpg": [
+          432767,
+          203475
+        ],
+        "renderer/appearance/media/editions/rengoku-mark.png": [
+          636242,
+          22669
+        ],
+        "renderer/appearance/media/editions/rengoku-rail.png": [
+          658911,
+          37125
+        ],
+        "renderer/appearance/media/editions/rengoku-stage.png": [
+          696036,
+          267977
+        ],
+        "renderer/appearance/media/editions/rengoku-seal.png": [
+          964013,
+          30220
+        ],
+        "renderer/appearance/media/editions/rengoku-rope.png": [
+          994233,
+          497
+        ],
+        "renderer/appearance/themes/rengoku.css": [
+          994730,
+          15758
+        ],
+        "radio/audio/rengoku-homura.ogg": [
+          1010488,
+          5316143
+        ],
+        "radio/audio/rengoku-akeboshi.ogg": [
+          6326631,
+          5149363
+        ],
+        "radio/audio/rengoku-shirogane.ogg": [
+          11475994,
+          5149769
+        ],
+        "renderer/appearance/media/sounds/rengoku-memory.wav": [
+          16625763,
+          1689990
+        ]
+      },
+      "preview": {
+        "image": "rengoku-eb36940409797107102ba67edb0a1b9631482e44c80328c436af2ec4e3ea4e02.webp",
+        "audio": "rengoku-243952e53d3fe323073bec5ec91310a1d9e1b0668bca017493f4b4b0dd8ed5f5.wav"
+      },
+      "hero": "rengoku-hero.jpg",
+      "cue": "rengoku-memory.wav",
+      "tracks": [
+        {
+          "id": "rengoku-homura",
+          "file": "rengoku-homura.ogg",
+          "title": "炎",
+          "artist": "LiSA",
+          "seconds": 281
+        },
+        {
+          "id": "rengoku-akeboshi",
+          "file": "rengoku-akeboshi.ogg",
+          "title": "明け星",
+          "artist": "LiSA",
+          "seconds": 265
+        },
+        {
+          "id": "rengoku-shirogane",
+          "file": "rengoku-shirogane.ogg",
+          "title": "白銀",
+          "artist": "LiSA",
+          "seconds": 260
+        }
+      ]
     }
   ]
 }
