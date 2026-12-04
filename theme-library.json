@@ -9155,6 +9155,141 @@
           "seconds": 208
         }
       ]
+    },
+    {
+      "id": "ruishi",
+      "name": "春节 · 醒狮采青",
+      "short": "瑞狮贺岁",
+      "description": "骑楼下，红金醒狮探头去够悬着的生菜和红包。点击听锣鼓，看醒狮抬头采青，送上新春祝福。彩蛋长 8 秒，配香港舞狮现场锣鼓。电台收录 PeriTune 的《Folk Chinese》《Taohua》和《Chinatown Healing》。",
+      "categories": [
+        "节日"
+      ],
+      "colors": [
+        "红色",
+        "金色",
+        "黄色"
+      ],
+      "tags": [
+        "春节",
+        "瑞狮贺岁",
+        "醒狮",
+        "舞狮",
+        "南狮",
+        "新春",
+        "年味",
+        "过年",
+        "新年",
+        "元宵节",
+        "红灯笼",
+        "中国风",
+        "中国年",
+        "Chinese New Year",
+        "Lion Dance",
+        "深色"
+      ],
+      "tone": "dark",
+      "base": "#32090d",
+      "accent": "#ffd385",
+      "tag": "themes-ruishi-20261205",
+      "file": "Will-Theme-ruishi.willtheme",
+      "bytes": 24045207,
+      "sha256": "d50526adc956b5b068fd49026dfa4086264c93b21b113cb82850e7b1a6c2f8a9",
+      "entries": {
+        "renderer/appearance/themes/ruishi.css": [
+          0,
+          20523
+        ],
+        "renderer/appearance/media/editions/ruishi-stage.png": [
+          20523,
+          422169
+        ],
+        "renderer/appearance/media/editions/ruishi-pulse.png": [
+          442692,
+          253156
+        ],
+        "renderer/appearance/media/editions/ruishi-rail.png": [
+          695848,
+          185983
+        ],
+        "renderer/appearance/media/editions/ruishi-mark.png": [
+          881831,
+          36535
+        ],
+        "renderer/appearance/media/editions/ruishi-seal.png": [
+          918366,
+          80418
+        ],
+        "renderer/appearance/media/editions/ruishi-rope.png": [
+          998784,
+          474
+        ],
+        "renderer/appearance/media/editions/ruishi-hero.jpg": [
+          999258,
+          875014
+        ],
+        "renderer/appearance/media/editions/ruishi-queue.jpg": [
+          1874272,
+          229462
+        ],
+        "renderer/appearance/media/editions/ruishi-story.webp": [
+          2103734,
+          8987450
+        ],
+        "renderer/appearance/media/editions/ruishi-memory.jpg": [
+          11091184,
+          126800
+        ],
+        "renderer/appearance/media/sounds/ruishi-cue.wav": [
+          11217984,
+          1411278
+        ],
+        "radio/audio/ruishi-folk.mp3": [
+          12629262,
+          3210552
+        ],
+        "radio/audio/ruishi-peach.mp3": [
+          15839814,
+          4132800
+        ],
+        "radio/audio/ruishi-town.mp3": [
+          19972614,
+          4072593
+        ]
+      },
+      "preview": {
+        "image": "ruishi-82dc7ac0a058a7b67961dd217322254c7d5a9977cc712f33c612c863c5ee1b8b.webp",
+        "audio": "ruishi-f38f6617425dee4eb8d403454d021d8edfc7829124a2f3dd8952fb9403edb141.wav"
+      },
+      "paletteColors": [
+        "红色",
+        "金色",
+        "黄色"
+      ],
+      "hero": "ruishi-hero.jpg",
+      "cue": "ruishi-cue.wav",
+      "tracks": [
+        {
+          "id": "ruishi-folk",
+          "file": "ruishi-folk.mp3",
+          "title": "Folk Chinese",
+          "artist": "PeriTune",
+          "seconds": 134
+        },
+        {
+          "id": "ruishi-peach",
+          "file": "ruishi-peach.mp3",
+          "title": "Taohua",
+          "artist": "PeriTune",
+          "seconds": 172
+        },
+        {
+          "id": "ruishi-town",
+          "file": "ruishi-town.mp3",
+          "title": "Chinatown Healing",
+          "artist": "PeriTune",
+          "seconds": 170
+        }
+      ]
     }
   ]
 }
