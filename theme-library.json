@@ -8314,6 +8314,138 @@
           "seconds": 264
         }
       ]
+    },
+    {
+      "id": "miku",
+      "name": "初音未来 · 薄荷电波",
+      "short": "初音未来",
+      "description": "初音在《世界计划》的舞台上挥手眨眼。蓝绿双马尾的线条绕过耳麦，洋红发饰与 01 编号点亮两侧。点击看初音随《Tell Your World》副歌起舞，两侧灯环跟着节拍闪亮。电台另收录《World is Mine》和《千本樱》。",
+      "categories": [
+        "音乐"
+      ],
+      "colors": [
+        "青色",
+        "黑色",
+        "粉色"
+      ],
+      "tags": [
+        "初音未来",
+        "初音未来演唱会",
+        "初音ミク",
+        "Hatsune Miku",
+        "MIKU",
+        "VOCALOID",
+        "虚拟歌姬",
+        "歌姬计划",
+        "世界计划",
+        "Tell Your World",
+        "livetune",
+        "kz",
+        "World is Mine",
+        "千本樱",
+        "千本桜",
+        "39",
+        "01",
+        "深色"
+      ],
+      "tone": "dark",
+      "base": "#07181f",
+      "accent": "#50f5db",
+      "tag": "themes-miku-20261205",
+      "file": "Will-Theme-miku.willtheme",
+      "bytes": 22574135,
+      "sha256": "04f93a662e5b559b634b12d1fafb1ecb0335b39659c74e7df78e2a341202f132",
+      "entries": {
+        "renderer/appearance/themes/miku.css": [
+          0,
+          17818
+        ],
+        "renderer/appearance/media/editions/miku-stage.png": [
+          17818,
+          1257424
+        ],
+        "renderer/appearance/media/editions/miku-pulse.png": [
+          1275242,
+          605690
+        ],
+        "renderer/appearance/media/editions/miku-rail.png": [
+          1880932,
+          143479
+        ],
+        "renderer/appearance/media/editions/miku-mark.png": [
+          2024411,
+          20377
+        ],
+        "renderer/appearance/media/editions/miku-seal.png": [
+          2044788,
+          42080
+        ],
+        "renderer/appearance/media/editions/miku-rope.png": [
+          2086868,
+          332
+        ],
+        "renderer/appearance/media/editions/miku-hero.jpg": [
+          2087200,
+          102549
+        ],
+        "renderer/appearance/media/editions/miku-queue.jpg": [
+          2189749,
+          87572
+        ],
+        "renderer/appearance/media/editions/miku-story.webp": [
+          2277321,
+          3691300
+        ],
+        "renderer/appearance/media/editions/miku-memory.jpg": [
+          5968621,
+          78094
+        ],
+        "renderer/appearance/media/sounds/miku-cue.wav": [
+          6046715,
+          1129038
+        ],
+        "radio/audio/miku-tell.mp3": [
+          7175753,
+          10298557
+        ],
+        "radio/audio/miku-world.m4a": [
+          17474310,
+          2123272
+        ],
+        "radio/audio/miku-sakura.m4a": [
+          19597582,
+          2976553
+        ]
+      },
+      "preview": {
+        "image": "miku-6dbf9fa6f00e974f331bf9e31362420dae0eb90f132759a0b0ff7ae51272c839.webp",
+        "audio": "miku-69ad5a530677e05a62dc5ea753dd2bc2b1e0df87085071094bb16b6b27f20e01.wav"
+      },
+      "hero": "miku-hero.jpg",
+      "cue": "miku-cue.wav",
+      "tracks": [
+        {
+          "id": "miku-tell",
+          "file": "miku-tell.mp3",
+          "title": "Tell Your World",
+          "artist": "livetune feat. 初音ミク",
+          "seconds": 257
+        },
+        {
+          "id": "miku-world",
+          "file": "miku-world.m4a",
+          "title": "World is Mine",
+          "artist": "ryo (supercell) feat. 初音ミク",
+          "seconds": 254
+        },
+        {
+          "id": "miku-sakura",
+          "file": "miku-sakura.m4a",
+          "title": "千本樱",
+          "artist": "黒うさP feat. 初音ミク",
+          "seconds": 244
+        }
+      ]
     }
   ]
 }
