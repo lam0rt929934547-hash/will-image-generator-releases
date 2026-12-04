@@ -4750,6 +4750,102 @@
           "seconds": 219
         }
       ]
+    },
+    {
+      "id": "itachi",
+      "name": "火影忍者 · 宇智波鼬",
+      "short": "鼬",
+      "description": "血月鸦影 · 点击鼬，重温最后一次点额与「原谅我，佐助。这是最后一次了。」日语原声。电台收录《Sign》《CLOSER》《ニワカ雨ニモ負ケズ》。",
+      "tone": "dark",
+      "base": "#140f17",
+      "accent": "#ff7c79",
+      "tag": "themes-itachi-blood-moon-20261204",
+      "file": "Will-Theme-itachi.willtheme",
+      "bytes": 15440922,
+      "sha256": "fe54dd7d1634174211725cd8065de2e3f108611bded422bc40124d75d020f73e",
+      "entries": {
+        "renderer/appearance/media/editions/itachi-hero.jpg": [
+          0,
+          76948
+        ],
+        "renderer/appearance/media/editions/itachi-memory.jpg": [
+          76948,
+          84673
+        ],
+        "renderer/appearance/media/editions/itachi-queue.jpg": [
+          161621,
+          78290
+        ],
+        "renderer/appearance/media/editions/itachi-mark.png": [
+          239911,
+          27662
+        ],
+        "renderer/appearance/media/editions/itachi-rail.png": [
+          267573,
+          25647
+        ],
+        "renderer/appearance/media/editions/itachi-stage.png": [
+          293220,
+          335855
+        ],
+        "renderer/appearance/media/editions/itachi-seal.png": [
+          629075,
+          39090
+        ],
+        "renderer/appearance/media/editions/itachi-rope.png": [
+          668165,
+          473
+        ],
+        "renderer/appearance/themes/itachi.css": [
+          668638,
+          15662
+        ],
+        "radio/audio/itachi-sign.ogg": [
+          684300,
+          4721508
+        ],
+        "radio/audio/itachi-closer.ogg": [
+          5405808,
+          3845131
+        ],
+        "radio/audio/itachi-niwaka.ogg": [
+          9250939,
+          5177369
+        ],
+        "renderer/appearance/media/sounds/itachi-memory.wav": [
+          14428308,
+          1012614
+        ]
+      },
+      "preview": {
+        "image": "itachi-e7be1f21bb5291a1deb10c9085ca25d1f8f84704b15efc60bd353e63005d43f9.webp",
+        "audio": "itachi-709dde456a8301cfb0189eded480d0ca0ded1aeaf254fd0bca214366cafaf515.wav"
+      },
+      "hero": "itachi-hero.jpg",
+      "cue": "itachi-memory.wav",
+      "tracks": [
+        {
+          "id": "itachi-sign",
+          "file": "itachi-sign.ogg",
+          "title": "Sign",
+          "artist": "FLOW",
+          "seconds": 234
+        },
+        {
+          "id": "itachi-closer",
+          "file": "itachi-closer.ogg",
+          "title": "CLOSER",
+          "artist": "井上ジョー",
+          "seconds": 205
+        },
+        {
+          "id": "itachi-niwaka",
+          "file": "itachi-niwaka.ogg",
+          "title": "ニワカ雨ニモ負ケズ",
+          "artist": "NICO Touches the Walls",
+          "seconds": 258
+        }
+      ]
     }
   ]
 }
