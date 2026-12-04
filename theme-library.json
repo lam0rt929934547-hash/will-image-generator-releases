@@ -1630,14 +1630,14 @@
       "id": "soul-zero",
       "name": "影之刃零 · 魂",
       "short": "魂",
-      "description": "两道朱红残光划过墨色，画面停在斗笠下的魂。保留中文原声与三首游戏原声。",
+      "description": "两道朱红残光划过墨色，画面停在斗笠下的魂。点击只播放「灭烛见真火，忘剑得神兵」中文原声。电台保留三首游戏原曲。",
       "tone": "dark",
       "base": "#121616",
       "accent": "#d7c9a7",
-      "tag": "themes-still-reveals-20261203",
+      "tag": "themes-jotaro-verse-vice-20261204",
       "file": "Will-Theme-soul-zero.willtheme",
-      "bytes": 20910364,
-      "sha256": "5b9c3ffbf57a12895afe6d29d504c49daa87d4677492db1a7e4ec782becf193e",
+      "bytes": 20157136,
+      "sha256": "d64f038b919ae8256924786e877099c648e5477d6f1182674f28a835ade74dc3",
       "entries": {
         "renderer/appearance/media/editions/soul-zero-detail.webp": [
           0,
@@ -1651,45 +1651,45 @@
           141648,
           1364
         ],
-        "renderer/appearance/media/sounds/soul-zero-blade.wav": [
+        "renderer/appearance/media/sounds/soul-zero-verse.wav": [
           143012,
-          2046318
+          1293090
         ],
         "renderer/appearance/media/editions/soul-zero-portrait.webp": [
-          2189330,
+          1436102,
           26628
         ],
         "renderer/appearance/media/editions/soul-zero-living.webp": [
-          2215958,
+          1462730,
           1248360
         ],
         "radio/audio/soul-zero-moon.ogg": [
-          3464318,
+          2711090,
           4464358
         ],
         "radio/audio/soul-zero-blaze.ogg": [
-          7928676,
+          7175448,
           6967373
         ],
         "radio/audio/soul-zero-heart.ogg": [
-          14896049,
+          14142821,
           5512780
         ],
         "renderer/appearance/media/editions/soul-zero-crimson.webp": [
-          20408829,
+          19655601,
           488828
         ],
         "renderer/appearance/themes/soul-zero.css": [
-          20897657,
+          20144429,
           12707
         ]
       },
       "preview": {
         "image": "soul-zero-d86c86e6a48acb8a824a4bdc735e64c09554eb0e644db9256ce0b1efe8c3ba37.webp",
-        "audio": "soul-zero-bc81dcf31dc885ac12d0565430eb8a3a616445cb5bbf5f8c56718678093d75f4.wav"
+        "audio": "soul-zero-354f193d46f4664b0bda58f21587f7c35a6f4d3206d1781c9d8ff707c86400d4.wav"
       },
       "hero": "soul-zero-portrait.webp",
-      "cue": "soul-zero-blade.wav",
+      "cue": "soul-zero-verse.wav",
       "tracks": [
         {
           "id": "soul-zero-moon",
@@ -1718,14 +1718,14 @@
       "id": "gta-vi",
       "name": "GTA VI · 杰森和露西娅",
       "short": "杰森和露西娅",
-      "description": "霓虹街头切到逆光店门。玻璃门向两侧弹开，定格在露西娅和杰森一起闯入的瞬间。保留「Trust」原声和三首电台曲。",
+      "description": "玻璃门向两侧弹开，露西娅和杰森在逆光中并肩站定。点击播放 Tom Petty《Love Is a Long Road》短奏。电台保留三首原曲。",
       "tone": "dark",
       "base": "#201b35",
       "accent": "#7ee9dc",
-      "tag": "themes-still-reveals-20261203",
+      "tag": "themes-jotaro-verse-vice-20261204",
       "file": "Will-Theme-gta-vi.willtheme",
-      "bytes": 22842825,
-      "sha256": "56de814f393247b7bf14920f2db7f69eefdaf1bbbdc48f052b812ea862cb909f",
+      "bytes": 22076977,
+      "sha256": "31eb075b31051d2f1de1de662e7425d532faa11b5cd77c3c6f09411c191860d0",
       "entries": {
         "renderer/appearance/media/editions/gta-vi-mark.webp": [
           0,
@@ -1739,41 +1739,41 @@
           815136,
           4265272
         ],
-        "renderer/appearance/media/sounds/gta-vi-trust.wav": [
+        "renderer/appearance/media/sounds/gta-vi-long-road.wav": [
           5080408,
-          1464198
+          739194
         ],
         "radio/audio/gta-vi-long-road.ogg": [
-          6544606,
+          5819602,
           5107917
         ],
         "radio/audio/gta-vi-hot-together.ogg": [
-          11652523,
+          10927519,
           5497125
         ],
         "radio/audio/gta-vi-out-of-touch.ogg": [
-          17149648,
+          16424644,
           5360343
         ],
         "renderer/appearance/media/editions/gta-vi-entrance.jpg": [
-          22509991,
-          218241
+          21784987,
+          177370
         ],
         "renderer/appearance/media/editions/gta-vi-glass.jpg": [
-          22728232,
+          21962357,
           102293
         ],
         "renderer/appearance/themes/gta-vi.css": [
-          22830525,
-          12300
+          22064650,
+          12327
         ]
       },
       "preview": {
         "image": "gta-vi-503f739a0fe10bad6b703ebc8ab05813cd3e3131f00b25d3d30f4313d92ea610.webp",
-        "audio": "gta-vi-c71c2c6a170531e581d0fb9ae52d564722fca59a91842c02753e6104369cb136.wav"
+        "audio": "gta-vi-9a254d1694fd0245db8a5473c1c2e987560ad82d08f77cecb8ca4f36a57c937c.wav"
       },
       "hero": "gta-vi-street.jpg",
-      "cue": "gta-vi-trust.wav",
+      "cue": "gta-vi-long-road.wav",
       "tracks": [
         {
           "id": "gta-vi-long-road",
@@ -3777,6 +3777,47 @@
           "seconds": 730
         }
       ]
+    },
+    {
+      "id": "jotaro",
+      "name": "JOJO 的奇妙冒险 · 空条承太郎",
+      "short": "承太郎",
+      "description": "第三部开罗决战。黑色帽檐下，衣领和金链随呼吸微动。点击召唤白金之星，紫色光带掠过，接日语原声欧拉连喊。",
+      "tone": "dark",
+      "base": "#1a1720",
+      "accent": "#f6cc7b",
+      "tag": "themes-jotaro-verse-vice-20261204",
+      "file": "Will-Theme-jotaro.willtheme",
+      "bytes": 4500225,
+      "sha256": "dece28e51687c390114a01903e9488e7ea8aa8cbfc48f2b4bbaaa462291f1488",
+      "entries": {
+        "renderer/appearance/media/editions/jotaro-portrait.webp": [
+          0,
+          46896
+        ],
+        "renderer/appearance/media/editions/jotaro-living.webp": [
+          46896,
+          3460778
+        ],
+        "renderer/appearance/media/editions/jotaro-star.jpg": [
+          3507674,
+          70563
+        ],
+        "renderer/appearance/media/sounds/jotaro-call.wav": [
+          3578237,
+          910302
+        ],
+        "renderer/appearance/themes/jotaro.css": [
+          4488539,
+          11686
+        ]
+      },
+      "preview": {
+        "image": "jotaro-a78a15ca6afe42549fe79fada0ae2b9caa37c58c5c2e9f3b00561095ecb8b19f.webp",
+        "audio": "jotaro-feaa2a08d124fc7b7fa584100f42cba182e6ba55f778535601aec169a4b5d1bf.wav"
+      },
+      "hero": "jotaro-portrait.webp",
+      "cue": "jotaro-call.wav"
     }
   ]
 }
