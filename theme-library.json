@@ -4942,6 +4942,102 @@
           "seconds": 260
         }
       ]
+    },
+    {
+      "id": "yagami",
+      "name": "死亡笔记 · 夜神月",
+      "short": "夜神月",
+      "description": "黑羽手记 · 赢了。一切都在计划之中。 电台收录《the WORLD》《アルミナ》《絶望ビリー》。",
+      "tone": "dark",
+      "base": "#110d13",
+      "accent": "#ff7981",
+      "tag": "themes-yagami-black-feather-20261204",
+      "file": "Will-Theme-yagami.willtheme",
+      "bytes": 16704067,
+      "sha256": "1b7435795b77f702e1e2481b11444a06eaf9676a7eb8c97999a5c93d345f5363",
+      "entries": {
+        "renderer/appearance/media/editions/yagami-hero.jpg": [
+          0,
+          55532
+        ],
+        "renderer/appearance/media/editions/yagami-memory.jpg": [
+          55532,
+          46433
+        ],
+        "renderer/appearance/media/editions/yagami-queue.jpg": [
+          101965,
+          85254
+        ],
+        "renderer/appearance/media/editions/yagami-mark.png": [
+          187219,
+          23007
+        ],
+        "renderer/appearance/media/editions/yagami-rail.png": [
+          210226,
+          34094
+        ],
+        "renderer/appearance/media/editions/yagami-stage.png": [
+          244320,
+          320457
+        ],
+        "renderer/appearance/media/editions/yagami-seal.png": [
+          564777,
+          33194
+        ],
+        "renderer/appearance/media/editions/yagami-rope.png": [
+          597971,
+          494
+        ],
+        "renderer/appearance/themes/yagami.css": [
+          598465,
+          15655
+        ],
+        "radio/audio/yagami-world.ogg": [
+          614120,
+          4643806
+        ],
+        "radio/audio/yagami-alumina.ogg": [
+          5257926,
+          5972423
+        ],
+        "radio/audio/yagami-billy.ogg": [
+          11230349,
+          4424060
+        ],
+        "renderer/appearance/media/sounds/yagami-memory.wav": [
+          15654409,
+          1049658
+        ]
+      },
+      "preview": {
+        "image": "yagami-80987d23aa446ea8eadfb420f593cf110f874e3df2f4524e7fe8d4a52619c0e1.webp",
+        "audio": "yagami-c66e9f3668540f6089f52a6b15db6f8a54565bd8c1368ae9e9d5f44dbacd235f.wav"
+      },
+      "hero": "yagami-hero.jpg",
+      "cue": "yagami-memory.wav",
+      "tracks": [
+        {
+          "id": "yagami-world",
+          "file": "yagami-world.ogg",
+          "title": "the WORLD",
+          "artist": "NIGHTMARE",
+          "seconds": 224
+        },
+        {
+          "id": "yagami-alumina",
+          "file": "yagami-alumina.ogg",
+          "title": "アルミナ",
+          "artist": "NIGHTMARE",
+          "seconds": 296
+        },
+        {
+          "id": "yagami-billy",
+          "file": "yagami-billy.ogg",
+          "title": "絶望ビリー",
+          "artist": "マキシマム ザ ホルモン",
+          "seconds": 222
+        }
+      ]
     }
   ]
 }
