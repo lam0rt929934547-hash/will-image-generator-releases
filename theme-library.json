@@ -8480,73 +8480,73 @@
       "tone": "dark",
       "base": "#080e19",
       "accent": "#64d5ff",
-      "tag": "themes-daftpunk-20261205",
+      "tag": "themes-daftpunk-20261205-r2",
       "file": "Will-Theme-daftpunk.willtheme",
-      "bytes": 35626719,
-      "sha256": "2accf26946fd12886e24750d4638757bc5e5ae91f000abb17f5c3aac0d954a8a",
+      "bytes": 35626809,
+      "sha256": "1afeb7b5eb936f917448d0717bc65c3a61d62ce68fe6e8306363993d2c0d4582",
       "entries": {
         "renderer/appearance/themes/daftpunk.css": [
           0,
-          18535
+          18625
         ],
         "renderer/appearance/media/editions/daftpunk-stage.png": [
-          18535,
+          18625,
           777974
         ],
         "renderer/appearance/media/editions/daftpunk-pulse.png": [
-          796509,
+          796599,
           473952
         ],
         "renderer/appearance/media/editions/daftpunk-rail.png": [
-          1270461,
+          1270551,
           315182
         ],
         "renderer/appearance/media/editions/daftpunk-mark.png": [
-          1585643,
+          1585733,
           17437
         ],
         "renderer/appearance/media/editions/daftpunk-seal.png": [
-          1603080,
+          1603170,
           89338
         ],
         "renderer/appearance/media/editions/daftpunk-rope.png": [
-          1692418,
+          1692508,
           331
         ],
         "renderer/appearance/media/editions/daftpunk-hero.jpg": [
-          1692749,
+          1692839,
           210125
         ],
         "renderer/appearance/media/editions/daftpunk-queue.jpg": [
-          1902874,
+          1902964,
           55304
         ],
         "renderer/appearance/media/editions/daftpunk-story.webp": [
-          1958178,
+          1958268,
           4972598
         ],
         "renderer/appearance/media/editions/daftpunk-memory.jpg": [
-          6930776,
+          6930866,
           41312
         ],
         "renderer/appearance/media/sounds/daftpunk-cue.wav": [
-          6972088,
+          6972178,
           1460782
         ],
         "radio/audio/daftpunk-robot.mp3": [
-          8432870,
+          8432960,
           6201303
         ],
         "radio/audio/daftpunk-around.mp3": [
-          14634173,
+          14634263,
           5483249
         ],
         "radio/audio/daftpunk-onemore.mp3": [
-          20117422,
+          20117512,
           5929630
         ],
         "radio/audio/daftpunk-finale.mp3": [
-          26047052,
+          26047142,
           9579667
         ]
       },
