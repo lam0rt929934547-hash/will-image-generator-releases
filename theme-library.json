@@ -389,10 +389,10 @@
       "tone": "light",
       "base": "#fff1cd",
       "accent": "#b93829",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-character-decor-20261204",
       "file": "Will-Theme-anpan.willtheme",
-      "bytes": 46054926,
-      "sha256": "d92e55bbcc69289ed242e0abeafc23827123c6c019091a58adab84835780ce21",
+      "bytes": 46025328,
+      "sha256": "3b1426d62fcff53e6d31c0b6f3bc4f4c6aceda9364c92fbd1ec5cd472eef88f3",
       "entries": {
         "radio/audio/6A_FZTE56pI.m4a": [
           0,
@@ -474,29 +474,25 @@
           44796017,
           768078
         ],
-        "renderer/appearance/themes/anpan.css": [
-          45564095,
-          15791
-        ],
         "renderer/appearance/media/editions/anpan-decor-art.png": [
-          45579886,
+          45564095,
           412571
         ],
         "renderer/appearance/media/editions/anpan-decor-rail.png": [
-          45992457,
+          45976666,
           32064
         ],
-        "renderer/appearance/media/editions/anpan-decor-seal.png": [
-          46024521,
-          29588
-        ],
         "renderer/appearance/media/editions/anpan-decor-trim.png": [
-          46054109,
+          46008730,
           817
+        ],
+        "renderer/appearance/themes/anpan.css": [
+          46009547,
+          15781
         ]
       },
       "preview": {
-        "image": "anpan-8f3e56565cfd1ddd918db4c8d72f5d786e8aa91420a7ef1d7b6434c30ed7a9c9.webp",
+        "image": "anpan-d43a3278aaa68cee2dabc742d723489d8cd605ddeb8a6e795f0b1d6a6e0dccc9.webp",
         "audio": "anpan-b853babcedc4fd8f34da24da9958b6218686915c83e7f46a23ddc434129a5722.wav"
       }
     },
@@ -991,10 +987,10 @@
       "tone": "light",
       "base": "#fff3bc",
       "accent": "#315b32",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-character-decor-20261204",
       "file": "Will-Theme-milkfrog.willtheme",
-      "bytes": 8732978,
-      "sha256": "df4dcd732ec1fcabf9e2209c7cecaf999a9b3a0dd9f68b1876c83bf4e6f69f08",
+      "bytes": 16124171,
+      "sha256": "ea83abfb50bd36735106231d017ca9ac3b5d151d322c53d3ff3c52d84556388c",
       "entries": {
         "radio/audio/pond-interlude.ogg": [
           0,
@@ -1028,29 +1024,57 @@
           7948888,
           335238
         ],
-        "renderer/appearance/themes/milkfrog.css": [
+        "renderer/appearance/media/editions/milkfrog-decor-cheer.png": [
           8284126,
-          4393
+          647674
         ],
-        "renderer/appearance/media/editions/milkfrog-decor-art.png": [
-          8288519,
-          365362
+        "renderer/appearance/media/editions/milkfrog-decor-peace.png": [
+          8931800,
+          816304
         ],
-        "renderer/appearance/media/editions/milkfrog-decor-rail.png": [
-          8653881,
-          40462
+        "renderer/appearance/media/editions/milkfrog-decor-sleep.png": [
+          9748104,
+          621703
         ],
-        "renderer/appearance/media/editions/milkfrog-decor-seal.png": [
-          8694343,
-          37785
+        "renderer/appearance/media/editions/milkfrog-decor-cup.png": [
+          10369807,
+          665043
         ],
-        "renderer/appearance/media/editions/milkfrog-decor-trim.png": [
-          8732128,
-          850
+        "renderer/appearance/media/editions/milkfrog-decor-bath.png": [
+          11034850,
+          856496
+        ],
+        "renderer/appearance/media/editions/milkfrog-decor-proud.png": [
+          11891346,
+          725427
+        ],
+        "renderer/appearance/media/editions/milkfrog-decor-read.png": [
+          12616773,
+          718279
+        ],
+        "renderer/appearance/media/editions/milkfrog-decor-yawn.png": [
+          13335052,
+          703230
+        ],
+        "renderer/appearance/media/editions/milkfrog-decor-notes.png": [
+          14038282,
+          698299
+        ],
+        "renderer/appearance/media/editions/milkfrog-decor-blink.png": [
+          14736581,
+          696771
+        ],
+        "renderer/appearance/media/editions/milkfrog-decor-shy.png": [
+          15433352,
+          684591
+        ],
+        "renderer/appearance/themes/milkfrog.css": [
+          16117943,
+          6228
         ]
       },
       "preview": {
-        "image": "milkfrog-65543fac69c3dedb0e8ce5bf7b0d2955195aa125392c49fdd335be513468ddbc.webp",
+        "image": "milkfrog-101db79b7e08fdae311c5231947a26c82a372b786051851e9eada04a264b68d3.webp",
         "audio": "milkfrog-4bad86d7b1ca5f434040fcec6bc6408b31c1ada62d6638ebde9fda2e1c9bad2f.wav"
       }
     },
