@@ -8186,6 +8186,134 @@
           "seconds": 259
         }
       ]
+    },
+    {
+      "id": "qinghuaci",
+      "name": "周杰伦 · 青花瓷 · 天青烟雨",
+      "short": "周杰伦 · 青花瓷",
+      "description": "白瓷上绘着缠枝花，远山隐在江南烟雨里。常驻画面选自《青花瓷》MV 中周杰伦的水墨山水镜头。点击听《青花瓷》副歌，看琴窗、山水与回眸。电台收录《青花瓷》《东风破》《兰亭序》。",
+      "categories": [
+        "音乐"
+      ],
+      "colors": [
+        "蓝色",
+        "白色",
+        "青色"
+      ],
+      "tags": [
+        "周杰伦",
+        "周杰倫",
+        "Jay Chou",
+        "青花瓷",
+        "青花瓷 MV",
+        "中国风",
+        "国风",
+        "水墨",
+        "江南",
+        "天青色",
+        "东风破",
+        "兰亭序",
+        "Blue and White Porcelain",
+        "浅色"
+      ],
+      "tone": "light",
+      "base": "#edf5f5",
+      "accent": "#14528b",
+      "tag": "themes-qinghuaci-20261205",
+      "file": "Will-Theme-qinghuaci.willtheme",
+      "bytes": 36954606,
+      "sha256": "eb003b5124e407e35a1585e97eb84eba4da48324ca1e7bdaa9e31a31c86cf4bb",
+      "entries": {
+        "renderer/appearance/themes/qinghuaci.css": [
+          0,
+          18031
+        ],
+        "renderer/appearance/media/editions/qinghuaci-stage.png": [
+          18031,
+          929449
+        ],
+        "renderer/appearance/media/editions/qinghuaci-rain.png": [
+          947480,
+          201494
+        ],
+        "renderer/appearance/media/editions/qinghuaci-rail.png": [
+          1148974,
+          234879
+        ],
+        "renderer/appearance/media/editions/qinghuaci-mark.png": [
+          1383853,
+          20498
+        ],
+        "renderer/appearance/media/editions/qinghuaci-seal.png": [
+          1404351,
+          60042
+        ],
+        "renderer/appearance/media/editions/qinghuaci-rope.png": [
+          1464393,
+          963
+        ],
+        "renderer/appearance/media/editions/qinghuaci-hero.jpg": [
+          1465356,
+          132068
+        ],
+        "renderer/appearance/media/editions/qinghuaci-queue.jpg": [
+          1597424,
+          67977
+        ],
+        "renderer/appearance/media/editions/qinghuaci-story.webp": [
+          1665401,
+          4410916
+        ],
+        "renderer/appearance/media/editions/qinghuaci-memory.jpg": [
+          6076317,
+          88979
+        ],
+        "renderer/appearance/media/sounds/qinghuaci-cue.wav": [
+          6165296,
+          1552398
+        ],
+        "radio/audio/qinghuaci-porcelain.m4a": [
+          7717694,
+          6124253
+        ],
+        "radio/audio/qinghuaci-east.m4a": [
+          13841947,
+          12600929
+        ],
+        "radio/audio/qinghuaci-orchid.m4a": [
+          26442876,
+          10511730
+        ]
+      },
+      "preview": {
+        "image": "qinghuaci-7e2963758cdcff3518777d642e5cec1cfd98039e64f729f3632e57e7017ce919.webp",
+        "audio": "qinghuaci-a10daf9fe0605dae4f3ce20f164ce8336bb2c59ee9f77e31e1ee0ad16e7315af.wav"
+      },
+      "hero": "qinghuaci-hero.jpg",
+      "cue": "qinghuaci-cue.wav",
+      "tracks": [
+        {
+          "id": "qinghuaci-porcelain",
+          "file": "qinghuaci-porcelain.m4a",
+          "title": "青花瓷",
+          "artist": "周杰伦",
+          "seconds": 239
+        },
+        {
+          "id": "qinghuaci-east",
+          "file": "qinghuaci-east.m4a",
+          "title": "东风破",
+          "artist": "周杰伦",
+          "seconds": 316
+        },
+        {
+          "id": "qinghuaci-orchid",
+          "file": "qinghuaci-orchid.m4a",
+          "title": "兰亭序",
+          "artist": "周杰伦",
+          "seconds": 264
+        }
+      ]
     }
   ]
 }
