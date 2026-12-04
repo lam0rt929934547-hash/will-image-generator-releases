@@ -8059,6 +8059,133 @@
           1987215
         ]
       }
+    },
+    {
+      "id": "michael",
+      "name": "迈克尔·杰克逊 · 银白追光",
+      "short": "迈克尔·杰克逊",
+      "description": "银白追光下，他压低黑礼帽。亮片手套和发光地砖围住舞台。点击看他在 Motown 25 演绎太空步，地砖跟着现场鼓点亮起。电台收录《Billie Jean》《Beat It》和《Smooth Criminal》。",
+      "categories": [
+        "音乐"
+      ],
+      "colors": [
+        "黑色",
+        "银色",
+        "蓝色"
+      ],
+      "tags": [
+        "Michael Jackson",
+        "MJ",
+        "迈克尔杰克逊",
+        "迈克尔·杰克逊",
+        "太空步",
+        "Billie Jean",
+        "Beat It",
+        "Smooth Criminal",
+        "Motown 25",
+        "月球漫步",
+        "流行音乐",
+        "舞台",
+        "深色"
+      ],
+      "tone": "dark",
+      "base": "#090d15",
+      "accent": "#d7e9ff",
+      "tag": "themes-michael-20261205",
+      "file": "Will-Theme-michael.willtheme",
+      "bytes": 31811974,
+      "sha256": "554d6d75d9925133e707501e314ca3610c72970e698b1acf0263ac64d1280ace",
+      "entries": {
+        "renderer/appearance/themes/michael.css": [
+          0,
+          17701
+        ],
+        "renderer/appearance/media/editions/michael-stage.png": [
+          17701,
+          232931
+        ],
+        "renderer/appearance/media/editions/michael-tiles.png": [
+          250632,
+          114072
+        ],
+        "renderer/appearance/media/editions/michael-rail.png": [
+          364704,
+          68855
+        ],
+        "renderer/appearance/media/editions/michael-mark.png": [
+          433559,
+          6096
+        ],
+        "renderer/appearance/media/editions/michael-seal.png": [
+          439655,
+          20761
+        ],
+        "renderer/appearance/media/editions/michael-rope.png": [
+          460416,
+          386
+        ],
+        "renderer/appearance/media/editions/michael-hero.jpg": [
+          460802,
+          165215
+        ],
+        "renderer/appearance/media/editions/michael-queue.jpg": [
+          626017,
+          29105
+        ],
+        "renderer/appearance/media/editions/michael-moon.webp": [
+          655122,
+          1454096
+        ],
+        "renderer/appearance/media/editions/michael-memory.jpg": [
+          2109218,
+          48385
+        ],
+        "renderer/appearance/media/sounds/michael-cue.wav": [
+          2157603,
+          1164456
+        ],
+        "radio/audio/michael-billie.m4a": [
+          3322059,
+          10630634
+        ],
+        "radio/audio/michael-beat.m4a": [
+          13952693,
+          9292693
+        ],
+        "radio/audio/michael-smooth.m4a": [
+          23245386,
+          8566588
+        ]
+      },
+      "preview": {
+        "image": "michael-cf85447d2c5730e0794c4766c140fa1d9e1ba76c9099684567069acc1439a8b8.webp",
+        "audio": "michael-9fa272659ca81c4cabe40e8f0fbe3211dd047922e8db3dde584c6ba1474b717b.wav"
+      },
+      "hero": "michael-hero.jpg",
+      "cue": "michael-cue.wav",
+      "tracks": [
+        {
+          "id": "michael-billie",
+          "file": "michael-billie.m4a",
+          "title": "Billie Jean",
+          "artist": "Michael Jackson",
+          "seconds": 295
+        },
+        {
+          "id": "michael-beat",
+          "file": "michael-beat.m4a",
+          "title": "Beat It",
+          "artist": "Michael Jackson",
+          "seconds": 260
+        },
+        {
+          "id": "michael-smooth",
+          "file": "michael-smooth.m4a",
+          "title": "Smooth Criminal",
+          "artist": "Michael Jackson",
+          "seconds": 259
+        }
+      ]
     }
   ]
 }
