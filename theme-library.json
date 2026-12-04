@@ -5234,6 +5234,102 @@
           "seconds": 279
         }
       ]
+    },
+    {
+      "id": "scp",
+      "name": "SCP 基金会",
+      "short": "SCP",
+      "description": "收容失效 · 机动特遣队「九尾狐」已进入设施。 电台收录《The Final Flash of Existence》《Light Containment Zone Ambient》《Doctor’s Lab》。",
+      "tone": "dark",
+      "base": "#0c0e11",
+      "accent": "#ff8172",
+      "tag": "themes-scp-containment-breach-20261204",
+      "file": "Will-Theme-scp.willtheme",
+      "bytes": 9322699,
+      "sha256": "3e3908fdb7daa60a0e954b93d9aea807d4826016901f2235568019dc7fe70772",
+      "entries": {
+        "renderer/appearance/media/editions/scp-hero.jpg": [
+          0,
+          338775
+        ],
+        "renderer/appearance/media/editions/scp-memory.jpg": [
+          338775,
+          172808
+        ],
+        "renderer/appearance/media/editions/scp-queue.jpg": [
+          511583,
+          205800
+        ],
+        "renderer/appearance/media/editions/scp-mark.png": [
+          717383,
+          9101
+        ],
+        "renderer/appearance/media/editions/scp-rail.png": [
+          726484,
+          18934
+        ],
+        "renderer/appearance/media/editions/scp-stage.png": [
+          745418,
+          164857
+        ],
+        "renderer/appearance/media/editions/scp-seal.png": [
+          910275,
+          10308
+        ],
+        "renderer/appearance/media/editions/scp-rope.png": [
+          920583,
+          259
+        ],
+        "renderer/appearance/themes/scp.css": [
+          920842,
+          14206
+        ],
+        "radio/audio/scp-existence.ogg": [
+          935048,
+          4208284
+        ],
+        "radio/audio/scp-light.ogg": [
+          5143332,
+          1258371
+        ],
+        "radio/audio/scp-lab.ogg": [
+          6401703,
+          1560874
+        ],
+        "renderer/appearance/media/sounds/scp-memory.wav": [
+          7962577,
+          1360122
+        ]
+      },
+      "preview": {
+        "image": "scp-58c702764e6860f49bc75c07b930eb043fac59579ab10eee8c33c7e25fb75b23.webp",
+        "audio": "scp-926b08ce4ba287b0967b1f2d91b4b5a5f772ba20555ff154eab07c943648bc49.wav"
+      },
+      "hero": "scp-hero.jpg",
+      "cue": "scp-memory.wav",
+      "tracks": [
+        {
+          "id": "scp-existence",
+          "file": "scp-existence.ogg",
+          "title": "The Final Flash of Existence",
+          "artist": "Jacek “Fragik” Rogal",
+          "seconds": 215
+        },
+        {
+          "id": "scp-light",
+          "file": "scp-light.ogg",
+          "title": "Light Containment Zone Ambient",
+          "artist": "Jacek “Fragik” Rogal",
+          "seconds": 110
+        },
+        {
+          "id": "scp-lab",
+          "file": "scp-lab.ogg",
+          "title": "Doctor’s Lab",
+          "artist": "Jacek “Fragik” Rogal",
+          "seconds": 94
+        }
+      ]
     }
   ]
 }
