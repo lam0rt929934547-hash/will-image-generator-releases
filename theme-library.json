@@ -6252,6 +6252,123 @@
         "红岸回声",
         "周深"
       ]
+    },
+    {
+      "id": "powerpuff",
+      "name": "飞天小女警",
+      "short": "小女警",
+      "description": "爱心出动 · 化学物 X！因此，飞天小女警就这么诞生了！ 电台收录经典片头曲、片尾曲与《Love Makes the World Go ’Round》。",
+      "tone": "light",
+      "base": "#fff2f6",
+      "accent": "#ff72ac",
+      "tag": "themes-powerpuff-heart-20261204",
+      "file": "Will-Theme-powerpuff.willtheme",
+      "bytes": 8124940,
+      "sha256": "930c6aed32106e1243e205a4787eb1e468badbe6dfac93f29dceb716a9aa60b8",
+      "entries": {
+        "renderer/appearance/media/editions/powerpuff-hero.jpg": [
+          0,
+          78674
+        ],
+        "renderer/appearance/media/editions/powerpuff-memory.jpg": [
+          78674,
+          91872
+        ],
+        "renderer/appearance/media/editions/powerpuff-queue.jpg": [
+          170546,
+          73414
+        ],
+        "renderer/appearance/media/editions/powerpuff-mark.png": [
+          243960,
+          11079
+        ],
+        "renderer/appearance/media/editions/powerpuff-rail.png": [
+          255039,
+          34931
+        ],
+        "renderer/appearance/media/editions/powerpuff-stage.png": [
+          289970,
+          178646
+        ],
+        "renderer/appearance/media/editions/powerpuff-seal.png": [
+          468616,
+          36468
+        ],
+        "renderer/appearance/media/editions/powerpuff-rope.png": [
+          505084,
+          166
+        ],
+        "renderer/appearance/themes/powerpuff.css": [
+          505250,
+          18418
+        ],
+        "radio/audio/powerpuff-intro.ogg": [
+          523668,
+          1214889
+        ],
+        "radio/audio/powerpuff-ending.ogg": [
+          1738557,
+          2305976
+        ],
+        "radio/audio/powerpuff-round.ogg": [
+          4044533,
+          2789081
+        ],
+        "renderer/appearance/media/sounds/powerpuff-memory.wav": [
+          6833614,
+          1291326
+        ]
+      },
+      "preview": {
+        "image": "powerpuff-e2021b3454b3239469de9b7956f72ab2f66c2678f0f76058c873f1280f419b89.webp",
+        "audio": "powerpuff-3e22d5c5e13d03ae87ed5bf03ba5785d58c8f0a4ced47b94febf78d21a0784e7.wav"
+      },
+      "hero": "powerpuff-hero.jpg",
+      "cue": "powerpuff-memory.wav",
+      "tracks": [
+        {
+          "id": "powerpuff-intro",
+          "file": "powerpuff-intro.ogg",
+          "title": "The Powerpuff Girls (Main Theme)",
+          "artist": "The Powerpuff Girls",
+          "seconds": 61
+        },
+        {
+          "id": "powerpuff-ending",
+          "file": "powerpuff-ending.ogg",
+          "title": "The Powerpuff Girls (End Theme)",
+          "artist": "bis",
+          "seconds": 120
+        },
+        {
+          "id": "powerpuff-round",
+          "file": "powerpuff-round.ogg",
+          "title": "Love Makes the World Go 'Round",
+          "artist": "The Powerpuff Girls",
+          "seconds": 122
+        }
+      ],
+      "categories": [
+        "动漫",
+        "治愈"
+      ],
+      "colors": [
+        "粉色",
+        "蓝色",
+        "绿色"
+      ],
+      "tags": [
+        "飞天小女警",
+        "The Powerpuff Girls",
+        "花花",
+        "泡泡",
+        "毛毛",
+        "Blossom",
+        "Bubbles",
+        "Buttercup",
+        "爱心出动",
+        "卡通频道"
+      ]
     }
   ]
 }
