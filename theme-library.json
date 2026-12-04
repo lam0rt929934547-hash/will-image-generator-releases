@@ -9290,6 +9290,142 @@
           "seconds": 170
         }
       ]
+    },
+    {
+      "id": "halloweentown",
+      "name": "圣诞夜惊魂 · 螺旋山之夜",
+      "short": "圣诞夜惊魂",
+      "description": "杰克与幽灵犬零零站上螺旋山，月亮照着万圣镇。点击主图，南瓜灯次第点亮，杰克在月下起舞。彩蛋长 8 秒，配电影原声《This Is Halloween》。电台另收录三首电影歌曲。",
+      "categories": [
+        "节日",
+        "影视"
+      ],
+      "colors": [
+        "黑色",
+        "金色",
+        "暖色"
+      ],
+      "tags": [
+        "万圣节",
+        "圣诞节",
+        "圣诞夜惊魂",
+        "杰克",
+        "莎莉",
+        "零零",
+        "南瓜王",
+        "螺旋山",
+        "定格动画",
+        "蒂姆·伯顿",
+        "哥特",
+        "万圣镇",
+        "Jack Skellington",
+        "Sally",
+        "The Nightmare Before Christmas",
+        "深色"
+      ],
+      "tone": "dark",
+      "base": "#120f1d",
+      "accent": "#ffaf4b",
+      "tag": "themes-halloweentown-20261205",
+      "file": "Will-Theme-halloweentown.willtheme",
+      "bytes": 21271894,
+      "sha256": "4f97ce48d519f34ff3878b94f6f3a160e42aff18aa6285b8f0490633f4a8283a",
+      "entries": {
+        "renderer/appearance/themes/halloweentown.css": [
+          0,
+          21879
+        ],
+        "renderer/appearance/media/editions/halloweentown-stage.png": [
+          21879,
+          529524
+        ],
+        "renderer/appearance/media/editions/halloweentown-pulse.png": [
+          551403,
+          317792
+        ],
+        "renderer/appearance/media/editions/halloweentown-rail.png": [
+          869195,
+          210792
+        ],
+        "renderer/appearance/media/editions/halloweentown-mark.png": [
+          1079987,
+          18447
+        ],
+        "renderer/appearance/media/editions/halloweentown-seal.png": [
+          1098434,
+          55239
+        ],
+        "renderer/appearance/media/editions/halloweentown-rope.png": [
+          1153673,
+          665
+        ],
+        "renderer/appearance/media/editions/halloweentown-hero.jpg": [
+          1154338,
+          227831
+        ],
+        "renderer/appearance/media/editions/halloweentown-queue.jpg": [
+          1382169,
+          96847
+        ],
+        "renderer/appearance/media/editions/halloweentown-story.webp": [
+          1479016,
+          6828646
+        ],
+        "renderer/appearance/media/editions/halloweentown-memory.jpg": [
+          8307662,
+          84436
+        ],
+        "renderer/appearance/media/sounds/halloweentown-cue.wav": [
+          8392098,
+          1411278
+        ],
+        "radio/audio/halloweentown-halloween.mp3": [
+          9803376,
+          4613162
+        ],
+        "radio/audio/halloweentown-sally.mp3": [
+          14416538,
+          2395471
+        ],
+        "radio/audio/halloweentown-what.mp3": [
+          16812009,
+          4459885
+        ]
+      },
+      "preview": {
+        "image": "halloweentown-699b4e7dd88569f9abd255bdda2597ea6c040db90cc67932706b254adce0c11a.webp",
+        "audio": "halloweentown-e05102fa64f7a714d011de5415818a0bc0b01d6b2ef0f317c38bfe33078eaaba.wav"
+      },
+      "paletteColors": [
+        "黑色",
+        "金色",
+        "暖色"
+      ],
+      "hero": "halloweentown-hero.jpg",
+      "cue": "halloweentown-cue.wav",
+      "tracks": [
+        {
+          "id": "halloweentown-halloween",
+          "file": "halloweentown-halloween.mp3",
+          "title": "This Is Halloween",
+          "artist": "The Citizens of Halloween Town",
+          "seconds": 197
+        },
+        {
+          "id": "halloweentown-sally",
+          "file": "halloweentown-sally.mp3",
+          "title": "Sally’s Song",
+          "artist": "Catherine O’Hara",
+          "seconds": 108
+        },
+        {
+          "id": "halloweentown-what",
+          "file": "halloweentown-what.mp3",
+          "title": "What’s This?",
+          "artist": "Danny Elfman",
+          "seconds": 186
+        }
+      ]
     }
   ]
 }
