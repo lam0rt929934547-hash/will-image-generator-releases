@@ -9020,6 +9020,141 @@
           "seconds": 187
         }
       ]
+    },
+    {
+      "id": "nighttrain",
+      "name": "雨夜列车 · 临窗夜行",
+      "short": "雨夜列车",
+      "description": "杯口冒着热气，窗外是雨中的城市和一列墨绿色电车。点一下坐到窗边，看灯火掠过河面，听两列车在雨里交会。彩蛋长 8 秒。电台收录《雨滴前奏曲》《降 E 大调夜曲》和《Windswept》。",
+      "categories": [
+        "治愈",
+        "自然"
+      ],
+      "colors": [
+        "蓝色",
+        "青色",
+        "黄色"
+      ],
+      "tags": [
+        "雨夜列车",
+        "列车",
+        "火车",
+        "车站",
+        "电车",
+        "铁路",
+        "车窗",
+        "夜景",
+        "雨声",
+        "钢琴",
+        "肖邦",
+        "夜曲",
+        "氛围",
+        "Night Train",
+        "深色"
+      ],
+      "tone": "dark",
+      "base": "#081826",
+      "accent": "#f5c379",
+      "tag": "themes-nighttrain-20261205",
+      "file": "Will-Theme-nighttrain.willtheme",
+      "bytes": 29973907,
+      "sha256": "a2508338d656b3cffd2379075d392c522e5faf9a1eed8c0a5c1f8ec3c84e3bf7",
+      "entries": {
+        "renderer/appearance/themes/nighttrain.css": [
+          0,
+          21270
+        ],
+        "renderer/appearance/media/editions/nighttrain-stage.png": [
+          21270,
+          580397
+        ],
+        "renderer/appearance/media/editions/nighttrain-pulse.png": [
+          601667,
+          283836
+        ],
+        "renderer/appearance/media/editions/nighttrain-rail.png": [
+          885503,
+          170826
+        ],
+        "renderer/appearance/media/editions/nighttrain-mark.png": [
+          1056329,
+          28241
+        ],
+        "renderer/appearance/media/editions/nighttrain-seal.png": [
+          1084570,
+          39718
+        ],
+        "renderer/appearance/media/editions/nighttrain-rope.png": [
+          1124288,
+          468
+        ],
+        "renderer/appearance/media/editions/nighttrain-hero.jpg": [
+          1124756,
+          1021543
+        ],
+        "renderer/appearance/media/editions/nighttrain-queue.jpg": [
+          2146299,
+          197611
+        ],
+        "renderer/appearance/media/editions/nighttrain-story.webp": [
+          2343910,
+          5891692
+        ],
+        "renderer/appearance/media/editions/nighttrain-memory.jpg": [
+          8235602,
+          96434
+        ],
+        "renderer/appearance/media/sounds/nighttrain-cue.wav": [
+          8332036,
+          1411278
+        ],
+        "radio/audio/nighttrain-rain.ogg": [
+          9743314,
+          7634214
+        ],
+        "radio/audio/nighttrain-nocturne.ogg": [
+          17377528,
+          4260399
+        ],
+        "radio/audio/nighttrain-windswept.mp3": [
+          21637927,
+          8335980
+        ]
+      },
+      "preview": {
+        "image": "nighttrain-69640124c72a1c829e3577e86131a567c2a02dc035780a89d7c78aff813117fb.webp",
+        "audio": "nighttrain-bfec146b8599eda1aea2b1520020d32712b9da8b6f40c019a604febe4217c2ee.wav"
+      },
+      "paletteColors": [
+        "蓝色",
+        "青色",
+        "黄色"
+      ],
+      "hero": "nighttrain-hero.jpg",
+      "cue": "nighttrain-cue.wav",
+      "tracks": [
+        {
+          "id": "nighttrain-rain",
+          "file": "nighttrain-rain.ogg",
+          "title": "雨滴前奏曲 · Op. 28 No. 15",
+          "artist": "Chopin · Giorgi Latsabidze",
+          "seconds": 314
+        },
+        {
+          "id": "nighttrain-nocturne",
+          "file": "nighttrain-nocturne.ogg",
+          "title": "降 E 大调夜曲 · Op. 9 No. 2",
+          "artist": "Chopin · Membeth",
+          "seconds": 240
+        },
+        {
+          "id": "nighttrain-windswept",
+          "file": "nighttrain-windswept.mp3",
+          "title": "Windswept",
+          "artist": "Kevin MacLeod",
+          "seconds": 208
+        }
+      ]
     }
   ]
 }
