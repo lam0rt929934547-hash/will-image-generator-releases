@@ -8888,6 +8888,142 @@
           "seconds": 190
         }
       ]
+    },
+    {
+      "id": "aquarium",
+      "name": "深海水族馆 · 深海提灯",
+      "short": "深海水族馆",
+      "description": "马里亚纳海域约 3700 米深处，水母像一盏微小的金灯。半透明的水母群、海扇和穿过水面的光映在两侧。点击观看 8 秒深海实拍，听气泡和钟声交叠。电台收录《水族馆》《天鹅》和《第一号裸舞曲》。",
+      "categories": [
+        "自然",
+        "动物",
+        "治愈"
+      ],
+      "colors": [
+        "蓝色",
+        "青色",
+        "金色"
+      ],
+      "tags": [
+        "深海",
+        "水族馆",
+        "海洋",
+        "水母",
+        "章鱼",
+        "珊瑚",
+        "海底",
+        "NOAA",
+        "海山",
+        "Aquarium",
+        "海洋生物",
+        "古典音乐",
+        "圣桑",
+        "萨蒂",
+        "深色"
+      ],
+      "tone": "dark",
+      "base": "#041527",
+      "accent": "#69ebde",
+      "tag": "themes-aquarium-20261205",
+      "file": "Will-Theme-aquarium.willtheme",
+      "bytes": 15038381,
+      "sha256": "5ce9f0c82f1c3e9e5b6c1041341cbc3af9d8d73149fd97787f6c61c2dc2fe127",
+      "entries": {
+        "renderer/appearance/themes/aquarium.css": [
+          0,
+          21449
+        ],
+        "renderer/appearance/media/editions/aquarium-stage.png": [
+          21449,
+          1351192
+        ],
+        "renderer/appearance/media/editions/aquarium-pulse.png": [
+          1372641,
+          298218
+        ],
+        "renderer/appearance/media/editions/aquarium-rail.png": [
+          1670859,
+          332462
+        ],
+        "renderer/appearance/media/editions/aquarium-mark.png": [
+          2003321,
+          20072
+        ],
+        "renderer/appearance/media/editions/aquarium-seal.png": [
+          2023393,
+          24071
+        ],
+        "renderer/appearance/media/editions/aquarium-rope.png": [
+          2047464,
+          3821
+        ],
+        "renderer/appearance/media/editions/aquarium-hero.jpg": [
+          2051285,
+          150263
+        ],
+        "renderer/appearance/media/editions/aquarium-queue.jpg": [
+          2201548,
+          21494
+        ],
+        "renderer/appearance/media/editions/aquarium-story.webp": [
+          2223042,
+          2520754
+        ],
+        "renderer/appearance/media/editions/aquarium-memory.jpg": [
+          4743796,
+          65491
+        ],
+        "renderer/appearance/media/sounds/aquarium-cue.wav": [
+          4809287,
+          1411278
+        ],
+        "radio/audio/aquarium-aquarium.ogg": [
+          6220565,
+          1969578
+        ],
+        "radio/audio/aquarium-swan.ogg": [
+          8190143,
+          3275399
+        ],
+        "radio/audio/aquarium-satie.ogg": [
+          11465542,
+          3572839
+        ]
+      },
+      "preview": {
+        "image": "aquarium-af04bc0c5cde56b880dfba728585d0e6df0839ec3e0cbb588fc69a9460b8af58.webp",
+        "audio": "aquarium-8a279d86b05653242a97304d6407f20b9d08aaa4c4862d7470528e93db0ddbec.wav"
+      },
+      "paletteColors": [
+        "蓝色",
+        "青色",
+        "金色"
+      ],
+      "hero": "aquarium-hero.jpg",
+      "cue": "aquarium-cue.wav",
+      "tracks": [
+        {
+          "id": "aquarium-aquarium",
+          "file": "aquarium-aquarium.ogg",
+          "title": "水族馆 · Aquarium",
+          "artist": "Saint-Saëns · Seattle Youth Symphony / Vilem Sokol / Neil & Nancy O’Doan",
+          "seconds": 148
+        },
+        {
+          "id": "aquarium-swan",
+          "file": "aquarium-swan.ogg",
+          "title": "天鹅 · Le Cygne",
+          "artist": "Saint-Saëns · John Michel",
+          "seconds": 156
+        },
+        {
+          "id": "aquarium-satie",
+          "file": "aquarium-satie.ogg",
+          "title": "第一号裸舞曲 · Gymnopédie No. 1",
+          "artist": "Erik Satie · Kevin MacLeod",
+          "seconds": 187
+        }
+      ]
     }
   ]
 }
