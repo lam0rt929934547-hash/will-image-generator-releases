@@ -1272,49 +1272,49 @@
       "id": "falcons",
       "name": "Team Falcons · 科隆 Major",
       "short": "科隆猎鹰",
-      "description": "科隆冠军五人组、场馆的金色纸雨，以及属于猎鹰的助威声。",
+      "description": "黑金队服五人定妆照。点击展开金翼，定格科隆捧杯瞬间，响起 NiKo 夺冠时的现场解说与欢呼。",
       "tone": "dark",
-      "base": "#0c1916",
-      "accent": "#a9e287",
-      "tag": "themes-falcons-1",
+      "base": "#10201f",
+      "accent": "#f4cf89",
+      "tag": "themes-falcons-five-20261204",
       "file": "Will-Theme-falcons.willtheme",
-      "bytes": 8591215,
-      "sha256": "24686ea7391ae6d42908652ae971950ca2984ed0b30293b084af0a790e16057e",
+      "bytes": 20034594,
+      "sha256": "937267e247f12a2728df7e94c9c9a4476fe039d19bd92b286f5a1d43ad44e4c8",
       "entries": {
-        "radio/audio/falcons-arena.m4a": [
+        "renderer/appearance/media/editions/falcons-portrait.webp": [
           0,
-          4803687
+          132430
         ],
-        "radio/audio/falcons-falcons.m4a": [
-          4803687,
-          2932921
-        ],
-        "renderer/appearance/media/editions/falcons-confetti.webp": [
-          7736608,
-          482
-        ],
-        "renderer/appearance/media/editions/falcons-hero.webp": [
-          7737090,
-          151304
+        "renderer/appearance/media/editions/falcons-living.webp": [
+          132430,
+          10477322
         ],
         "renderer/appearance/media/editions/falcons-toast.webp": [
-          7888394,
+          10609752,
           332526
         ],
         "renderer/appearance/media/sounds/falcons-cue.wav": [
-          8220920,
-          365226
+          10942278,
+          1344246
         ],
         "renderer/appearance/themes/falcons.css": [
-          8586146,
-          5069
+          12286524,
+          11462
+        ],
+        "radio/audio/falcons-falcons.m4a": [
+          12297986,
+          2932921
+        ],
+        "radio/audio/falcons-arena.m4a": [
+          15230907,
+          4803687
         ]
       },
       "preview": {
-        "image": "falcons-097c37c8897029a24e9229206697337607509d8f788cc2c4d113b5299fc3f905.webp",
-        "audio": "falcons-d8f0b8547a26ca284b14197910228411e447f81d9af82fb88ab60b0d18b6ca47.wav"
+        "image": "falcons-6dedab6ff0d69309f86a7961a71f8e093292ae8b52207fd62e89f440dc215fd4.webp",
+        "audio": "falcons-45b5fff416e7586c53c01c6e134ed0a20efebecbb8e4462cf8dded658d88651f.wav"
       },
-      "hero": "falcons-hero.webp",
+      "hero": "falcons-portrait.webp",
       "cue": "falcons-cue.wav",
       "tracks": [
         {
