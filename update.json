@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "repository": "lam0rt929934547-hash/will-image-generator-releases",
   "release": {
-    "tag_name": "v0.3.8",
+    "tag_name": "v0.3.9",
     "draft": false,
     "prerelease": false,
-    "body": "## 主题库与电台\n- 现有 40 套主题已整理分类、主色和中英文别名。支持按多个关键词搜索，并可同时筛选分类、颜色和安装状态。已有主题包无需重新下载。\n- 每个主题的电台可独立保存顺序播放、随机播放、单曲循环或列表循环。可以添加本地音频和 MV，给歌曲配视频、改名、写备注、隐藏或删除。个人歌单保存在本机，主题更新后仍然保留。\n- 每天北京时间 15:00 检测软件和主题库更新，退出或休眠期间错过的检测会在下次使用时补上。发现新版会在对应入口显示红点。设置中可关闭软件提醒，主题提醒可选全部、仅已安装或关闭。\n",
+    "body": "## 主题库\n- 分类与色系改为可直接点选的多选按钮，支持和关键词、已安装范围组合筛选。\n- 列表与预览的滚动条会使用当前主题的颜色、形状和悬停反馈。\n\n## 主题电台\n- 歌曲与 MV 可拖动进度条，也可按方向键前后移动 5 秒。在线曲目取决于来源提供的进度。\n- 开启「显示歌词」后，可为公开曲目匹配歌词，也可导入本地 LRC 或 TXT。歌词字体跟随主题，字号可调。开关与字号均保存在本机。\n\n## 创作台\n- 修复小猫主题的彩蛋按钮出现在其他主题的问题，移除彩蛋按钮的悬停说明。\n- 有图时继续显示画布边缘和任务区的装饰，图片、文字与控件保持在前面。\n",
     "assets": [
       {
         "name": "WillImageGenerator-Setup-x64.exe",
         "state": "uploaded",
-        "size": 189163520,
-        "digest": "sha256:7ee331910b24d5ff7539681cdaffe6479736001b16ec462d5b92c94f6467e2f8",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.8/WillImageGenerator-Setup-x64.exe"
+        "size": 189140480,
+        "digest": "sha256:ac6a7cd192f1659862c72fc5e60351d916ea1944e05b885f51c76f9e9d4947a4",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.9/WillImageGenerator-Setup-x64.exe"
       },
       {
         "name": "WillImageGenerator-Setup-x64.exe.sha256.txt",
         "state": "uploaded",
         "size": 99,
-        "digest": "sha256:aa8dfe2896bd5a7fd193e30bc326b90970fde8e24cf60c8736b238dafcd78fa9",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.8/WillImageGenerator-Setup-x64.exe.sha256.txt"
+        "digest": "sha256:47b4bb5bfd15897ccc61a7f92f0ce42e056bd7f0c1846823de539a034c38d465",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.9/WillImageGenerator-Setup-x64.exe.sha256.txt"
       }
     ]
   }
