@@ -4250,6 +4250,94 @@
       },
       "hero": "jotaro-portrait.webp",
       "cue": "jotaro-call.wav"
+    },
+    {
+      "id": "classic-forest",
+      "name": "经典浅色 · 暖白森林绿",
+      "short": "经典浅色",
+      "description": "暖白底色与森林绿，搭配远山、晨光和蕨叶。轻点新芽，听林间鸟鸣。独立安装后可在主题库更新。",
+      "tone": "light",
+      "base": "#f7f7f2",
+      "accent": "#225a46",
+      "tag": "themes-classic-pair-20261204",
+      "file": "Will-Theme-classic-forest.willtheme",
+      "bytes": 370394,
+      "sha256": "f85c311f7044b266b05045bc6b5dbe9b9471e3f490657afaac9c34fcc1d49af8",
+      "entries": {
+        "renderer/appearance/media/editions/classic-forest-decor-art.png": [
+          0,
+          278833
+        ],
+        "renderer/appearance/media/editions/classic-forest-decor-rail.png": [
+          278833,
+          35700
+        ],
+        "renderer/appearance/media/editions/classic-forest-decor-seal.png": [
+          314533,
+          33766
+        ],
+        "renderer/appearance/media/editions/classic-forest-decor-trim.png": [
+          348299,
+          839
+        ],
+        "renderer/appearance/themes/classic-forest.css": [
+          349138,
+          4748
+        ],
+        "renderer/appearance/media/sounds/classic-forest-forest-chirp.wav": [
+          353886,
+          16508
+        ]
+      },
+      "preview": {
+        "image": "classic-forest-c306be6b62da208c76d068d28a6c8fbb11755dd1dd3e7a685fb3b0a1acd79890.webp",
+        "audio": "classic-forest-38b897621483571a9580e13af95b20dbcf49631d2e62faa9d8cee3ed469476ff.wav"
+      },
+      "cue": "classic-forest-forest-chirp.wav"
+    },
+    {
+      "id": "classic-charcoal",
+      "name": "经典深色 · 暖炭黑金",
+      "short": "经典深色",
+      "description": "暖炭底色与哑金，搭配月相、星点和山际线。轻点弯月，听月光铃音。独立安装后可在主题库更新。",
+      "tone": "dark",
+      "base": "#191918",
+      "accent": "#d3b476",
+      "tag": "themes-classic-pair-20261204",
+      "file": "Will-Theme-classic-charcoal.willtheme",
+      "bytes": 376397,
+      "sha256": "0c6b71f06989a1f58191f45b54ba3f202652a43135029cba5072e70bad29d818",
+      "entries": {
+        "renderer/appearance/media/editions/classic-charcoal-decor-art.png": [
+          0,
+          267531
+        ],
+        "renderer/appearance/media/editions/classic-charcoal-decor-rail.png": [
+          267531,
+          31440
+        ],
+        "renderer/appearance/media/editions/classic-charcoal-decor-seal.png": [
+          298971,
+          24448
+        ],
+        "renderer/appearance/media/editions/classic-charcoal-decor-trim.png": [
+          323419,
+          839
+        ],
+        "renderer/appearance/themes/classic-charcoal.css": [
+          324258,
+          4815
+        ],
+        "renderer/appearance/media/sounds/classic-charcoal-moon-chime.wav": [
+          329073,
+          47324
+        ]
+      },
+      "preview": {
+        "image": "classic-charcoal-819833cd5d92b44bd423a8ef27398fa44a1dcf82e6395ac3cdb25556a7613920.webp",
+        "audio": "classic-charcoal-19fa58674547b32b40edf28720682720d75729d0064f1cc4c16b542e3c65f0d1.wav"
+      },
+      "cue": "classic-charcoal-moon-chime.wav"
     }
   ]
 }
