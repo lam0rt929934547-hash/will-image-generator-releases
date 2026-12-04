@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "repository": "lam0rt929934547-hash/will-image-generator-releases",
   "release": {
-    "tag_name": "v0.3.7",
+    "tag_name": "v0.3.8",
     "draft": false,
     "prerelease": false,
-    "body": "## 独立主题库\n\n- 顶栏「切换主题」列出基础外观和本机已安装的进阶主题。点击最下方「更多主题」，会打开跟随当前配色与窗口样式的独立主题库。\n- 每套主题都有真实创作台预览、可放大的截图、彩蛋音效试听和下载大小。可以搜索主题，单独下载，安装后再选择使用。\n- 主题库从 GitHub 读取独立目录。以后上架的新主题可以直接在软件中发现。0.3.6 已下载的主题可继续使用，离线时也能切换。\n",
+    "body": "## 主题库与电台\n- 现有 40 套主题已整理分类、主色和中英文别名。支持按多个关键词搜索，并可同时筛选分类、颜色和安装状态。已有主题包无需重新下载。\n- 每个主题的电台可独立保存顺序播放、随机播放、单曲循环或列表循环。可以添加本地音频和 MV，给歌曲配视频、改名、写备注、隐藏或删除。个人歌单保存在本机，主题更新后仍然保留。\n- 每天北京时间 15:00 检测软件和主题库更新，退出或休眠期间错过的检测会在下次使用时补上。发现新版会在对应入口显示红点。设置中可关闭软件提醒，主题提醒可选全部、仅已安装或关闭。\n",
     "assets": [
       {
         "name": "WillImageGenerator-Setup-x64.exe",
         "state": "uploaded",
-        "size": 189140480,
-        "digest": "sha256:5bd9abe4bebc5be089496e479268e694430d15c570fd6681711142bbbb0e5f2c",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.7/WillImageGenerator-Setup-x64.exe"
+        "size": 189163520,
+        "digest": "sha256:7ee331910b24d5ff7539681cdaffe6479736001b16ec462d5b92c94f6467e2f8",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.8/WillImageGenerator-Setup-x64.exe"
       },
       {
         "name": "WillImageGenerator-Setup-x64.exe.sha256.txt",
         "state": "uploaded",
         "size": 99,
-        "digest": "sha256:c9872b83cc370850e46022b636791343f785d16e7dafe63a65b1a5baa5de4312",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.7/WillImageGenerator-Setup-x64.exe.sha256.txt"
+        "digest": "sha256:aa8dfe2896bd5a7fd193e30bc326b90970fde8e24cf60c8736b238dafcd78fa9",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.8/WillImageGenerator-Setup-x64.exe.sha256.txt"
       }
     ]
   }
