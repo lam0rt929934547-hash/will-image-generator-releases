@@ -9,10 +9,10 @@
       "tone": "light",
       "base": "#ffe7d4",
       "accent": "#995069",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-kittens.willtheme",
-      "bytes": 15662536,
-      "sha256": "685a7331eebf43948eefd946e9126152117a51d6a861842aa4d6e45c69c5893c",
+      "bytes": 15672961,
+      "sha256": "d3fbd224bb119cadbfba0ed220eb4d8b51c51cde06d1a27d3626af0c3a7566af",
       "entries": {
         "radio/audio/usuan1100768.ogg": [
           0,
@@ -80,27 +80,27 @@
         ],
         "renderer/appearance/themes/kittens.css": [
           15364597,
-          4829
+          5163
         ],
         "renderer/appearance/media/editions/kittens-decor-art.png": [
-          15369426,
+          15369760,
           238959
         ],
         "renderer/appearance/media/editions/kittens-decor-rail.png": [
-          15608385,
-          29207
+          15608719,
+          39298
         ],
         "renderer/appearance/media/editions/kittens-decor-seal.png": [
-          15637592,
+          15648017,
           24106
         ],
         "renderer/appearance/media/editions/kittens-decor-trim.png": [
-          15661698,
+          15672123,
           838
         ]
       },
       "preview": {
-        "image": "kittens-f1a4f87541591f10b3e9398420f2d37ab49dc09c344fa4a9a21666ff7f24254e.webp",
+        "image": "kittens-039c151222d39e1fd0a2ada6795cba3ab1c8c2e83e617c23a9a69d0ea1bd7b90.webp",
         "audio": "kittens-0e8790c599e5146f6f057eb640f9b63cfcd3353dd4be6f368769c4eb5d29aa25.wav"
       },
       "categories": [
@@ -146,11 +146,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "kittens-f1a4f87541591f10b3e9398420f2d37ab49dc09c344fa4a9a21666ff7f24254e.webp",
+        "image": "kittens-039c151222d39e1fd0a2ada6795cba3ab1c8c2e83e617c23a9a69d0ea1bd7b90.webp",
         "area": [
-          205934175,
-          2197335,
-          30930990
+          209746935,
+          512550,
+          28803015
         ]
       }
     },
@@ -276,14 +276,14 @@
       "id": "kda",
       "name": "英雄联盟 · K/DA",
       "short": "K/DA",
-      "description": "紫色棱镜折射出舞台星光，K/DA 四人站在聚光灯下。电台收录《POP/STARS》《MORE》等 10 首。",
+      "description": "紫色棱镜和演出灯牌环绕舞台。点击看 K/DA 四人齐舞，电台收录《POP/STARS》《MORE》等 10 首。",
       "tone": "dark",
       "base": "#281522",
       "accent": "#dfb5cc",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-kda.willtheme",
-      "bytes": 30037530,
-      "sha256": "90f9179bc2b43d04de0444c6fc8805ed8e4beb3a311dd8ac97eda752c218709b",
+      "bytes": 30402074,
+      "sha256": "149f49221a7d10d5373fbb328f4dcbf228af9e733e6f0385942dd5d8c83bf99a",
       "entries": {
         "radio/audio/3VTkBuxU4yk.m4a": [
           0,
@@ -335,27 +335,31 @@
         ],
         "renderer/appearance/themes/kda.css": [
           29229270,
-          27885
+          29565
         ],
         "renderer/appearance/media/editions/kda-decor-art.png": [
-          29257155,
-          726612
+          29258835,
+          968558
         ],
         "renderer/appearance/media/editions/kda-decor-rail.png": [
-          29983767,
-          25393
+          30227393,
+          36721
         ],
         "renderer/appearance/media/editions/kda-decor-seal.png": [
-          30009160,
+          30264114,
           27558
         ],
         "renderer/appearance/media/editions/kda-decor-trim.png": [
-          30036718,
+          30291672,
           812
+        ],
+        "renderer/appearance/media/editions/kda-encore.jpg": [
+          30292484,
+          109590
         ]
       },
       "preview": {
-        "image": "kda-887b51a88a46b7d482f65d21c82a4f126d30b7a583d7659eeafc5897c2a10625.webp",
+        "image": "kda-a32c73bdac6da388e1ae26fc8f086b21d804d0691bf81171a3a6baa94d7336b9.webp",
         "audio": "kda-b6ae8b210ab9012e60cee042233e8b4bea739c183956946d0f8a09a7d8c3cfbd.wav"
       },
       "categories": [
@@ -396,11 +400,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "kda-887b51a88a46b7d482f65d21c82a4f126d30b7a583d7659eeafc5897c2a10625.webp",
+        "image": "kda-a32c73bdac6da388e1ae26fc8f086b21d804d0691bf81171a3a6baa94d7336b9.webp",
         "area": [
-          138972960,
-          89027385,
-          11062155
+          139584705,
+          92272260,
+          7205535
         ]
       }
     },
@@ -412,10 +416,10 @@
       "tone": "dark",
       "base": "#222321",
       "accent": "#cfb27b",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-elden.willtheme",
-      "bytes": 46052478,
-      "sha256": "66d806f7653e8e78548decd913c56bb70a657c2b5af75b0ce7dbac6e27852003",
+      "bytes": 46066367,
+      "sha256": "d3423a3bef9aee9935ac038a5e9dbf88ba71c5a3562cfef8303d4cca011fced7",
       "entries": {
         "radio/audio/2h0HehqL1DM.m4a": [
           0,
@@ -483,27 +487,27 @@
         ],
         "renderer/appearance/themes/elden.css": [
           45478917,
-          22383
+          22713
         ],
         "renderer/appearance/media/editions/elden-decor-art.png": [
-          45501300,
+          45501630,
           471031
         ],
         "renderer/appearance/media/editions/elden-decor-rail.png": [
-          45972331,
-          37838
+          45972661,
+          51397
         ],
         "renderer/appearance/media/editions/elden-decor-seal.png": [
-          46010169,
+          46024058,
           41478
         ],
         "renderer/appearance/media/editions/elden-decor-trim.png": [
-          46051647,
+          46065536,
           831
         ]
       },
       "preview": {
-        "image": "elden-08fcf848f1bfb6035e458dda1c40f7d9d5743755aa7d5df6977fb2fa4e4f4ea6.webp",
+        "image": "elden-1474d93164bb844e7066341630a43ae64b8ef8234a5518bd62e10fcf6953c7d4.webp",
         "audio": "elden-45a3ecd63bb3051134b3d81e23e90363ac8311541d2846cd0f16e04d8a2badd5.wav"
       },
       "categories": [
@@ -511,7 +515,7 @@
         "奇幻科幻"
       ],
       "colors": [
-        "中性色"
+        "暖色"
       ],
       "tags": [
         "黄金树",
@@ -540,11 +544,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "elden-08fcf848f1bfb6035e458dda1c40f7d9d5743755aa7d5df6977fb2fa4e4f4ea6.webp",
+        "image": "elden-1474d93164bb844e7066341630a43ae64b8ef8234a5518bd62e10fcf6953c7d4.webp",
         "area": [
-          113211075,
-          2091765,
-          123759660
+          118585965,
+          7495215,
+          112981320
         ]
       }
     },
@@ -556,10 +560,10 @@
       "tone": "light",
       "base": "#fff1cd",
       "accent": "#b93829",
-      "tag": "themes-character-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-anpan.willtheme",
-      "bytes": 46025328,
-      "sha256": "3b1426d62fcff53e6d31c0b6f3bc4f4c6aceda9364c92fbd1ec5cd472eef88f3",
+      "bytes": 46214838,
+      "sha256": "c0bdb7cc4f8bb17aee3447b803e97b0f6d745c0469011d7a813110129577a575",
       "entries": {
         "radio/audio/6A_FZTE56pI.m4a": [
           0,
@@ -643,23 +647,23 @@
         ],
         "renderer/appearance/media/editions/anpan-decor-art.png": [
           45564095,
-          412571
+          580441
         ],
         "renderer/appearance/media/editions/anpan-decor-rail.png": [
-          45976666,
-          32064
+          46144536,
+          52964
         ],
         "renderer/appearance/media/editions/anpan-decor-trim.png": [
-          46008730,
+          46197500,
           817
         ],
         "renderer/appearance/themes/anpan.css": [
-          46009547,
-          15781
+          46198317,
+          16521
         ]
       },
       "preview": {
-        "image": "anpan-d43a3278aaa68cee2dabc742d723489d8cd605ddeb8a6e795f0b1d6a6e0dccc9.webp",
+        "image": "anpan-7203211102922209e85bef1552e292c3a330a65b049af2d43b57b8e8422c04c1.webp",
         "audio": "anpan-b853babcedc4fd8f34da24da9958b6218686915c83e7f46a23ddc434129a5722.wav"
       },
       "categories": [
@@ -699,11 +703,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "anpan-d43a3278aaa68cee2dabc742d723489d8cd605ddeb8a6e795f0b1d6a6e0dccc9.webp",
+        "image": "anpan-7203211102922209e85bef1552e292c3a330a65b049af2d43b57b8e8422c04c1.webp",
         "area": [
-          230975175,
-          905760,
-          7181565
+          228090870,
+          3512625,
+          7459005
         ]
       }
     },
@@ -711,14 +715,14 @@
       "id": "star",
       "name": "英雄联盟 · 星之守护者",
       "short": "星之守护者",
-      "description": "粉紫星轨环绕云海，翼形星徽点亮侧栏。电台收录《Burning Bright》和《Everything Goes On》。",
+      "description": "翼形星徽与伙伴星轨围绕云海，点击看小队迎光集结。电台收录《Burning Bright》和《Everything Goes On》。",
       "tone": "light",
       "base": "#f8eaf3",
       "accent": "#844474",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-star.willtheme",
-      "bytes": 29085411,
-      "sha256": "dfa144f4d97664563425ad4c6f8b25e6a6c4badce6112df2823812554aa2e3be",
+      "bytes": 29432996,
+      "sha256": "9b45a08111fdf9cad8c7ea36b321c217c79fc04e96553e14e331b488e40ae69e",
       "entries": {
         "radio/audio/6kEZEvMYKQY.m4a": [
           0,
@@ -778,27 +782,31 @@
         ],
         "renderer/appearance/themes/star.css": [
           28267688,
-          17567
+          19370
         ],
         "renderer/appearance/media/editions/star-decor-art.png": [
-          28285255,
+          28287058,
           704836
         ],
         "renderer/appearance/media/editions/star-decor-rail.png": [
-          28990091,
-          45038
+          28991894,
+          80012
         ],
         "renderer/appearance/media/editions/star-decor-seal.png": [
-          29035129,
+          29071906,
           49454
         ],
         "renderer/appearance/media/editions/star-decor-trim.png": [
-          29084583,
+          29121360,
           828
+        ],
+        "renderer/appearance/media/editions/star-encore.jpg": [
+          29122188,
+          310808
         ]
       },
       "preview": {
-        "image": "star-54dc0a11f3f0b6dc81be454ff9f00d8a8517d3b65868e2975abc4e4ab21e4d6a.webp",
+        "image": "star-4741eac36c627c06952c61a146da6a9bb783ea6b73d7ccfdebc97fa594d8ac5b.webp",
         "audio": "star-75726af8ecd8a8f9fd4bcc5ae19ffec18785c57d0a24eb94d11db9e8045b6721.wav"
       },
       "categories": [
@@ -833,11 +841,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "star-54dc0a11f3f0b6dc81be454ff9f00d8a8517d3b65868e2975abc4e4ab21e4d6a.webp",
+        "image": "star-4741eac36c627c06952c61a146da6a9bb783ea6b73d7ccfdebc97fa594d8ac5b.webp",
         "area": [
-          71677185,
-          26171925,
-          141213390
+          73514205,
+          29021550,
+          136526745
         ]
       }
     },
@@ -849,10 +857,10 @@
       "tone": "light",
       "base": "#fff3ed",
       "accent": "#af2244",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-kitty.willtheme",
-      "bytes": 29974094,
-      "sha256": "4feaa57ac7a21edbac0e7e6fb5ef52336565420619e4c0b75493e7e7456c3762",
+      "bytes": 29988439,
+      "sha256": "4b565e1aec22a7fecb5d6847bf75895a3783bb2c1b435f3f53f10f119ff80dd0",
       "entries": {
         "radio/audio/JTUOb8r9zyY.m4a": [
           0,
@@ -912,27 +920,27 @@
         ],
         "renderer/appearance/themes/kitty.css": [
           29753378,
-          4970
+          5300
         ],
         "renderer/appearance/media/editions/kitty-decor-art.png": [
-          29758348,
+          29758678,
           152778
         ],
         "renderer/appearance/media/editions/kitty-decor-rail.png": [
-          29911126,
-          32789
+          29911456,
+          46804
         ],
         "renderer/appearance/media/editions/kitty-decor-seal.png": [
-          29943915,
+          29958260,
           29346
         ],
         "renderer/appearance/media/editions/kitty-decor-trim.png": [
-          29973261,
+          29987606,
           833
         ]
       },
       "preview": {
-        "image": "kitty-20d63a476b5d9cdc3260cd621b4593df52878b5ff286ef96ea474bb5a097790b.webp",
+        "image": "kitty-f846ff541ecff20f8391815e6b556cb509fb567256e8dee43b59dfd0e5e872ef.webp",
         "audio": "kitty-3fe6df888875e179d3757db0cf91e3837282bcc0a851b8e78bcbf7d2a9ce9ad8.wav"
       },
       "categories": [
@@ -967,11 +975,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "kitty-20d63a476b5d9cdc3260cd621b4593df52878b5ff286ef96ea474bb5a097790b.webp",
+        "image": "kitty-f846ff541ecff20f8391815e6b556cb509fb567256e8dee43b59dfd0e5e872ef.webp",
         "area": [
-          204026520,
-          6830685,
-          28205295
+          204500565,
+          4107540,
+          30454395
         ]
       }
     },
@@ -983,10 +991,10 @@
       "tone": "light",
       "base": "#e5f5ef",
       "accent": "#226345",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-daidai.willtheme",
-      "bytes": 28953590,
-      "sha256": "bfab02b1887d56249b39e4d8fcdb060288bebf9b5ed4927060875a99b3895a22",
+      "bytes": 28970315,
+      "sha256": "ad43066ec86ed20d140dd56cad9bc8d97e4258a1d2da90e1c0e08eb667894acc",
       "entries": {
         "radio/audio/9ASDSJDvPhg.m4a": [
           0,
@@ -1046,27 +1054,27 @@
         ],
         "renderer/appearance/themes/daidai.css": [
           28711667,
-          5191
+          5523
         ],
         "renderer/appearance/media/editions/daidai-decor-art.png": [
-          28716858,
+          28717190,
           172394
         ],
         "renderer/appearance/media/editions/daidai-decor-rail.png": [
-          28889252,
-          31640
+          28889584,
+          48033
         ],
         "renderer/appearance/media/editions/daidai-decor-seal.png": [
-          28920892,
+          28937617,
           31859
         ],
         "renderer/appearance/media/editions/daidai-decor-trim.png": [
-          28952751,
+          28969476,
           839
         ]
       },
       "preview": {
-        "image": "daidai-665ce1d68c686dd0e98ff7e8d85d17a733f47805bb669177ff6b8d0ae2aef647.webp",
+        "image": "daidai-10838157205ebdd760bccefc22b480bcd3327934715d090542d47f9adb890a9f.webp",
         "audio": "daidai-30726e13ab7d118a8cd2b5cc2018e3c76fe062f8f041728a011368b844b670e6.wav"
       },
       "categories": [
@@ -1096,11 +1104,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "daidai-665ce1d68c686dd0e98ff7e8d85d17a733f47805bb669177ff6b8d0ae2aef647.webp",
+        "image": "daidai-10838157205ebdd760bccefc22b480bcd3327934715d090542d47f9adb890a9f.webp",
         "area": [
-          20769495,
-          144185160,
-          74107845
+          33477675,
+          126290280,
+          79294545
         ]
       }
     },
@@ -1112,10 +1120,10 @@
       "tone": "dark",
       "base": "#101923",
       "accent": "#f8877c",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-hawkins.willtheme",
-      "bytes": 76396542,
-      "sha256": "812aa3d512288bad0ad951a75c0062ff379b1a3acb7b2fe4ae08e4e337868f21",
+      "bytes": 76420200,
+      "sha256": "c09b94ca2a4913fc23ffec1359f8fd69606f78ad8a8de6b785f92a2c0a73b69f",
       "entries": {
         "radio/audio/2obv0DHuhu4.m4a": [
           0,
@@ -1219,27 +1227,27 @@
         ],
         "renderer/appearance/themes/hawkins.css": [
           75736972,
-          7558
+          7892
         ],
         "renderer/appearance/media/editions/hawkins-decor-art.png": [
-          75744530,
+          75744864,
           589981
         ],
         "renderer/appearance/media/editions/hawkins-decor-rail.png": [
-          76334511,
-          33032
+          76334845,
+          47043
         ],
         "renderer/appearance/media/editions/hawkins-decor-seal.png": [
-          76367543,
-          28153
+          76381888,
+          37466
         ],
         "renderer/appearance/media/editions/hawkins-decor-trim.png": [
-          76395696,
+          76419354,
           846
         ]
       },
       "preview": {
-        "image": "hawkins-f7c95f5ca4b136f3ff3239676472cde0155f7a31a8cb2d98b64e890e6228097c.webp",
+        "image": "hawkins-220c336d0311af89434c9736c80852585d49c2fe11e61368a3117f7e0c77f1ea.webp",
         "audio": "hawkins-e3e74ec51efb01cb7bbdd83f386f6961ae8a1f9c2443b09f40fe9504fe156a97.wav"
       },
       "categories": [
@@ -1277,11 +1285,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "hawkins-f7c95f5ca4b136f3ff3239676472cde0155f7a31a8cb2d98b64e890e6228097c.webp",
+        "image": "hawkins-220c336d0311af89434c9736c80852585d49c2fe11e61368a3117f7e0c77f1ea.webp",
         "area": [
-          46336560,
-          189133755,
-          3592185
+          49665585,
+          175396905,
+          14000010
         ]
       }
     },
@@ -1293,10 +1301,10 @@
       "tone": "light",
       "base": "#faf3da",
       "accent": "#19584b",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-pochacco.willtheme",
-      "bytes": 5521005,
-      "sha256": "7f68200d234a2a1874c49129465fdcf5f1525bd3fd428be67689c599b9562da1",
+      "bytes": 5528331,
+      "sha256": "990437f6e24b56fb8563910c25830e040c3bfab68d8e464246006a0c4e44e9af",
       "entries": {
         "radio/audio/clover-kickoff.ogg": [
           0,
@@ -1320,27 +1328,27 @@
         ],
         "renderer/appearance/themes/pochacco.css": [
           5134428,
-          4074
+          4410
         ],
         "renderer/appearance/media/editions/pochacco-decor-art.png": [
-          5138502,
+          5138838,
           308737
         ],
         "renderer/appearance/media/editions/pochacco-decor-rail.png": [
-          5447239,
-          35829
+          5447575,
+          42819
         ],
         "renderer/appearance/media/editions/pochacco-decor-seal.png": [
-          5483068,
+          5490394,
           37094
         ],
         "renderer/appearance/media/editions/pochacco-decor-trim.png": [
-          5520162,
+          5527488,
           843
         ]
       },
       "preview": {
-        "image": "pochacco-79d210edd86393ae143ba8e8f8e56a058716229be8e87a5da9dfa0245ff8f7e4.webp",
+        "image": "pochacco-556e649478455e37f0e97a4f5ba61570db4fbc33f1eddcc1e8fe51a87575a86d.webp",
         "audio": "pochacco-ec73621157d739e362117b9d1ff2097705506f5e24bb591c7229c02ac0b7a0d4.wav"
       },
       "categories": [
@@ -1378,11 +1386,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "pochacco-79d210edd86393ae143ba8e8f8e56a058716229be8e87a5da9dfa0245ff8f7e4.webp",
+        "image": "pochacco-556e649478455e37f0e97a4f5ba61570db4fbc33f1eddcc1e8fe51a87575a86d.webp",
         "area": [
-          115539480,
-          123490635,
-          32385
+          113809305,
+          124732740,
+          520455
         ]
       }
     },
@@ -1390,14 +1398,14 @@
       "id": "milkfrog",
       "name": "奶蛙 · 偷看俱乐部",
       "short": "奶蛙",
-      "description": "奶龙从画布边缘探头，队列和输入框旁还藏着不同的表情。点一下听它捧腹大笑，电台里有《池边放空》等 5 首曲子。",
+      "description": "点一下中央的奶蛙，火箭、打碟台、奶茶摊和泡泡浴里的伙伴都会跟着捧腹大笑，连队列和输入框里的小奶蛙也同步笑起来。电台收录《池边放空》等 5 首。",
       "tone": "light",
       "base": "#fff3bc",
       "accent": "#315b32",
-      "tag": "themes-character-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-milkfrog.willtheme",
-      "bytes": 16124171,
-      "sha256": "ea83abfb50bd36735106231d017ca9ac3b5d151d322c53d3ff3c52d84556388c",
+      "bytes": 11224092,
+      "sha256": "00d8d610ea828fe05fe53b1761a3c0fdf2a7dd823e55cef5a8c6701e01acadeb",
       "entries": {
         "radio/audio/pond-interlude.ogg": [
           0,
@@ -1421,67 +1429,111 @@
         ],
         "renderer/appearance/media/editions/milkfrog-home.webp": [
           7662684,
-          10926
+          43636
         ],
         "renderer/appearance/media/editions/milkfrog-laugh.webp": [
-          7673610,
+          7706320,
           275278
         ],
         "renderer/appearance/media/sounds/milkfrog-laugh.wav": [
-          7948888,
+          7981598,
           335238
         ],
         "renderer/appearance/media/editions/milkfrog-decor-cheer.png": [
-          8284126,
-          647674
+          8316836,
+          94322
         ],
         "renderer/appearance/media/editions/milkfrog-decor-peace.png": [
-          8931800,
-          816304
+          8411158,
+          104046
         ],
         "renderer/appearance/media/editions/milkfrog-decor-sleep.png": [
-          9748104,
-          621703
+          8515204,
+          99383
         ],
         "renderer/appearance/media/editions/milkfrog-decor-cup.png": [
-          10369807,
-          665043
+          8614587,
+          74597
         ],
         "renderer/appearance/media/editions/milkfrog-decor-bath.png": [
-          11034850,
-          856496
+          8689184,
+          90649
         ],
         "renderer/appearance/media/editions/milkfrog-decor-proud.png": [
-          11891346,
-          725427
+          8779833,
+          75678
         ],
         "renderer/appearance/media/editions/milkfrog-decor-read.png": [
-          12616773,
-          718279
+          8855511,
+          100117
         ],
         "renderer/appearance/media/editions/milkfrog-decor-yawn.png": [
-          13335052,
-          703230
+          8955628,
+          113517
         ],
         "renderer/appearance/media/editions/milkfrog-decor-notes.png": [
-          14038282,
-          698299
+          9069145,
+          144922
         ],
         "renderer/appearance/media/editions/milkfrog-decor-blink.png": [
-          14736581,
-          696771
+          9214067,
+          167964
         ],
         "renderer/appearance/media/editions/milkfrog-decor-shy.png": [
-          15433352,
-          684591
+          9382031,
+          176379
         ],
         "renderer/appearance/themes/milkfrog.css": [
-          16117943,
-          6228
+          9558410,
+          10938
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-bath.webp": [
+          9569348,
+          124972
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-blink.webp": [
+          9694320,
+          97714
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-cheer.webp": [
+          9792034,
+          127056
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-cup.webp": [
+          9919090,
+          80910
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-notes.webp": [
+          10000000,
+          202032
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-peace.webp": [
+          10202032,
+          218982
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-proud.webp": [
+          10421014,
+          165246
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-read.webp": [
+          10586260,
+          209114
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-shy.webp": [
+          10795374,
+          100190
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-sleep.webp": [
+          10895564,
+          140252
+        ],
+        "renderer/appearance/media/editions/milkfrog-sync-yawn.webp": [
+          11035816,
+          188276
         ]
       },
       "preview": {
-        "image": "milkfrog-101db79b7e08fdae311c5231947a26c82a372b786051851e9eada04a264b68d3.webp",
+        "image": "milkfrog-4ec620bbf681053445a1d186bf08d2369bac7c23b440c8dcacc21dfbeffd9738.webp",
         "audio": "milkfrog-4bad86d7b1ca5f434040fcec6bc6408b31c1ada62d6638ebde9fda2e1c9bad2f.wav"
       },
       "categories": [
@@ -1517,11 +1569,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "milkfrog-101db79b7e08fdae311c5231947a26c82a372b786051851e9eada04a264b68d3.webp",
+        "image": "milkfrog-4ec620bbf681053445a1d186bf08d2369bac7c23b440c8dcacc21dfbeffd9738.webp",
         "area": [
-          222207765,
-          6746025,
-          10108710
+          221970360,
+          14564070,
+          2528070
         ]
       }
     },
@@ -1529,14 +1581,14 @@
       "id": "tiga",
       "name": "迪迦奥特曼",
       "short": "迪迦",
-      "description": "城市夜色里，迪迦侧身回望，银紫光带从计时器向两侧延伸。电台收录《TAKE ME HIGHER》《奇迹再现》和《永远的奥特曼》。",
+      "description": "迪迦从夜色中回望，点击切到闪耀迪迦迎光登场。电台收录《TAKE ME HIGHER》《奇迹再现》和《永远的奥特曼》。",
       "tone": "dark",
       "base": "#111322",
       "accent": "#aa9bff",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-tiga.willtheme",
-      "bytes": 14138792,
-      "sha256": "2a2e29d7c127a143600d1e47835af5b732bed11f8ce91f6aab0cb70b0e531560",
+      "bytes": 14324623,
+      "sha256": "b576e3c69ef17f4b302e9937c808aac9aa7c2a977a93a04fb5c655d997920874",
       "entries": {
         "radio/audio/tiga-forever.m4a": [
           0,
@@ -1560,27 +1612,31 @@
         ],
         "renderer/appearance/themes/tiga.css": [
           13460043,
-          5392
+          6756
         ],
         "renderer/appearance/media/editions/tiga-decor-art.png": [
-          13465435,
-          607557
+          13466799,
+          709023
         ],
         "renderer/appearance/media/editions/tiga-decor-rail.png": [
-          14072992,
-          29473
+          14175822,
+          38029
         ],
         "renderer/appearance/media/editions/tiga-decor-seal.png": [
-          14102465,
+          14213851,
           35550
         ],
         "renderer/appearance/media/editions/tiga-decor-trim.png": [
-          14138015,
+          14249401,
           777
+        ],
+        "renderer/appearance/media/editions/tiga-encore.jpg": [
+          14250178,
+          74445
         ]
       },
       "preview": {
-        "image": "tiga-14853338936982136dd7dd1381fc6763fc33146d8085f5e7c5e3a3401ca8a901.webp",
+        "image": "tiga-7c0177ec04fcd4b6f31fb4bbeb7a135d7db3f1f44ebe4ab25b1685e61238526c.webp",
         "audio": "tiga-9bee56c81176eb3c28c4ed0431e93d7f1e4cf3d9ab03b93e86b43a9088c8401d.wav"
       },
       "hero": "tiga-hero.webp",
@@ -1638,11 +1694,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "tiga-14853338936982136dd7dd1381fc6763fc33146d8085f5e7c5e3a3401ca8a901.webp",
+        "image": "tiga-7c0177ec04fcd4b6f31fb4bbeb7a135d7db3f1f44ebe4ab25b1685e61238526c.webp",
         "area": [
-          9897570,
-          228096990,
-          1067940
+          9528330,
+          227862135,
+          1672035
         ]
       }
     },
@@ -1654,10 +1710,10 @@
       "tone": "dark",
       "base": "#281619",
       "accent": "#ffc56b",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-ironman.willtheme",
-      "bytes": 57182871,
-      "sha256": "3232e747a679517d6059a895ae7a7be29dffa9083bf3fcbc96e5599a26e42481",
+      "bytes": 57198856,
+      "sha256": "ed91dd886cc163b53333cee800d3267d11aed18b2292fa8912547ea5a32a6447",
       "entries": {
         "renderer/appearance/media/editions/ironman-portrait.webp": [
           0,
@@ -1677,59 +1733,59 @@
         ],
         "renderer/appearance/themes/ironman.css": [
           17369182,
-          13761
+          14095
         ],
         "radio/audio/ironman-black.m4a": [
-          17382943,
+          17383277,
           5137571
         ],
         "radio/audio/ironman-thrill.m4a": [
-          22520514,
+          22520848,
           6575806
         ],
         "radio/audio/ironman-sabbath.m4a": [
-          29096320,
+          29096654,
           7128309
         ],
         "radio/audio/ironman-driving.m4a": [
-          36224629,
+          36224963,
           3759834
         ],
         "radio/audio/ironman-dig.m4a": [
-          39984463,
+          39984797,
           3274343
         ],
         "radio/audio/ironman-avengers.m4a": [
-          43258806,
+          43259140,
           2464069
         ],
         "radio/audio/ironman-portals.m4a": [
-          45722875,
+          45723209,
           3956612
         ],
         "radio/audio/ironman-hero.m4a": [
-          49679487,
+          49679821,
           7125484
         ],
         "renderer/appearance/media/editions/ironman-decor-art.png": [
-          56804971,
+          56805305,
           273932
         ],
         "renderer/appearance/media/editions/ironman-decor-rail.png": [
-          57078903,
-          42476
+          57079237,
+          58127
         ],
         "renderer/appearance/media/editions/ironman-decor-seal.png": [
-          57121379,
+          57137364,
           60673
         ],
         "renderer/appearance/media/editions/ironman-decor-trim.png": [
-          57182052,
+          57198037,
           819
         ]
       },
       "preview": {
-        "image": "ironman-434449a063091b06df599154c9eef96283e08770c71a00fe3fc4d6c3d1534500.webp",
+        "image": "ironman-ba9ce1b113ff6e6067bf2048898b29b50c3ea9035e92b753fb79edf18ba1dcd3.webp",
         "audio": "ironman-8084dc3bf9e82627585d66a5a8a79511e482237dff41c8cba8d498dee7c30f5d.wav"
       },
       "hero": "ironman-portrait.webp",
@@ -1796,7 +1852,7 @@
         "影视"
       ],
       "colors": [
-        "中性色"
+        "暖色"
       ],
       "tags": [
         "漫威",
@@ -1828,204 +1884,170 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "ironman-434449a063091b06df599154c9eef96283e08770c71a00fe3fc4d6c3d1534500.webp",
+        "image": "ironman-ba9ce1b113ff6e6067bf2048898b29b50c3ea9035e92b753fb79edf18ba1dcd3.webp",
         "area": [
-          104260575,
-          26855580,
-          107946345
+          116007405,
+          33016635,
+          90038460
         ]
       }
     },
     {
-      "id": "spiderthree",
-      "name": "漫威 · 蜘蛛侠：英雄无归",
-      "short": "英雄无归",
-      "description": "蛛丝掠过城市上空，点击看三代蜘蛛侠同框，听「能力越大，责任越大」英文对白。电台精选八部电影的 12 首歌曲和配乐。",
+      "id": "tobey",
+      "name": "蜘蛛侠 · 托比·马奎尔",
+      "short": "托比蜘蛛侠",
+      "description": "夕阳下飞越纽约，红金蛛网沿高架铁路展开。点击重温托比拦停列车，听本叔叔关于责任的叮嘱。电台收录《Hero》《Vindicated》等三部曲的 4 首音乐。",
+      "categories": [
+        "影视"
+      ],
+      "colors": [
+        "暖色"
+      ],
+      "tags": [
+        "蜘蛛侠",
+        "漫威",
+        "SpiderMan",
+        "蜘蛛人",
+        "Marvel",
+        "彼得帕克",
+        "托比",
+        "Tobey Maguire",
+        "托比蜘蛛侠",
+        "托比·马奎尔",
+        "蜘蛛侠2",
+        "深色",
+        "Tobey",
+        "马奎尔",
+        "蜘蛛侠3",
+        "蜘蛛侠三部曲",
+        "Hero",
+        "Vindicated",
+        "Danny Elfman",
+        "Sam Raimi",
+        "山姆雷米",
+        "拦火车"
+      ],
       "tone": "dark",
-      "base": "#101c31",
-      "accent": "#9ccfff",
-      "tag": "themes-workbench-decor-20261204",
-      "file": "Will-Theme-spiderthree.willtheme",
-      "bytes": 82112339,
-      "sha256": "9d94ec370032b5fa51704c5a2f2ee0d732215ae25e0af15183ca35e3ff9d9a6d",
+      "base": "#1d1820",
+      "accent": "#f5c288",
+      "tag": "themes-repair-20261205",
+      "file": "Will-Theme-tobey.willtheme",
+      "bytes": 19015717,
+      "sha256": "fc9323b0e2addddeeb51a5a67a8fe435b827a4296eef15a983e2afd7f3a67dde",
       "entries": {
-        "renderer/appearance/media/editions/spiderthree-portrait.webp": [
+        "radio/audio/tobey-title.m4a": [
           0,
-          31156
-        ],
-        "renderer/appearance/media/editions/spiderthree-living.webp": [
-          31156,
-          2668384
-        ],
-        "renderer/appearance/media/editions/spiderthree-team.webp": [
-          2699540,
-          64622
-        ],
-        "renderer/appearance/media/sounds/spiderthree-cue.wav": [
-          2764162,
-          1305678
-        ],
-        "renderer/appearance/themes/spiderthree.css": [
-          4069840,
-          13226
-        ],
-        "radio/audio/spiderthree-title.m4a": [
-          4083066,
           4225805
         ],
-        "radio/audio/spiderthree-hero.m4a": [
-          8308871,
+        "radio/audio/tobey-hero.m4a": [
+          4225805,
           4021343
         ],
-        "radio/audio/spiderthree-vindicated.m4a": [
-          12330214,
+        "radio/audio/tobey-vindicated.m4a": [
+          8247148,
           4016733
         ],
-        "radio/audio/spiderthree-signal.m4a": [
-          16346947,
+        "radio/audio/tobey-signal.m4a": [
+          12263881,
           4848467
         ],
-        "radio/audio/spiderthree-young.m4a": [
-          21195414,
-          5874523
+        "renderer/appearance/media/sounds/tobey-cue.wav": [
+          17112348,
+          961458
         ],
-        "radio/audio/spiderthree-promises.m4a": [
-          27069937,
-          5906841
+        "renderer/appearance/media/editions/tobey-hero.jpg": [
+          18073806,
+          173637
         ],
-        "radio/audio/spiderthree-spider-guy.m4a": [
-          32976778,
-          5844802
+        "renderer/appearance/media/editions/tobey-mark.png": [
+          18247443,
+          16726
         ],
-        "radio/audio/spiderthree-again.m4a": [
-          38821580,
-          4615160
+        "renderer/appearance/media/editions/tobey-memory.jpg": [
+          18264169,
+          190994
         ],
-        "radio/audio/spiderthree-homecoming.m4a": [
-          43436740,
-          7516075
+        "renderer/appearance/media/editions/tobey-queue.jpg": [
+          18455163,
+          84419
         ],
-        "radio/audio/spiderthree-far.m4a": [
-          50952815,
-          10215193
+        "renderer/appearance/media/editions/tobey-rail.png": [
+          18539582,
+          92251
         ],
-        "radio/audio/spiderthree-forget.m4a": [
-          61168008,
-          8245329
+        "renderer/appearance/media/editions/tobey-rope.png": [
+          18631833,
+          1117
         ],
-        "radio/audio/spiderthree-arachnoverture.m4a": [
-          69413337,
-          12209980
+        "renderer/appearance/media/editions/tobey-seal.png": [
+          18632950,
+          52581
         ],
-        "renderer/appearance/media/editions/spiderthree-decor-art.png": [
-          81623317,
-          430152
+        "renderer/appearance/media/editions/tobey-stage.png": [
+          18685531,
+          314485
         ],
-        "renderer/appearance/media/editions/spiderthree-decor-rail.png": [
-          82053469,
-          26839
-        ],
-        "renderer/appearance/media/editions/spiderthree-decor-seal.png": [
-          82080308,
-          31226
-        ],
-        "renderer/appearance/media/editions/spiderthree-decor-trim.png": [
-          82111534,
-          805
+        "renderer/appearance/themes/tobey.css": [
+          19000016,
+          15701
         ]
       },
       "preview": {
-        "image": "spiderthree-890e8a03158e75d62a17cf8887d71eebed64bbc20293db256d4ca1a340c69ba3.webp",
-        "audio": "spiderthree-3a6a08e86fdabd0803951d69524fc36d04ee2a1aad059d4614bf3e0faf8148cf.wav"
+        "image": "tobey-c4960f8f0a8d33d6f09165a2109a2d2eb4cb10e8cc2b88d15f1bb887d05e4686.webp",
+        "audio": "tobey-e5af88d52e8722047d4dad7baf18caeab9d4c7b518f4de5474109b3df63024cd.wav"
       },
-      "hero": "spiderthree-portrait.webp",
-      "cue": "spiderthree-cue.wav",
+      "hero": "tobey-hero.jpg",
+      "cue": "tobey-cue.wav",
       "tracks": [
         {
-          "id": "spiderthree-title",
-          "file": "spiderthree-title.m4a",
+          "id": "tobey-title",
+          "file": "tobey-title.m4a",
           "title": "Main Title",
           "artist": "Danny Elfman",
           "seconds": 209
         },
         {
-          "id": "spiderthree-hero",
-          "file": "spiderthree-hero.m4a",
+          "id": "tobey-hero",
+          "file": "tobey-hero.m4a",
           "title": "Hero",
           "artist": "Chad Kroeger feat. Josey Scott",
           "seconds": 200
         },
         {
-          "id": "spiderthree-vindicated",
-          "file": "spiderthree-vindicated.m4a",
+          "id": "tobey-vindicated",
+          "file": "tobey-vindicated.m4a",
           "title": "Vindicated",
           "artist": "Dashboard Confessional",
           "seconds": 199
         },
         {
-          "id": "spiderthree-signal",
-          "file": "spiderthree-signal.m4a",
+          "id": "tobey-signal",
+          "file": "tobey-signal.m4a",
           "title": "Signal Fire",
           "artist": "Snow Patrol",
           "seconds": 241
-        },
-        {
-          "id": "spiderthree-young",
-          "file": "spiderthree-young.m4a",
-          "title": "Main Title - Young Peter",
-          "artist": "James Horner",
-          "seconds": 291
-        },
-        {
-          "id": "spiderthree-promises",
-          "file": "spiderthree-promises.m4a",
-          "title": "Promises - Spider-Man End Titles",
-          "artist": "James Horner",
-          "seconds": 293
-        },
-        {
-          "id": "spiderthree-spider-guy",
-          "file": "spiderthree-spider-guy.m4a",
-          "title": "You're That Spider Guy",
-          "artist": "Hans Zimmer, The Magnificent Six, Pharrell Williams & Johnny Marr",
-          "seconds": 290
-        },
-        {
-          "id": "spiderthree-again",
-          "file": "spiderthree-again.m4a",
-          "title": "It's On Again",
-          "artist": "Alicia Keys feat. Kendrick Lamar",
-          "seconds": 229
-        },
-        {
-          "id": "spiderthree-homecoming",
-          "file": "spiderthree-homecoming.m4a",
-          "title": "Spider-Man: Homecoming Suite",
-          "artist": "Michael Giacchino",
-          "seconds": 373
-        },
-        {
-          "id": "spiderthree-far",
-          "file": "spiderthree-far.m4a",
-          "title": "Far From Home Suite Home",
-          "artist": "Michael Giacchino",
-          "seconds": 506
-        },
-        {
-          "id": "spiderthree-forget",
-          "file": "spiderthree-forget.m4a",
-          "title": "Forget Me Knots",
-          "artist": "Michael Giacchino",
-          "seconds": 409
-        },
-        {
-          "id": "spiderthree-arachnoverture",
-          "file": "spiderthree-arachnoverture.m4a",
-          "title": "Arachnoverture",
-          "artist": "Michael Giacchino",
-          "seconds": 606
         }
       ],
+      "paletteColors": [
+        "红色",
+        "金色",
+        "棕色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "tobey-c4960f8f0a8d33d6f09165a2109a2d2eb4cb10e8cc2b88d15f1bb887d05e4686.webp",
+        "area": [
+          200665365,
+          13388520,
+          25008615
+        ]
+      }
+    },
+    {
+      "id": "amazing",
+      "name": "超凡蜘蛛侠 · 安德鲁·加菲尔德",
+      "short": "超凡蜘蛛侠",
+      "description": "桥上回眸，电光掠过冷蓝色的曼哈顿。点击跟随加菲从高楼纵身俯冲，听他讲最爱当蜘蛛侠的哪一点。电台收录《It’s On Again》等 4 首系列配乐和歌曲。",
       "categories": [
         "影视"
       ],
@@ -2033,41 +2055,286 @@
         "冷色"
       ],
       "tags": [
-        "漫威",
-        "三代同框",
-        "彼得帕克",
-        "蛛丝",
         "蜘蛛侠",
+        "漫威",
         "SpiderMan",
-        "NoWayHome",
-        "英雄无归",
-        "荷兰弟",
-        "Marvel",
-        "托比马奎尔",
-        "加菲",
-        "安德鲁加菲尔德",
-        "汤姆赫兰德",
-        "Peter Parker",
         "蜘蛛人",
+        "Marvel",
+        "彼得帕克",
+        "加菲",
+        "Andrew Garfield",
         "超凡蜘蛛侠",
-        "蜘蛛侠3",
-        "Danny Elfman",
-        "Hero",
-        "Vindicated",
-        "Dashboard Confessional",
-        "深色"
+        "安德鲁·加菲尔德",
+        "超凡蜘蛛侠2",
+        "深色",
+        "安德鲁加菲尔德",
+        "The Amazing Spider-Man",
+        "加菲蜘蛛侠",
+        "James Horner",
+        "It’s On Again",
+        "格温"
+      ],
+      "tone": "dark",
+      "base": "#08162f",
+      "accent": "#77d9ff",
+      "tag": "themes-repair-20261205",
+      "file": "Will-Theme-amazing.willtheme",
+      "bytes": 24353076,
+      "sha256": "bfd4104bd4b5301d7969cfaabf2522d1f13c6b219faa655432e8b2a54d98eb03",
+      "entries": {
+        "radio/audio/amazing-young.m4a": [
+          0,
+          5874523
+        ],
+        "radio/audio/amazing-promises.m4a": [
+          5874523,
+          5906841
+        ],
+        "radio/audio/amazing-spider-guy.m4a": [
+          11781364,
+          5844802
+        ],
+        "radio/audio/amazing-again.m4a": [
+          17626166,
+          4615160
+        ],
+        "renderer/appearance/media/sounds/amazing-cue.wav": [
+          22241326,
+          1000618
+        ],
+        "renderer/appearance/media/editions/amazing-hero.jpg": [
+          23241944,
+          175195
+        ],
+        "renderer/appearance/media/editions/amazing-mark.png": [
+          23417139,
+          16194
+        ],
+        "renderer/appearance/media/editions/amazing-memory.jpg": [
+          23433333,
+          195697
+        ],
+        "renderer/appearance/media/editions/amazing-queue.jpg": [
+          23629030,
+          87413
+        ],
+        "renderer/appearance/media/editions/amazing-rail.png": [
+          23716443,
+          115420
+        ],
+        "renderer/appearance/media/editions/amazing-rope.png": [
+          23831863,
+          1010
+        ],
+        "renderer/appearance/media/editions/amazing-seal.png": [
+          23832873,
+          49735
+        ],
+        "renderer/appearance/media/editions/amazing-stage.png": [
+          23882608,
+          454547
+        ],
+        "renderer/appearance/themes/amazing.css": [
+          24337155,
+          15921
+        ]
+      },
+      "preview": {
+        "image": "amazing-2767a576b613c4a058c3119fcf096f3a6c567377498789fe5ca3220cd2da1bff.webp",
+        "audio": "amazing-fb5b4360722834c24060b4d3f0a95c1bc3611c936bddd2d5af883dc870c7d886.wav"
+      },
+      "hero": "amazing-hero.jpg",
+      "cue": "amazing-cue.wav",
+      "tracks": [
+        {
+          "id": "amazing-young",
+          "file": "amazing-young.m4a",
+          "title": "Main Title - Young Peter",
+          "artist": "James Horner",
+          "seconds": 291
+        },
+        {
+          "id": "amazing-promises",
+          "file": "amazing-promises.m4a",
+          "title": "Promises - Spider-Man End Titles",
+          "artist": "James Horner",
+          "seconds": 293
+        },
+        {
+          "id": "amazing-spider-guy",
+          "file": "amazing-spider-guy.m4a",
+          "title": "You're That Spider Guy",
+          "artist": "Hans Zimmer, The Magnificent Six, Pharrell Williams & Johnny Marr",
+          "seconds": 290
+        },
+        {
+          "id": "amazing-again",
+          "file": "amazing-again.m4a",
+          "title": "It's On Again",
+          "artist": "Alicia Keys feat. Kendrick Lamar",
+          "seconds": 229
+        }
       ],
       "paletteColors": [
-        "红色",
-        "蓝色"
+        "蓝色",
+        "青色",
+        "红色"
       ],
       "colorProfile": {
         "method": 1,
-        "image": "spiderthree-890e8a03158e75d62a17cf8887d71eebed64bbc20293db256d4ca1a340c69ba3.webp",
+        "image": "amazing-2767a576b613c4a058c3119fcf096f3a6c567377498789fe5ca3220cd2da1bff.webp",
         "area": [
-          15960450,
-          190016310,
-          33085740
+          24350970,
+          210945690,
+          3765840
+        ]
+      }
+    },
+    {
+      "id": "homecoming",
+      "name": "蜘蛛侠 · 汤姆·赫兰德",
+      "short": "荷兰弟蜘蛛侠",
+      "description": "战衣界面亮起，彼得蹲在渡轮上。点击看他奋力拉住船身，听他为自己打气。电台收录《Arachnoverture》等英雄三部曲的 4 首音乐。",
+      "categories": [
+        "影视"
+      ],
+      "colors": [
+        "冷色"
+      ],
+      "tags": [
+        "蜘蛛侠",
+        "漫威",
+        "SpiderMan",
+        "蜘蛛人",
+        "Marvel",
+        "彼得帕克",
+        "荷兰弟",
+        "Tom Holland",
+        "荷兰弟蜘蛛侠",
+        "汤姆·赫兰德",
+        "英雄归来",
+        "深色",
+        "汤姆赫兰德",
+        "英雄远征",
+        "英雄无归",
+        "NoWayHome",
+        "Homecoming",
+        "Far From Home",
+        "渡轮"
+      ],
+      "tone": "dark",
+      "base": "#101d30",
+      "accent": "#98dff2",
+      "tag": "themes-repair-20261205",
+      "file": "Will-Theme-homecoming.willtheme",
+      "bytes": 40191802,
+      "sha256": "feda041c009e4bd8b5c8c0ca4ac618b4c66c3c6d9123bde4e12ccbbb11a40201",
+      "entries": {
+        "radio/audio/homecoming-homecoming.m4a": [
+          0,
+          7516075
+        ],
+        "radio/audio/homecoming-far.m4a": [
+          7516075,
+          10215193
+        ],
+        "radio/audio/homecoming-forget.m4a": [
+          17731268,
+          8245329
+        ],
+        "radio/audio/homecoming-arachnoverture.m4a": [
+          25976597,
+          12209980
+        ],
+        "renderer/appearance/media/sounds/homecoming-cue.wav": [
+          38186577,
+          1236642
+        ],
+        "renderer/appearance/media/editions/homecoming-hero.jpg": [
+          39423219,
+          89035
+        ],
+        "renderer/appearance/media/editions/homecoming-mark.png": [
+          39512254,
+          16014
+        ],
+        "renderer/appearance/media/editions/homecoming-memory.jpg": [
+          39528268,
+          102381
+        ],
+        "renderer/appearance/media/editions/homecoming-queue.jpg": [
+          39630649,
+          112232
+        ],
+        "renderer/appearance/media/editions/homecoming-rail.png": [
+          39742881,
+          106858
+        ],
+        "renderer/appearance/media/editions/homecoming-rope.png": [
+          39849739,
+          1117
+        ],
+        "renderer/appearance/media/editions/homecoming-seal.png": [
+          39850856,
+          52075
+        ],
+        "renderer/appearance/media/editions/homecoming-stage.png": [
+          39902931,
+          272640
+        ],
+        "renderer/appearance/themes/homecoming.css": [
+          40175571,
+          16231
+        ]
+      },
+      "preview": {
+        "image": "homecoming-88302cf31aa3977ff3c5a575cd915bd6607f6764d4dfe3cfeb6b9ea05e541946.webp",
+        "audio": "homecoming-52cbd84e505a36e2cd8015c453a1b227c58036b98a9af13bad99902915764408.wav"
+      },
+      "hero": "homecoming-hero.jpg",
+      "cue": "homecoming-cue.wav",
+      "tracks": [
+        {
+          "id": "homecoming-homecoming",
+          "file": "homecoming-homecoming.m4a",
+          "title": "Spider-Man: Homecoming Suite",
+          "artist": "Michael Giacchino",
+          "seconds": 373
+        },
+        {
+          "id": "homecoming-far",
+          "file": "homecoming-far.m4a",
+          "title": "Far From Home Suite Home",
+          "artist": "Michael Giacchino",
+          "seconds": 506
+        },
+        {
+          "id": "homecoming-forget",
+          "file": "homecoming-forget.m4a",
+          "title": "Forget Me Knots",
+          "artist": "Michael Giacchino",
+          "seconds": 409
+        },
+        {
+          "id": "homecoming-arachnoverture",
+          "file": "homecoming-arachnoverture.m4a",
+          "title": "Arachnoverture",
+          "artist": "Michael Giacchino",
+          "seconds": 606
+        }
+      ],
+      "paletteColors": [
+        "蓝色",
+        "红色",
+        "青色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "homecoming-88302cf31aa3977ff3c5a575cd915bd6607f6764d4dfe3cfeb6b9ea05e541946.webp",
+        "area": [
+          16022415,
+          217979100,
+          5060985
         ]
       }
     },
@@ -2079,10 +2346,10 @@
       "tone": "dark",
       "base": "#10201f",
       "accent": "#f4cf89",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-falcons.willtheme",
-      "bytes": 20690869,
-      "sha256": "f069ebe71b1648c6524f4bfe04f98574ad565496c5d4ad237328edd31d4c1e9f",
+      "bytes": 20869753,
+      "sha256": "54c8875cb10836c6a4f01492af5089f131b95781c67c0fa4729031f6ca472c59",
       "entries": {
         "renderer/appearance/media/editions/falcons-portrait.webp": [
           0,
@@ -2102,35 +2369,35 @@
         ],
         "renderer/appearance/themes/falcons.css": [
           12286524,
-          12601
+          12935
         ],
         "radio/audio/falcons-falcons.m4a": [
-          12299125,
+          12299459,
           2932921
         ],
         "radio/audio/falcons-arena.m4a": [
-          15232046,
+          15232380,
           4803687
         ],
         "renderer/appearance/media/editions/falcons-decor-art.png": [
-          20035733,
-          590513
+          20036067,
+          758070
         ],
         "renderer/appearance/media/editions/falcons-decor-rail.png": [
-          20626246,
-          29171
+          20794137,
+          35299
         ],
         "renderer/appearance/media/editions/falcons-decor-seal.png": [
-          20655417,
-          34602
+          20829436,
+          39467
         ],
         "renderer/appearance/media/editions/falcons-decor-trim.png": [
-          20690019,
+          20868903,
           850
         ]
       },
       "preview": {
-        "image": "falcons-1b2b0d73fbfd6d2c90e61ef102cfa9b52154233910cbe9def740ed454f68c8dd.webp",
+        "image": "falcons-0bcd188c7e128a14d3a547f0e83321f4db409109b96e9d41635e50ca087c68ef.webp",
         "audio": "falcons-45b5fff416e7586c53c01c6e134ed0a20efebecbb8e4462cf8dded658d88651f.wav"
       },
       "hero": "falcons-portrait.webp",
@@ -2189,11 +2456,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "falcons-1b2b0d73fbfd6d2c90e61ef102cfa9b52154233910cbe9def740ed454f68c8dd.webp",
+        "image": "falcons-0bcd188c7e128a14d3a547f0e83321f4db409109b96e9d41635e50ca087c68ef.webp",
         "area": [
-          35451120,
-          180477525,
-          23133855
+          34896495,
+          177051855,
+          27114150
         ]
       }
     },
@@ -2201,14 +2468,14 @@
       "id": "mane-six",
       "name": "小马宝莉 · 友谊是魔法",
       "short": "小马宝莉",
-      "description": "彩虹下，六位伙伴在坎特洛特合影。点击重温动画片头。电台另有《This Day Aria》和《Winter Wrap Up》。",
+      "description": "彩虹下的六位伙伴在坎特洛特合影。点击看她们点亮和谐之元，重温动画片头。电台另有《This Day Aria》和《Winter Wrap Up》。",
       "tone": "light",
       "base": "#fff4f6",
       "accent": "#884571",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-mane-six.willtheme",
-      "bytes": 10073558,
-      "sha256": "7c935f7334847c93621cd035c40bf18426eb699d940acbc003f55c8f7c7e3554",
+      "bytes": 10188049,
+      "sha256": "ae38946b04310ce40fc9c6cce7317cd36cfb488a9c1c6d0c18ddfae9cc7590a4",
       "entries": {
         "radio/audio/mane-six-aria.m4a": [
           0,
@@ -2236,27 +2503,31 @@
         ],
         "renderer/appearance/themes/mane-six.css": [
           9616950,
-          6536
+          7981
         ],
         "renderer/appearance/media/editions/mane-six-decor-art.png": [
-          9623486,
+          9624931,
           376868
         ],
         "renderer/appearance/media/editions/mane-six-decor-rail.png": [
-          10000354,
-          39128
+          10001799,
+          48276
         ],
         "renderer/appearance/media/editions/mane-six-decor-seal.png": [
-          10039482,
-          33249
+          10050075,
+          26060
         ],
         "renderer/appearance/media/editions/mane-six-decor-trim.png": [
-          10072731,
+          10076135,
           827
+        ],
+        "renderer/appearance/media/editions/mane-six-encore.jpg": [
+          10076962,
+          111087
         ]
       },
       "preview": {
-        "image": "mane-six-6d1bea81a4b6cf050eac13c112f794d264bd38c9c81ba4efa3f3489b1127f910.webp",
+        "image": "mane-six-c6e2f7a0096bf52ea76edad6ebbb93c1dd4cacd9d23cd8899e5379eff62801dc.webp",
         "audio": "mane-six-8d096aed33294a4ea5339ce0f8edf3bb4862ae6139ee9959a22579eed92ea2d2.wav"
       },
       "hero": "mane-six-hero.webp",
@@ -2321,11 +2592,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "mane-six-6d1bea81a4b6cf050eac13c112f794d264bd38c9c81ba4efa3f3489b1127f910.webp",
+        "image": "mane-six-c6e2f7a0096bf52ea76edad6ebbb93c1dd4cacd9d23cd8899e5379eff62801dc.webp",
         "area": [
-          131592240,
-          34824840,
-          72645420
+          133052115,
+          32859045,
+          73151340
         ]
       }
     },
@@ -2337,10 +2608,10 @@
       "tone": "light",
       "base": "#f4f4f4",
       "accent": "#171717",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-makima.willtheme",
-      "bytes": 3318945,
-      "sha256": "bd8a892dc483b234624d0ad925bcdf3e39885fddebc1ab42a01e31d8a36d016b",
+      "bytes": 3334635,
+      "sha256": "e8d8cccfc9992c4f5594452167473ab646c33780fb941fb19f10ed9c005b557c",
       "entries": {
         "renderer/appearance/media/editions/makima-bang.webp": [
           0,
@@ -2364,27 +2635,27 @@
         ],
         "renderer/appearance/themes/makima.css": [
           2969350,
-          15893
+          16225
         ],
         "renderer/appearance/media/editions/makima-decor-art.png": [
-          2985243,
+          2985575,
           238566
         ],
         "renderer/appearance/media/editions/makima-decor-rail.png": [
-          3223809,
-          43983
+          3224141,
+          59341
         ],
         "renderer/appearance/media/editions/makima-decor-seal.png": [
-          3267792,
+          3283482,
           50340
         ],
         "renderer/appearance/media/editions/makima-decor-trim.png": [
-          3318132,
+          3333822,
           813
         ]
       },
       "preview": {
-        "image": "makima-e03dfbf363631de2c89f6a1316b94cc9a375706f75468cbc1459798545bdaa54.webp",
+        "image": "makima-18c6a2e6da0a60bbd12a650b38a3d7e69207216faf86e89c969ba9b1fedf512f.webp",
         "audio": "makima-a50a904c7717af467aa1883ebbfe89badac77786e1d20f47d02c4ec7a72ce6e0.wav"
       },
       "hero": "makima-hero.webp",
@@ -2424,11 +2695,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "makima-e03dfbf363631de2c89f6a1316b94cc9a375706f75468cbc1459798545bdaa54.webp",
+        "image": "makima-18c6a2e6da0a60bbd12a650b38a3d7e69207216faf86e89c969ba9b1fedf512f.webp",
         "area": [
-          8211255,
-          2789445,
-          228061800
+          6587160,
+          1392555,
+          231082785
         ]
       }
     },
@@ -2440,10 +2711,10 @@
       "tone": "dark",
       "base": "#0a1020",
       "accent": "#78e5fc",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-gojo.willtheme",
-      "bytes": 18184259,
-      "sha256": "98f684b070530cf4b0431b1ec7f0d520c783b7b4ad18304f969f5071d2808e05",
+      "bytes": 18578312,
+      "sha256": "d190311385fab67eef4f644fd120209cadf67e7ee10a4c6fe7c9d9090ca96bba",
       "entries": {
         "radio/audio/gojo-hollow-purple.ogg": [
           0,
@@ -2483,27 +2754,27 @@
         ],
         "renderer/appearance/themes/gojo.css": [
           17445770,
-          12654
+          12982
         ],
         "renderer/appearance/media/editions/gojo-decor-art.png": [
-          17458424,
-          604985
+          17458752,
+          873464
         ],
         "renderer/appearance/media/editions/gojo-decor-rail.png": [
-          18063409,
-          49398
+          18332216,
+          174644
         ],
         "renderer/appearance/media/editions/gojo-decor-seal.png": [
-          18112807,
+          18506860,
           70664
         ],
         "renderer/appearance/media/editions/gojo-decor-trim.png": [
-          18183471,
+          18577524,
           788
         ]
       },
       "preview": {
-        "image": "gojo-6b7ba42a6c4c0b6e5766946e013d3cd25142312df9a6df7c8616db7b84c5c50d.webp",
+        "image": "gojo-853bffbd089b7ed9e6894f99f0de17d9caa423cdc57b6b35b721ed67641d5325.webp",
         "audio": "gojo-e0b8ce197c5d28f8c94eaace9029cced8b14c85cd5023d04ebde291d3fcd714f.wav"
       },
       "hero": "gojo-portrait.webp",
@@ -2569,11 +2840,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "gojo-6b7ba42a6c4c0b6e5766946e013d3cd25142312df9a6df7c8616db7b84c5c50d.webp",
+        "image": "gojo-853bffbd089b7ed9e6894f99f0de17d9caa423cdc57b6b35b721ed67641d5325.webp",
         "area": [
-          46939635,
-          188848155,
-          3274710
+          46611960,
+          188339430,
+          4111110
         ]
       }
     },
@@ -2585,10 +2856,10 @@
       "tone": "light",
       "base": "#f1e5cd",
       "accent": "#a22320",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-saitama.willtheme",
-      "bytes": 17277761,
-      "sha256": "4576d0902056e6260b13d9750425a3172f05c38fe9ce1cdfdba14706c9a03c28",
+      "bytes": 17296186,
+      "sha256": "c875bdcfa3332de06f13dd7764d5db80755d7830c55c31ec1ecac4dc73e13ab3",
       "entries": {
         "radio/audio/saitama-the-hero.ogg": [
           0,
@@ -2628,35 +2899,35 @@
         ],
         "renderer/appearance/themes/saitama.css": [
           11393781,
-          16707
+          17041
         ],
         "renderer/appearance/media/editions/saitama-portrait.webp": [
-          11410488,
+          11410822,
           84700
         ],
         "renderer/appearance/media/editions/saitama-living.webp": [
-          11495188,
+          11495522,
           5399120
         ],
         "renderer/appearance/media/editions/saitama-decor-art.png": [
-          16894308,
+          16894642,
           326146
         ],
         "renderer/appearance/media/editions/saitama-decor-rail.png": [
-          17220454,
-          27081
+          17220788,
+          45172
         ],
         "renderer/appearance/media/editions/saitama-decor-seal.png": [
-          17247535,
+          17265960,
           29411
         ],
         "renderer/appearance/media/editions/saitama-decor-trim.png": [
-          17276946,
+          17295371,
           815
         ]
       },
       "preview": {
-        "image": "saitama-963efc3b708d075a9228cfbb2e4fbe8885baf9b679807e678699caf6ed9b9036.webp",
+        "image": "saitama-f8ae61c2d28b366f33c2652725cbea4daefd3a2200567d9162f71353735eefec.webp",
         "audio": "saitama-5a0827e9ed8174618906c3fe69924e06f7fc18260bf7eef4f4398a9280569fd9.wav"
       },
       "hero": "saitama-portrait.webp",
@@ -2722,11 +2993,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "saitama-963efc3b708d075a9228cfbb2e4fbe8885baf9b679807e678699caf6ed9b9036.webp",
+        "image": "saitama-f8ae61c2d28b366f33c2652725cbea4daefd3a2200567d9162f71353735eefec.webp",
         "area": [
-          234811905,
-          2350335,
-          1900260
+          236480370,
+          510765,
+          2071365
         ]
       }
     },
@@ -2734,14 +3005,14 @@
       "id": "soul-zero",
       "name": "影之刃零 · 魂",
       "short": "魂",
-      "description": "朱日悬在墨色山峦间，斗笠下露出魂的侧脸。点击听「灭烛见真火，忘剑得神兵」中文原声。电台收录 3 首游戏原曲。",
+      "description": "残烛与墨迹围着魂的侧脸。点击听「灭烛见真火，忘剑得神兵」中文原声。电台收录 3 首游戏原曲。",
       "tone": "dark",
       "base": "#121616",
       "accent": "#d7c9a7",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-soul-zero.willtheme",
-      "bytes": 20696179,
-      "sha256": "620065c73555e23cac6ef142f57b1ac553365b211acd8f035fb790008122d5b0",
+      "bytes": 20034010,
+      "sha256": "226b6eb5cf11a3aaefc1788c6f3b10f826031a8ca9f7e18a451d23919d3bb012",
       "entries": {
         "renderer/appearance/media/editions/soul-zero-detail.webp": [
           0,
@@ -2761,51 +3032,47 @@
         ],
         "renderer/appearance/media/editions/soul-zero-portrait.webp": [
           1436102,
-          26628
-        ],
-        "renderer/appearance/media/editions/soul-zero-living.webp": [
-          1462730,
-          1248360
+          233228
         ],
         "radio/audio/soul-zero-moon.ogg": [
-          2711090,
+          1669330,
           4464358
         ],
         "radio/audio/soul-zero-blaze.ogg": [
-          7175448,
+          6133688,
           6967373
         ],
         "radio/audio/soul-zero-heart.ogg": [
-          14142821,
+          13101061,
           5512780
         ],
         "renderer/appearance/media/editions/soul-zero-crimson.webp": [
-          19655601,
+          18613841,
           488828
         ],
         "renderer/appearance/themes/soul-zero.css": [
-          20144429,
-          13864
+          19102669,
+          14464
         ],
         "renderer/appearance/media/editions/soul-zero-decor-art.png": [
-          20158293,
-          444066
+          19117133,
+          820189
         ],
         "renderer/appearance/media/editions/soul-zero-decor-rail.png": [
-          20602359,
-          42020
+          19937322,
+          44888
         ],
         "renderer/appearance/media/editions/soul-zero-decor-seal.png": [
-          20644379,
+          19982210,
           50971
         ],
         "renderer/appearance/media/editions/soul-zero-decor-trim.png": [
-          20695350,
+          20033181,
           829
         ]
       },
       "preview": {
-        "image": "soul-zero-4b1f54df337bfa1e0899514f973ea85d9c5405678c04028abedcb63adf84db43.webp",
+        "image": "soul-zero-1fa7499ca4bce1d49aa77e60d159981725acc8c1459ea140374e0be697f397c9.webp",
         "audio": "soul-zero-354f193d46f4664b0bda58f21587f7c35a6f4d3206d1781c9d8ff707c86400d4.wav"
       },
       "hero": "soul-zero-portrait.webp",
@@ -2869,11 +3136,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "soul-zero-4b1f54df337bfa1e0899514f973ea85d9c5405678c04028abedcb63adf84db43.webp",
+        "image": "soul-zero-1fa7499ca4bce1d49aa77e60d159981725acc8c1459ea140374e0be697f397c9.webp",
         "area": [
-          22941840,
-          20701155,
-          195419505
+          25125405,
+          20810550,
+          193126545
         ]
       }
     },
@@ -2885,10 +3152,10 @@
       "tone": "dark",
       "base": "#201b35",
       "accent": "#7ee9dc",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-gta-vi.willtheme",
-      "bytes": 22553888,
-      "sha256": "8714eba98c24a19c9b1eb38aebd57c6b8b6102e5676ba2e7f067306918334812",
+      "bytes": 22562200,
+      "sha256": "afb5bd2edcf9c295315d93f884032abfda513a56ce76ece2ffdb50afa0d50ac9",
       "entries": {
         "renderer/appearance/media/editions/gta-vi-mark.webp": [
           0,
@@ -2928,27 +3195,27 @@
         ],
         "renderer/appearance/themes/gta-vi.css": [
           22064650,
-          13457
+          13789
         ],
         "renderer/appearance/media/editions/gta-vi-decor-art.png": [
-          22078107,
+          22078439,
           407943
         ],
         "renderer/appearance/media/editions/gta-vi-decor-rail.png": [
-          22486050,
-          25783
+          22486382,
+          33763
         ],
         "renderer/appearance/media/editions/gta-vi-decor-seal.png": [
-          22511833,
+          22520145,
           41264
         ],
         "renderer/appearance/media/editions/gta-vi-decor-trim.png": [
-          22553097,
+          22561409,
           791
         ]
       },
       "preview": {
-        "image": "gta-vi-425ce002ae1bb198224a70115d8f795c52346f794d9858ac130ab02f18ef4421.webp",
+        "image": "gta-vi-bf1e9199cf2350464492a3fe494251e671baec6b537fac3db48bfc006272f92f.webp",
         "audio": "gta-vi-9a254d1694fd0245db8a5473c1c2e987560ad82d08f77cecb8ca4f36a57c937c.wav"
       },
       "hero": "gta-vi-street.jpg",
@@ -3018,11 +3285,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "gta-vi-425ce002ae1bb198224a70115d8f795c52346f794d9858ac130ab02f18ef4421.webp",
+        "image": "gta-vi-bf1e9199cf2350464492a3fe494251e671baec6b537fac3db48bfc006272f92f.webp",
         "area": [
-          42660480,
-          193483290,
-          2918730
+          45641430,
+          190103265,
+          3317805
         ]
       }
     },
@@ -3034,10 +3301,10 @@
       "tone": "light",
       "base": "#f4e6dd",
       "accent": "#963356",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-zhenhuan.willtheme",
-      "bytes": 10651461,
-      "sha256": "8095554321555658300f1ff26256dffd27de9e2e637c54ecb7d873f1d2d4d5c2",
+      "bytes": 10680405,
+      "sha256": "0c41a44256dc774fad5b921b5697a036d3878eb04ebda49cf3108017870c951c",
       "entries": {
         "radio/audio/zhenhuan-radio1.ogg": [
           0,
@@ -3073,27 +3340,27 @@
         ],
         "renderer/appearance/themes/zhenhuan.css": [
           10188040,
-          12108
+          12444
         ],
         "renderer/appearance/media/editions/zhenhuan-decor-art.png": [
-          10200148,
+          10200484,
           384972
         ],
         "renderer/appearance/media/editions/zhenhuan-decor-rail.png": [
-          10585120,
-          35712
+          10585456,
+          64320
         ],
         "renderer/appearance/media/editions/zhenhuan-decor-seal.png": [
-          10620832,
+          10649776,
           29777
         ],
         "renderer/appearance/media/editions/zhenhuan-decor-trim.png": [
-          10650609,
+          10679553,
           852
         ]
       },
       "preview": {
-        "image": "zhenhuan-c24f02c3696c13a260921676562a32f8d4710baa9e5e85f6a698ea7c30444a69.webp",
+        "image": "zhenhuan-fcc08fb73dfe2e8326d18181dd9e76ccf8784987a4f94d7dea1e47abd8836f7b.webp",
         "audio": "zhenhuan-48337ccb3f7bd0b92926535dc33b007ddcda7585c1de41df36ed8f419e032573.wav"
       },
       "hero": "zhenhuan-portrait.webp",
@@ -3148,11 +3415,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "zhenhuan-c24f02c3696c13a260921676562a32f8d4710baa9e5e85f6a698ea7c30444a69.webp",
+        "image": "zhenhuan-fcc08fb73dfe2e8326d18181dd9e76ccf8784987a4f94d7dea1e47abd8836f7b.webp",
         "area": [
-          234079800,
-          4336275,
-          646425
+          231881190,
+          4336020,
+          2845290
         ]
       }
     },
@@ -3164,10 +3431,10 @@
       "tone": "dark",
       "base": "#151517",
       "accent": "#f7c092",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-daenerys.willtheme",
-      "bytes": 11153230,
-      "sha256": "122e5520db9973142d0a180459493a4f3ac14c22ea58fa5f89ab4e74a102b735",
+      "bytes": 11178871,
+      "sha256": "8b7aa3eae8e17d70cbc25f4829c3aca457be6c60689441697f28f0008b4f6bd0",
       "entries": {
         "renderer/appearance/media/editions/daenerys-mark.webp": [
           0,
@@ -3199,27 +3466,27 @@
         ],
         "renderer/appearance/themes/daenerys.css": [
           10470648,
-          14402
+          14738
         ],
         "renderer/appearance/media/editions/daenerys-decor-art.png": [
-          10485050,
+          10485386,
           587856
         ],
         "renderer/appearance/media/editions/daenerys-decor-rail.png": [
-          11072906,
-          36966
+          11073242,
+          62271
         ],
         "renderer/appearance/media/editions/daenerys-decor-seal.png": [
-          11109872,
+          11135513,
           42533
         ],
         "renderer/appearance/media/editions/daenerys-decor-trim.png": [
-          11152405,
+          11178046,
           825
         ]
       },
       "preview": {
-        "image": "daenerys-b5fa93180b172a9c5c31ab445b5fb0e903a536f326d0ad07f1b70e9d7032a316.webp",
+        "image": "daenerys-285cbac5559cff3d80493ef4848313d847e93bd2b668cf328a866c9af8220453.webp",
         "audio": "daenerys-4eb0ae71a5ea2c8f4fb3cae2e8a86917ac3a8bec11c61f7b9021fc68ca127723.wav"
       },
       "hero": "daenerys-portrait.webp",
@@ -3269,11 +3536,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "daenerys-b5fa93180b172a9c5c31ab445b5fb0e903a536f326d0ad07f1b70e9d7032a316.webp",
+        "image": "daenerys-285cbac5559cff3d80493ef4848313d847e93bd2b668cf328a866c9af8220453.webp",
         "area": [
-          100618155,
-          11076945,
-          127367400
+          112481010,
+          10750800,
+          115830690
         ]
       }
     },
@@ -3285,10 +3552,10 @@
       "tone": "dark",
       "base": "#33191f",
       "accent": "#eac284",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-harry.willtheme",
-      "bytes": 50622740,
-      "sha256": "81cb1da37e91f7c50de16fad3c8086d55c2b1190d07b78dab95a6894854f5e71",
+      "bytes": 50623831,
+      "sha256": "c143879e315807987d780e5551edf6641d5b33feb76660e1df41cf60605977b8",
       "entries": {
         "renderer/appearance/media/editions/harry-mark.webp": [
           0,
@@ -3312,75 +3579,75 @@
         ],
         "renderer/appearance/themes/harry.css": [
           4731368,
-          17251
+          17581
         ],
         "radio/audio/harry-hedwig.ogg": [
-          4748619,
+          4748949,
           6226723
         ],
         "radio/audio/harry-wondrous.ogg": [
-          10975342,
+          10975672,
           6356282
         ],
         "radio/audio/harry-fawkes.ogg": [
-          17331624,
+          17331954,
           4436323
         ],
         "radio/audio/harry-buckbeak.ogg": [
-          21767947,
+          21768277,
           2670534
         ],
         "radio/audio/harry-window.ogg": [
-          24438481,
+          24438811,
           4615425
         ],
         "radio/audio/harry-waltz.ogg": [
-          29053906,
+          29054236,
           2943205
         ],
         "radio/audio/harry-army.ogg": [
-          31997111,
+          31997441,
           3181547
         ],
         "radio/audio/harry-farewell.ogg": [
-          35178658,
+          35178988,
           2985154
         ],
         "radio/audio/harry-obliviate.ogg": [
-          38163812,
+          38164142,
           3570184
         ],
         "radio/audio/harry-lily.ogg": [
-          41733996,
+          41734326,
           2865599
         ],
         "radio/audio/harry-statues.ogg": [
-          44599595,
+          44599925,
           2741816
         ],
         "radio/audio/harry-leaving.ogg": [
-          47341411,
+          47341741,
           2659138
         ],
         "renderer/appearance/media/editions/harry-decor-art.png": [
-          50000549,
+          50000879,
           533091
         ],
         "renderer/appearance/media/editions/harry-decor-rail.png": [
-          50533640,
-          44865
+          50533970,
+          45626
         ],
         "renderer/appearance/media/editions/harry-decor-seal.png": [
-          50578505,
+          50579596,
           43393
         ],
         "renderer/appearance/media/editions/harry-decor-trim.png": [
-          50621898,
+          50622989,
           842
         ]
       },
       "preview": {
-        "image": "harry-8daacc2b351c82ad7d643b2a78a6081503909abc9e36112d3500eedf8055c669.webp",
+        "image": "harry-f8dcb98ed3ed35aff9f9f4774a84f04f0de6db72a392a48c84c519eb1b42c60d.webp",
         "audio": "harry-4809e79e157341e2c1c31d609cedef866684f3737e880de037488605ea8ec896.wav"
       },
       "hero": "harry-portrait.webp",
@@ -3509,11 +3776,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "harry-8daacc2b351c82ad7d643b2a78a6081503909abc9e36112d3500eedf8055c669.webp",
+        "image": "harry-f8dcb98ed3ed35aff9f9f4774a84f04f0de6db72a392a48c84c519eb1b42c60d.webp",
         "area": [
-          213782055,
-          9304695,
-          15975750
+          216518460,
+          6738120,
+          15805920
         ]
       }
     },
@@ -3525,10 +3792,10 @@
       "tone": "dark",
       "base": "#201d32",
       "accent": "#c1f953",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-genji.willtheme",
-      "bytes": 287990861,
-      "sha256": "b4e432db82dd5fa90cfce02cb09e6340bd7080b932cd23bcb2e0c1099706ff48",
+      "bytes": 287998048,
+      "sha256": "826ecb64fb9d7257f0518e37861aae0c40916b2e53dbfa3f388d0a5b0c6419ef",
       "entries": {
         "renderer/appearance/media/editions/genji-mark.webp": [
           0,
@@ -3552,403 +3819,403 @@
         ],
         "renderer/appearance/themes/genji.css": [
           4568186,
-          17765
+          18095
         ],
         "radio/audio/genji-ow1-8.ogg": [
-          4585951,
+          4586281,
           2078077
         ],
         "radio/audio/genji-shorts-2.ogg": [
-          6664028,
+          6664358,
           7998764
         ],
         "radio/audio/genji-ow2-18.ogg": [
-          14662792,
+          14663122,
           2616215
         ],
         "radio/audio/genji-ow1-1.ogg": [
-          17279007,
+          17279337,
           1932928
         ],
         "radio/audio/genji-ow2-1.ogg": [
-          19211935,
+          19212265,
           1956886
         ],
         "radio/audio/genji-ow1-2.ogg": [
-          21168821,
+          21169151,
           2345330
         ],
         "radio/audio/genji-ow2-3.ogg": [
-          23514151,
+          23514481,
           7796450
         ],
         "radio/audio/genji-shorts-4.ogg": [
-          31310601,
+          31310931,
           6428101
         ],
         "radio/audio/genji-shorts-3.ogg": [
-          37738702,
+          37739032,
           6911901
         ],
         "radio/audio/genji-shorts-6.ogg": [
-          44650603,
+          44650933,
           7189223
         ],
         "radio/audio/genji-ow1-17.ogg": [
-          51839826,
+          51840156,
           3154984
         ],
         "radio/audio/genji-ow1-19.ogg": [
-          54994810,
+          54995140,
           1067764
         ],
         "radio/audio/genji-ow2-8.ogg": [
-          56062574,
+          56062904,
           3275792
         ],
         "radio/audio/genji-ow2-2.ogg": [
-          59338366,
+          59338696,
           2091298
         ],
         "radio/audio/genji-ow2-4.ogg": [
-          61429664,
+          61429994,
           2956898
         ],
         "radio/audio/genji-ow2-5.ogg": [
-          64386562,
+          64386892,
           2813429
         ],
         "radio/audio/genji-ow2-6.ogg": [
-          67199991,
+          67200321,
           2350106
         ],
         "radio/audio/genji-ow2-7.ogg": [
-          69550097,
+          69550427,
           8167841
         ],
         "radio/audio/genji-ow2-9.ogg": [
-          77717938,
+          77718268,
           2727058
         ],
         "radio/audio/genji-ow2-10.ogg": [
-          80444996,
+          80445326,
           1512605
         ],
         "radio/audio/genji-ow2-11.ogg": [
-          81957601,
+          81957931,
           2371485
         ],
         "radio/audio/genji-ow2-12.ogg": [
-          84329086,
+          84329416,
           2055802
         ],
         "radio/audio/genji-ow2-13.ogg": [
-          86384888,
+          86385218,
           3503888
         ],
         "radio/audio/genji-ow2-14.ogg": [
-          89888776,
+          89889106,
           1340969
         ],
         "radio/audio/genji-ow2-15.ogg": [
-          91229745,
+          91230075,
           2817806
         ],
         "radio/audio/genji-ow2-16.ogg": [
-          94047551,
+          94047881,
           2489085
         ],
         "radio/audio/genji-ow2-17.ogg": [
-          96536636,
+          96536966,
           3252250
         ],
         "radio/audio/genji-ow2-19.ogg": [
-          99788886,
+          99789216,
           3198986
         ],
         "radio/audio/genji-ow2-20.ogg": [
-          102987872,
+          102988202,
           2015923
         ],
         "radio/audio/genji-ow2-21.ogg": [
-          105003795,
+          105004125,
           1596875
         ],
         "radio/audio/genji-ow2-22.ogg": [
-          106600670,
+          106601000,
           1547570
         ],
         "radio/audio/genji-ow2-23.ogg": [
-          108148240,
+          108148570,
           1754080
         ],
         "radio/audio/genji-ow2-24.ogg": [
-          109902320,
+          109902650,
           7726107
         ],
         "radio/audio/genji-ow2-25.ogg": [
-          117628427,
+          117628757,
           1659774
         ],
         "radio/audio/genji-ow2-26.ogg": [
-          119288201,
+          119288531,
           3197260
         ],
         "radio/audio/genji-ow1-3.ogg": [
-          122485461,
+          122485791,
           2099170
         ],
         "radio/audio/genji-ow1-4.ogg": [
-          124584631,
+          124584961,
           6020074
         ],
         "radio/audio/genji-ow1-5.ogg": [
-          130604705,
+          130605035,
           1768039
         ],
         "radio/audio/genji-ow1-6.ogg": [
-          132372744,
+          132373074,
           1820212
         ],
         "radio/audio/genji-ow1-7.ogg": [
-          134192956,
+          134193286,
           5855039
         ],
         "radio/audio/genji-ow1-9.ogg": [
-          140047995,
+          140048325,
           1804626
         ],
         "radio/audio/genji-ow1-10.ogg": [
-          141852621,
+          141852951,
           1297122
         ],
         "radio/audio/genji-ow1-11.ogg": [
-          143149743,
+          143150073,
           1167762
         ],
         "radio/audio/genji-ow1-12.ogg": [
-          144317505,
+          144317835,
           4863733
         ],
         "radio/audio/genji-ow1-13.ogg": [
-          149181238,
+          149181568,
           1360352
         ],
         "radio/audio/genji-ow1-14.ogg": [
-          150541590,
+          150541920,
           2752673
         ],
         "radio/audio/genji-ow1-15.ogg": [
-          153294263,
+          153294593,
           1914111
         ],
         "radio/audio/genji-ow1-16.ogg": [
-          155208374,
+          155208704,
           1769635
         ],
         "radio/audio/genji-ow1-18.ogg": [
-          156978009,
+          156978339,
           1458615
         ],
         "radio/audio/genji-ow1-20.ogg": [
-          158436624,
+          158436954,
           2259701
         ],
         "radio/audio/genji-ow1-21.ogg": [
-          160696325,
+          160696655,
           2206929
         ],
         "radio/audio/genji-shorts-1.ogg": [
-          162903254,
+          162903584,
           5831218
         ],
         "radio/audio/genji-shorts-5.ogg": [
-          168734472,
+          168734802,
           6920593
         ],
         "radio/audio/genji-shorts-7.ogg": [
-          175655065,
+          175655395,
           6503273
         ],
         "radio/audio/genji-shorts-8.ogg": [
-          182158338,
+          182158668,
           5850073
         ],
         "radio/audio/genji-shorts-9.ogg": [
-          188008411,
+          188008741,
           5937183
         ],
         "radio/audio/genji-shorts-10.ogg": [
-          193945594,
+          193945924,
           9535666
         ],
         "radio/audio/genji-shorts-11.ogg": [
-          203481260,
+          203481590,
           5709816
         ],
         "radio/audio/genji-heroes-1.ogg": [
-          209191076,
+          209191406,
           1485425
         ],
         "radio/audio/genji-heroes-2.ogg": [
-          210676501,
+          210676831,
           1852583
         ],
         "radio/audio/genji-heroes-3.ogg": [
-          212529084,
+          212529414,
           1176438
         ],
         "radio/audio/genji-heroes-4.ogg": [
-          213705522,
+          213705852,
           1498257
         ],
         "radio/audio/genji-heroes-5.ogg": [
-          215203779,
+          215204109,
           2990007
         ],
         "radio/audio/genji-heroes-6.ogg": [
-          218193786,
+          218194116,
           2069214
         ],
         "radio/audio/genji-heroes-7.ogg": [
-          220263000,
+          220263330,
           1878834
         ],
         "radio/audio/genji-heroes-8.ogg": [
-          222141834,
+          222142164,
           3703144
         ],
         "radio/audio/genji-heroes-9.ogg": [
-          225844978,
+          225845308,
           2708487
         ],
         "radio/audio/genji-heroes-10.ogg": [
-          228553465,
+          228553795,
           2524507
         ],
         "radio/audio/genji-heroes-11.ogg": [
-          231077972,
+          231078302,
           2836361
         ],
         "radio/audio/genji-heroes-12.ogg": [
-          233914333,
+          233914663,
           1641274
         ],
         "radio/audio/genji-heroes-13.ogg": [
-          235555607,
+          235555937,
           1763566
         ],
         "radio/audio/genji-heroes-14.ogg": [
-          237319173,
+          237319503,
           1369615
         ],
         "radio/audio/genji-heroes-15.ogg": [
-          238688788,
+          238689118,
           5677785
         ],
         "radio/audio/genji-heroes-16.ogg": [
-          244366573,
+          244366903,
           1662930
         ],
         "radio/audio/genji-heroes-17.ogg": [
-          246029503,
+          246029833,
           1476372
         ],
         "radio/audio/genji-heroes-19.ogg": [
-          247505875,
+          247506205,
           1638931
         ],
         "radio/audio/genji-heroes-20.ogg": [
-          249144806,
+          249145136,
           3998058
         ],
         "radio/audio/genji-heroes-21.ogg": [
-          253142864,
+          253143194,
           2572197
         ],
         "radio/audio/genji-heroes-22.ogg": [
-          255715061,
+          255715391,
           3214387
         ],
         "radio/audio/genji-heroes-23.ogg": [
-          258929448,
+          258929778,
           1332863
         ],
         "radio/audio/genji-cities-1.ogg": [
-          260262311,
+          260262641,
           480411
         ],
         "radio/audio/genji-cities-2.ogg": [
-          260742722,
+          260743052,
           2276958
         ],
         "radio/audio/genji-cities-4.ogg": [
-          263019680,
+          263020010,
           1848905
         ],
         "radio/audio/genji-cities-5.ogg": [
-          264868585,
+          264868915,
           1105955
         ],
         "radio/audio/genji-cities-6.ogg": [
-          265974540,
+          265974870,
           1862867
         ],
         "radio/audio/genji-cities-7.ogg": [
-          267837407,
+          267837737,
           2414087
         ],
         "radio/audio/genji-cities-11.ogg": [
-          270251494,
+          270251824,
           2701883
         ],
         "radio/audio/genji-cities-12.ogg": [
-          272953377,
+          272953707,
           1746589
         ],
         "radio/audio/genji-cities-15.ogg": [
-          274699966,
+          274700296,
           1594444
         ],
         "radio/audio/genji-cities-16.ogg": [
-          276294410,
+          276294740,
           3575483
         ],
         "radio/audio/genji-cities-19.ogg": [
-          279869893,
+          279870223,
           1535434
         ],
         "radio/audio/genji-cities-20.ogg": [
-          281405327,
+          281405657,
           849029
         ],
         "radio/audio/genji-cities-22.ogg": [
-          282254356,
+          282254686,
           3028220
         ],
         "radio/audio/genji-cities-24.ogg": [
-          285282576,
+          285282906,
           2001513
         ],
         "renderer/appearance/media/editions/genji-decor-art.png": [
-          287284089,
+          287284419,
           645757
         ],
         "renderer/appearance/media/editions/genji-decor-rail.png": [
-          287929846,
-          32400
+          287930176,
+          39257
         ],
         "renderer/appearance/media/editions/genji-decor-seal.png": [
-          287962246,
+          287969433,
           27785
         ],
         "renderer/appearance/media/editions/genji-decor-trim.png": [
-          287990031,
+          287997218,
           830
         ]
       },
       "preview": {
-        "image": "genji-e3d0367475439a58fd15d6b42c17a9c1ea684c77863fa5b9f97569a184a4b1ff.webp",
+        "image": "genji-ee52bd25632dd3ff4a748b206d943faa6544e6c15de1a2c866cc4caaf364a47f.webp",
         "audio": "genji-c48cb467f73043c80c2d1f60cd5244acfcd7523df53607a1d2f14e65778879b1.wav"
       },
       "hero": "genji-portrait.webp",
@@ -4651,11 +4918,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "genji-e3d0367475439a58fd15d6b42c17a9c1ea684c77863fa5b9f97569a184a4b1ff.webp",
+        "image": "genji-ee52bd25632dd3ff4a748b206d943faa6544e6c15de1a2c866cc4caaf364a47f.webp",
         "area": [
-          44592105,
-          188738760,
-          5731635
+          45119955,
+          183677775,
+          10264770
         ]
       }
     },
@@ -4667,10 +4934,10 @@
       "tone": "light",
       "base": "#eaf7ff",
       "accent": "#145984",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-pikachu.willtheme",
-      "bytes": 49883612,
-      "sha256": "3ff5446d4c79417aea4c74f18f92a9ba086f27a4f95e93966f6972959b4e2e07",
+      "bytes": 49896429,
+      "sha256": "be3ad320dea9d3f9fd71bd54d729be41b99323d801debb135c7d575f4e14a56d",
       "entries": {
         "renderer/appearance/media/editions/pikachu-mark.webp": [
           0,
@@ -4694,87 +4961,87 @@
         ],
         "renderer/appearance/themes/pikachu.css": [
           7424518,
-          15150
+          15484
         ],
         "radio/audio/pikachu-master.ogg": [
-          7439668,
+          7440002,
           4080694
         ],
         "radio/audio/pikachu-theme.ogg": [
-          11520362,
+          11520696,
           3139502
         ],
         "radio/audio/pikachu-wild.ogg": [
-          14659864,
+          14660198,
           3530588
         ],
         "radio/audio/pikachu-ok.ogg": [
-          18190452,
+          18190786,
           3469359
         ],
         "radio/audio/pikachu-advance.ogg": [
-          21659811,
+          21660145,
           3519574
         ],
         "radio/audio/pikachu-together.ogg": [
-          25179385,
+          25179719,
           3651611
         ],
         "radio/audio/pikachu-onetwothree.ogg": [
-          28830996,
+          28831330,
           5293761
         ],
         "radio/audio/pikachu-opening.ogg": [
-          34124757,
+          34125091,
           1978655
         ],
         "radio/audio/pikachu-pallet.ogg": [
-          36103412,
+          36103746,
           1436713
         ],
         "radio/audio/pikachu-route.ogg": [
-          37540125,
+          37540459,
           1059765
         ],
         "radio/audio/pikachu-center.ogg": [
-          38599890,
+          38600224,
           1349201
         ],
         "radio/audio/pikachu-trainer.ogg": [
-          39949091,
+          39949425,
           3471487
         ],
         "radio/audio/pikachu-final.ogg": [
-          43420578,
+          43420912,
           2840816
         ],
         "radio/audio/pikachu-hall.ogg": [
-          46261394,
+          46261728,
           1174993
         ],
         "radio/audio/pikachu-ending.ogg": [
-          47436387,
+          47436721,
           2132136
         ],
         "renderer/appearance/media/editions/pikachu-decor-art.png": [
-          49568523,
+          49568857,
           249979
         ],
         "renderer/appearance/media/editions/pikachu-decor-rail.png": [
-          49818502,
-          32647
+          49818836,
+          45130
         ],
         "renderer/appearance/media/editions/pikachu-decor-seal.png": [
-          49851149,
+          49863966,
           31667
         ],
         "renderer/appearance/media/editions/pikachu-decor-trim.png": [
-          49882816,
+          49895633,
           796
         ]
       },
       "preview": {
-        "image": "pikachu-83ef08504fb9e46fe4ae7aaef21f3b631d6c2df83ee2e5fe566f104b2163aa25.webp",
+        "image": "pikachu-05617bdb0ba064eac3e33f4754affaddcc59172a1c46d9af1eb410480b232935.webp",
         "audio": "pikachu-f81c2302c5c5e78ec26b7611afb86836c071b1be10f58c340d329227c84f72f8.wav"
       },
       "hero": "pikachu-portrait.webp",
@@ -4928,11 +5195,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "pikachu-83ef08504fb9e46fe4ae7aaef21f3b631d6c2df83ee2e5fe566f104b2163aa25.webp",
+        "image": "pikachu-05617bdb0ba064eac3e33f4754affaddcc59172a1c46d9af1eb410480b232935.webp",
         "area": [
-          37094085,
-          122912295,
-          79056120
+          36856680,
+          119299965,
+          82905855
         ]
       }
     },
@@ -4944,10 +5211,10 @@
       "tone": "dark",
       "base": "#211416",
       "accent": "#ff8073",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-batman.willtheme",
-      "bytes": 131190047,
-      "sha256": "b91bf9598e516b016030bbc1fbc5813cfc0571a501abd82e6ee83fefae3d77b2",
+      "bytes": 131197359,
+      "sha256": "83e7da4294a03ca06f27a577536abfad5db31ddea0f1dac0dc6323fd7579008d",
       "entries": {
         "renderer/appearance/media/editions/batman-portrait.webp": [
           0,
@@ -4967,147 +5234,147 @@
         ],
         "renderer/appearance/themes/batman.css": [
           8399232,
-          14959
+          15291
         ],
         "radio/audio/batman-ost26.ogg": [
-          8414191,
+          8414523,
           6970952
         ],
         "radio/audio/batman-nirvana.ogg": [
-          15385143,
+          15385475,
           3429787
         ],
         "radio/audio/batman-ost01.ogg": [
-          18814930,
+          18815262,
           4149286
         ],
         "radio/audio/batman-ost02.ogg": [
-          22964216,
+          22964548,
           2577264
         ],
         "radio/audio/batman-ost03.ogg": [
-          25541480,
+          25541812,
           4635222
         ],
         "radio/audio/batman-ost04.ogg": [
-          30176702,
+          30177034,
           2644242
         ],
         "radio/audio/batman-ost05.ogg": [
-          32820944,
+          32821276,
           1991099
         ],
         "radio/audio/batman-ost06.ogg": [
-          34812043,
+          34812375,
           2523056
         ],
         "radio/audio/batman-ost07.ogg": [
-          37335099,
+          37335431,
           4275840
         ],
         "radio/audio/batman-ost08.ogg": [
-          41610939,
+          41611271,
           1803286
         ],
         "radio/audio/batman-ost09.ogg": [
-          43414225,
+          43414557,
           1248541
         ],
         "radio/audio/batman-ost10.ogg": [
-          44662766,
+          44663098,
           2698096
         ],
         "radio/audio/batman-ost11.ogg": [
-          47360862,
+          47361194,
           4062674
         ],
         "radio/audio/batman-ost12.ogg": [
-          51423536,
+          51423868,
           5822704
         ],
         "radio/audio/batman-ost13.ogg": [
-          57246240,
+          57246572,
           3744018
         ],
         "radio/audio/batman-ost14.ogg": [
-          60990258,
+          60990590,
           1874780
         ],
         "radio/audio/batman-ost15.ogg": [
-          62865038,
+          62865370,
           5345206
         ],
         "radio/audio/batman-ost16.ogg": [
-          68210244,
+          68210576,
           2606712
         ],
         "radio/audio/batman-ost17.ogg": [
-          70816956,
+          70817288,
           5895892
         ],
         "radio/audio/batman-ost18.ogg": [
-          76712848,
+          76713180,
           4078398
         ],
         "radio/audio/batman-ost19.ogg": [
-          80791246,
+          80791578,
           2250850
         ],
         "radio/audio/batman-ost20.ogg": [
-          83042096,
+          83042428,
           4885488
         ],
         "radio/audio/batman-ost21.ogg": [
-          87927584,
+          87927916,
           4527767
         ],
         "radio/audio/batman-ost22.ogg": [
-          92455351,
+          92455683,
           4815080
         ],
         "radio/audio/batman-ost23.ogg": [
-          97270431,
+          97270763,
           7175286
         ],
         "radio/audio/batman-ost24.ogg": [
-          104445717,
+          104446049,
           3245495
         ],
         "radio/audio/batman-ost25.ogg": [
-          107691212,
+          107691544,
           2782241
         ],
         "radio/audio/batman-ost27.ogg": [
-          110473453,
+          110473785,
           3200759
         ],
         "radio/audio/batman-ost28.ogg": [
-          113674212,
+          113674544,
           5095467
         ],
         "radio/audio/batman-ost29.ogg": [
-          118769679,
+          118770011,
           11824182
         ],
         "renderer/appearance/media/editions/batman-decor-art.png": [
-          130593861,
+          130594193,
           545494
         ],
         "renderer/appearance/media/editions/batman-decor-rail.png": [
-          131139355,
-          24930
+          131139687,
+          31910
         ],
         "renderer/appearance/media/editions/batman-decor-seal.png": [
-          131164285,
+          131171597,
           24955
         ],
         "renderer/appearance/media/editions/batman-decor-trim.png": [
-          131189240,
+          131196552,
           807
         ]
       },
       "preview": {
-        "image": "batman-0f15e92be55076e6d8f68010c38b091860d780e2243a613fa3f7e6a98f867419.webp",
+        "image": "batman-e53f7a395c11af9b9669a1bccee401a36780ee0a9de764c255191cdf120b1581.webp",
         "audio": "batman-f2993c60645a36218c40a6a12be230888f60f3b78e854ace8439d33bc87c48c3.wav"
       },
       "hero": "batman-portrait.webp",
@@ -5356,11 +5623,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "batman-0f15e92be55076e6d8f68010c38b091860d780e2243a613fa3f7e6a98f867419.webp",
+        "image": "batman-e53f7a395c11af9b9669a1bccee401a36780ee0a9de764c255191cdf120b1581.webp",
         "area": [
-          137509515,
-          12246630,
-          89306355
+          145917630,
+          9759360,
+          83385510
         ]
       }
     },
@@ -5368,14 +5635,14 @@
       "id": "jotaro",
       "name": "JOJO 的奇妙冒险 · 空条承太郎",
       "short": "承太郎",
-      "description": "黑色帽檐、金链和紫色星纹勾勒出开罗决战。点击听承太郎召唤白金之星，紧接一连串日语原声「欧拉欧拉」。",
+      "description": "金链与帽徽围住开罗的夜色。点击听承太郎召唤白金之星，跟着「欧拉欧拉」看连续出拳。",
       "tone": "dark",
       "base": "#1a1720",
       "accent": "#f6cc7b",
-      "tag": "themes-workbench-decor-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-jotaro.willtheme",
-      "bytes": 5394348,
-      "sha256": "8b2932f0f6565f58ae3ede4b4232181f537da0237a8555fb6372496a44ca9426",
+      "bytes": 7969171,
+      "sha256": "b4b1b90f16182d32cd607498d50169cc57735b255a1051e0f1c7773c27d76317",
       "entries": {
         "renderer/appearance/media/editions/jotaro-portrait.webp": [
           0,
@@ -5387,35 +5654,39 @@
         ],
         "renderer/appearance/media/editions/jotaro-star.jpg": [
           3507674,
-          70563
+          138834
         ],
         "renderer/appearance/media/sounds/jotaro-call.wav": [
-          3578237,
+          3646508,
           910302
         ],
         "renderer/appearance/themes/jotaro.css": [
-          4488539,
-          12816
+          4556810,
+          14636
         ],
         "renderer/appearance/media/editions/jotaro-decor-art.png": [
-          4501355,
+          4571446,
           825790
         ],
         "renderer/appearance/media/editions/jotaro-decor-rail.png": [
-          5327145,
-          35012
+          5397236,
+          43168
         ],
         "renderer/appearance/media/editions/jotaro-decor-seal.png": [
-          5362157,
+          5440404,
           31369
         ],
         "renderer/appearance/media/editions/jotaro-decor-trim.png": [
-          5393526,
+          5471773,
           822
+        ],
+        "renderer/appearance/media/editions/jotaro-rush.webp": [
+          5472595,
+          2496576
         ]
       },
       "preview": {
-        "image": "jotaro-9901adeea337bc118947fffcbf675f91f1ed4d695b828264868f4f42435c2997.webp",
+        "image": "jotaro-40240ff2714b25818a3f6e9e89ef64f20cb3093dc034df032437f8a807c12b6f.webp",
         "audio": "jotaro-feaa2a08d124fc7b7fa584100f42cba182e6ba55f778535601aec169a4b5d1bf.wav"
       },
       "hero": "jotaro-portrait.webp",
@@ -5453,11 +5724,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "jotaro-9901adeea337bc118947fffcbf675f91f1ed4d695b828264868f4f42435c2997.webp",
+        "image": "jotaro-40240ff2714b25818a3f6e9e89ef64f20cb3093dc034df032437f8a807c12b6f.webp",
         "area": [
-          72660720,
-          148388325,
-          18013455
+          82205115,
+          117777360,
+          39080025
         ]
       }
     },
@@ -5469,10 +5740,10 @@
       "tone": "light",
       "base": "#f7f7f2",
       "accent": "#225a46",
-      "tag": "themes-classic-pair-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-classic-forest.willtheme",
-      "bytes": 370394,
-      "sha256": "f85c311f7044b266b05045bc6b5dbe9b9471e3f490657afaac9c34fcc1d49af8",
+      "bytes": 382285,
+      "sha256": "f9c4a164093fb445244b5f328a1053bc7b1b855ea4e09d41376e597438be803e",
       "entries": {
         "renderer/appearance/media/editions/classic-forest-decor-art.png": [
           0,
@@ -5480,27 +5751,27 @@
         ],
         "renderer/appearance/media/editions/classic-forest-decor-rail.png": [
           278833,
-          35700
+          47243
         ],
         "renderer/appearance/media/editions/classic-forest-decor-seal.png": [
-          314533,
+          326076,
           33766
         ],
         "renderer/appearance/media/editions/classic-forest-decor-trim.png": [
-          348299,
+          359842,
           839
         ],
         "renderer/appearance/themes/classic-forest.css": [
-          349138,
-          4748
+          360681,
+          5096
         ],
         "renderer/appearance/media/sounds/classic-forest-forest-chirp.wav": [
-          353886,
+          365777,
           16508
         ]
       },
       "preview": {
-        "image": "classic-forest-c306be6b62da208c76d068d28a6c8fbb11755dd1dd3e7a685fb3b0a1acd79890.webp",
+        "image": "classic-forest-dcd5b5f242629383ef896b7edae48a6159406c730795ea6991433fdab8633286.webp",
         "audio": "classic-forest-38b897621483571a9580e13af95b20dbcf49631d2e62faa9d8cee3ed469476ff.wav"
       },
       "cue": "classic-forest-forest-chirp.wav",
@@ -5543,11 +5814,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "classic-forest-c306be6b62da208c76d068d28a6c8fbb11755dd1dd3e7a685fb3b0a1acd79890.webp",
+        "image": "classic-forest-dcd5b5f242629383ef896b7edae48a6159406c730795ea6991433fdab8633286.webp",
         "area": [
-          4000440,
-          19591140,
-          215470920
+          2953410,
+          17241315,
+          218867775
         ]
       }
     },
@@ -5559,10 +5830,10 @@
       "tone": "dark",
       "base": "#191918",
       "accent": "#d3b476",
-      "tag": "themes-classic-pair-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-classic-charcoal.willtheme",
-      "bytes": 376397,
-      "sha256": "0c6b71f06989a1f58191f45b54ba3f202652a43135029cba5072e70bad29d818",
+      "bytes": 387265,
+      "sha256": "1954e5740d4d3245cca7000dd2fb297ca7b74fa81b9cdc658ca264058e44f598",
       "entries": {
         "renderer/appearance/media/editions/classic-charcoal-decor-art.png": [
           0,
@@ -5570,27 +5841,27 @@
         ],
         "renderer/appearance/media/editions/classic-charcoal-decor-rail.png": [
           267531,
-          31440
+          41956
         ],
         "renderer/appearance/media/editions/classic-charcoal-decor-seal.png": [
-          298971,
+          309487,
           24448
         ],
         "renderer/appearance/media/editions/classic-charcoal-decor-trim.png": [
-          323419,
+          333935,
           839
         ],
         "renderer/appearance/themes/classic-charcoal.css": [
-          324258,
-          4815
+          334774,
+          5167
         ],
         "renderer/appearance/media/sounds/classic-charcoal-moon-chime.wav": [
-          329073,
+          339941,
           47324
         ]
       },
       "preview": {
-        "image": "classic-charcoal-819833cd5d92b44bd423a8ef27398fa44a1dcf82e6395ac3cdb25556a7613920.webp",
+        "image": "classic-charcoal-c37fea916120e5794c05d9090056fc24a3053b91857338a75bb3efb1e9fb91ae.webp",
         "audio": "classic-charcoal-19fa58674547b32b40edf28720682720d75729d0064f1cc4c16b542e3c65f0d1.wav"
       },
       "cue": "classic-charcoal-moon-chime.wav",
@@ -5632,11 +5903,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "classic-charcoal-819833cd5d92b44bd423a8ef27398fa44a1dcf82e6395ac3cdb25556a7613920.webp",
+        "image": "classic-charcoal-c37fea916120e5794c05d9090056fc24a3053b91857338a75bb3efb1e9fb91ae.webp",
         "area": [
-          23508450,
-          2021895,
-          213532155
+          24586590,
+          1470075,
+          213005835
         ]
       }
     },
@@ -5648,10 +5919,10 @@
       "tone": "dark",
       "base": "#071e2a",
       "accent": "#82e3d6",
-      "tag": "themes-luffy-new-world-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-luffy.willtheme",
-      "bytes": 26185515,
-      "sha256": "c6428b90283d4e68bc17f12bc1581ee8360c13452527d4377c8d3ca34058c21f",
+      "bytes": 26186033,
+      "sha256": "9b53ca12e352a450ac6b6bb835305862326c5d6bfb1a690ea83465e75e0088bc",
       "entries": {
         "renderer/appearance/media/editions/luffy-hero.png": [
           0,
@@ -5695,23 +5966,23 @@
         ],
         "renderer/appearance/themes/luffy.css": [
           10392429,
-          14691
+          15209
         ],
         "radio/audio/luffy-we-are.ogg": [
-          10407120,
+          10407638,
           4972397
         ],
         "radio/audio/luffy-we-go.ogg": [
-          15379517,
+          15380035,
           5114634
         ],
         "radio/audio/luffy-over-the-top.ogg": [
-          20494151,
+          20494669,
           5691364
         ]
       },
       "preview": {
-        "image": "luffy-8d13bb9bd9facc53e2b12af8c1f198a6f5702fc80f59ec14a42559a9cce61297.webp",
+        "image": "luffy-50d8edff0df02277b07f357dd0120e3ef9756d21fa9875a5aa7bf3db5f9feeec.webp",
         "audio": "luffy-f75e2fc1314872a94f7b84a6d6ebc7072c8db0cd03a18bed8e7bf620079ed727.wav"
       },
       "hero": "luffy-hero.png",
@@ -5782,11 +6053,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "luffy-8d13bb9bd9facc53e2b12af8c1f198a6f5702fc80f59ec14a42559a9cce61297.webp",
+        "image": "luffy-50d8edff0df02277b07f357dd0120e3ef9756d21fa9875a5aa7bf3db5f9feeec.webp",
         "area": [
-          38113320,
-          199538520,
-          1410660
+          38950995,
+          198832935,
+          1278570
         ]
       }
     },
@@ -5798,10 +6069,10 @@
       "tone": "dark",
       "base": "#1c1822",
       "accent": "#ffaf50",
-      "tag": "themes-naruto-sunset-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-naruto.willtheme",
-      "bytes": 15237611,
-      "sha256": "91661a5a22a930c2921a5af87d6deaf75397de723385390fc38788249c64fcbe",
+      "bytes": 15238272,
+      "sha256": "42ed4b545096ccaab6b31d8d506eff2b82a94c7dcce98eea70edc83d1837a3a6",
       "entries": {
         "renderer/appearance/media/editions/naruto-hero.jpg": [
           0,
@@ -5837,27 +6108,27 @@
         ],
         "renderer/appearance/themes/naruto.css": [
           613705,
-          15001
+          15662
         ],
         "radio/audio/naruto-blue-bird.ogg": [
-          628706,
+          629367,
           4299997
         ],
         "radio/audio/naruto-sign.ogg": [
-          4928703,
+          4929364,
           4721508
         ],
         "radio/audio/naruto-silhouette.ogg": [
-          9650211,
+          9650872,
           4659458
         ],
         "renderer/appearance/media/sounds/naruto-nindo.wav": [
-          14309669,
+          14310330,
           927942
         ]
       },
       "preview": {
-        "image": "naruto-2dedb2a7e9198ab136c692d4e063ca976da3e2d668bc9462c70427cfe899ed77.webp",
+        "image": "naruto-ab8a9ce22064465494e341703ede3b359fdb1553232bf2f0be7ff2bcf83eeb55.webp",
         "audio": "naruto-fa5d3e19940374f698bd698f707db4a8a59f8277ed8f5eaf346160b23e7acc02.wav"
       },
       "hero": "naruto-hero.jpg",
@@ -5924,11 +6195,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "naruto-2dedb2a7e9198ab136c692d4e063ca976da3e2d668bc9462c70427cfe899ed77.webp",
+        "image": "naruto-ab8a9ce22064465494e341703ede3b359fdb1553232bf2f0be7ff2bcf83eeb55.webp",
         "area": [
-          149923680,
-          74707095,
-          14431725
+          148745580,
+          70490670,
+          19826250
         ]
       }
     },
@@ -5940,10 +6211,10 @@
       "tone": "dark",
       "base": "#181716",
       "accent": "#ffa62f",
-      "tag": "themes-ichigo-bankai-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-ichigo.willtheme",
-      "bytes": 14325718,
-      "sha256": "38f4ace49d1fa4777e13e21c9a5ca022815ecd323a046aaf87d52c13bbb3c8f2",
+      "bytes": 14441831,
+      "sha256": "8c079f0b9dd8c30b2e7a7546bf6252d49ec023e3d29d7b171013ffd4211e5c2a",
       "entries": {
         "renderer/appearance/media/editions/ichigo-hero.jpg": [
           0,
@@ -5951,55 +6222,55 @@
         ],
         "renderer/appearance/media/editions/ichigo-bankai.jpg": [
           110071,
-          88129
+          203290
         ],
         "renderer/appearance/media/editions/ichigo-queue.jpg": [
-          198200,
+          313361,
           109914
         ],
         "renderer/appearance/media/editions/ichigo-mark.png": [
-          308114,
+          423275,
           9825
         ],
         "renderer/appearance/media/editions/ichigo-rail.png": [
-          317939,
+          433100,
           22719
         ],
         "renderer/appearance/media/editions/ichigo-stage.png": [
-          340658,
+          455819,
           232657
         ],
         "renderer/appearance/media/editions/ichigo-seal.png": [
-          573315,
+          688476,
           13405
         ],
         "renderer/appearance/media/editions/ichigo-rope.png": [
-          586720,
+          701881,
           211
         ],
         "renderer/appearance/themes/ichigo.css": [
-          586931,
-          13646
+          702092,
+          14598
         ],
         "radio/audio/ichigo-asterisk.ogg": [
-          600577,
+          716690,
           4703974
         ],
         "radio/audio/ichigo-d-tecnolife.ogg": [
-          5304551,
+          5420664,
           4357083
         ],
         "radio/audio/ichigo-rolling-star.ogg": [
-          9661634,
+          9777747,
           3676166
         ],
         "renderer/appearance/media/sounds/ichigo-bankai.wav": [
-          13337800,
+          13453913,
           987918
         ]
       },
       "preview": {
-        "image": "ichigo-66f9c76b9963a76248304d40e3589c4f60d9ccf0d424a56e9c30a83924984984.webp",
+        "image": "ichigo-97012d485825224d4cced7b80f7114f0f815170c5685f1126c5bbe191f948f6a.webp",
         "audio": "ichigo-a2fd5fd0941c80a0045979823688258726c5b5ed6f5460810ea12cd339a55310.wav"
       },
       "hero": "ichigo-hero.jpg",
@@ -6065,11 +6336,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "ichigo-66f9c76b9963a76248304d40e3589c4f60d9ccf0d424a56e9c30a83924984984.webp",
+        "image": "ichigo-97012d485825224d4cced7b80f7114f0f815170c5685f1126c5bbe191f948f6a.webp",
         "area": [
-          128361900,
-          11445675,
-          99254925
+          129627465,
+          10712040,
+          98722995
         ]
       }
     },
@@ -6081,10 +6352,10 @@
       "tone": "dark",
       "base": "#170f10",
       "accent": "#ffb958",
-      "tag": "themes-kimetsu-hinokami-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-kimetsu.willtheme",
-      "bytes": 15717392,
-      "sha256": "1c283a48719c527f877fe42bb87bc02678dd194d8c93c63137c90e0f35ba78bc",
+      "bytes": 15968989,
+      "sha256": "cf3c2a4fc628cd8dc9a0b60870c71921bd366686a2e249a3a8941d041742bc17",
       "entries": {
         "renderer/appearance/media/editions/kimetsu-hero.jpg": [
           0,
@@ -6092,55 +6363,55 @@
         ],
         "renderer/appearance/media/editions/kimetsu-hinokami.jpg": [
           323509,
-          190359
+          441169
         ],
         "renderer/appearance/media/editions/kimetsu-queue.jpg": [
-          513868,
+          764678,
           134975
         ],
         "renderer/appearance/media/editions/kimetsu-mark.png": [
-          648843,
+          899653,
           10514
         ],
         "renderer/appearance/media/editions/kimetsu-rail.png": [
-          659357,
+          910167,
           44826
         ],
         "renderer/appearance/media/editions/kimetsu-stage.png": [
-          704183,
+          954993,
           1087759
         ],
         "renderer/appearance/media/editions/kimetsu-seal.png": [
-          1791942,
+          2042752,
           67065
         ],
         "renderer/appearance/media/editions/kimetsu-rope.png": [
-          1859007,
+          2109817,
           185
         ],
         "renderer/appearance/themes/kimetsu.css": [
-          1859192,
-          15895
+          2110002,
+          16682
         ],
         "radio/audio/kimetsu-gurenge.ogg": [
-          1875087,
+          2126684,
           4630652
         ],
         "radio/audio/kimetsu-zankyo.ogg": [
-          6505739,
+          6757336,
           3575993
         ],
         "radio/audio/kimetsu-kizuna.ogg": [
-          10081732,
+          10333329,
           4718302
         ],
         "renderer/appearance/media/sounds/kimetsu-hinokami.wav": [
-          14800034,
+          15051631,
           917358
         ]
       },
       "preview": {
-        "image": "kimetsu-0f360868a7684a4b130e745de3119cb213d8bc530fde419e547d66adcf467297.webp",
+        "image": "kimetsu-6c55df81a7772c37e19f60779aa38fc2b3648a7d724e6ddb2b395ab2e6ac0c40.webp",
         "audio": "kimetsu-61f9235a2b0197ff10534ba9fdab1c1cf430be126fffea92772085b33b0a1703.wav"
       },
       "hero": "kimetsu-hero.jpg",
@@ -6206,11 +6477,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "kimetsu-0f360868a7684a4b130e745de3119cb213d8bc530fde419e547d66adcf467297.webp",
+        "image": "kimetsu-6c55df81a7772c37e19f60779aa38fc2b3648a7d724e6ddb2b395ab2e6ac0c40.webp",
         "area": [
-          183240960,
-          1807695,
-          54013845
+          222567570,
+          1328805,
+          15166125
         ]
       }
     },
@@ -6222,66 +6493,66 @@
       "tone": "dark",
       "base": "#140f17",
       "accent": "#ff7c79",
-      "tag": "themes-itachi-blood-moon-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-itachi.willtheme",
-      "bytes": 15440922,
-      "sha256": "fe54dd7d1634174211725cd8065de2e3f108611bded422bc40124d75d020f73e",
+      "bytes": 15472063,
+      "sha256": "ac176573a69217f09ae7df105ec8a01ea2ab2da64b6d595b77dd1a67377292a0",
       "entries": {
         "renderer/appearance/media/editions/itachi-hero.jpg": [
           0,
-          76948
+          107307
         ],
         "renderer/appearance/media/editions/itachi-memory.jpg": [
-          76948,
+          107307,
           84673
         ],
         "renderer/appearance/media/editions/itachi-queue.jpg": [
-          161621,
+          191980,
           78290
         ],
         "renderer/appearance/media/editions/itachi-mark.png": [
-          239911,
+          270270,
           27662
         ],
         "renderer/appearance/media/editions/itachi-rail.png": [
-          267573,
+          297932,
           25647
         ],
         "renderer/appearance/media/editions/itachi-stage.png": [
-          293220,
+          323579,
           335855
         ],
         "renderer/appearance/media/editions/itachi-seal.png": [
-          629075,
+          659434,
           39090
         ],
         "renderer/appearance/media/editions/itachi-rope.png": [
-          668165,
+          698524,
           473
         ],
         "renderer/appearance/themes/itachi.css": [
-          668638,
-          15662
+          698997,
+          16444
         ],
         "radio/audio/itachi-sign.ogg": [
-          684300,
+          715441,
           4721508
         ],
         "radio/audio/itachi-closer.ogg": [
-          5405808,
+          5436949,
           3845131
         ],
         "radio/audio/itachi-niwaka.ogg": [
-          9250939,
+          9282080,
           5177369
         ],
         "renderer/appearance/media/sounds/itachi-memory.wav": [
-          14428308,
+          14459449,
           1012614
         ]
       },
       "preview": {
-        "image": "itachi-e7be1f21bb5291a1deb10c9085ca25d1f8f84704b15efc60bd353e63005d43f9.webp",
+        "image": "itachi-0763eeb65b218c9b0e4f26cb7d04e5eb1ffd5fe459e0c5090f52c14243d40ddc.webp",
         "audio": "itachi-709dde456a8301cfb0189eded480d0ca0ded1aeaf254fd0bca214366cafaf515.wav"
       },
       "hero": "itachi-hero.jpg",
@@ -6350,11 +6621,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "itachi-e7be1f21bb5291a1deb10c9085ca25d1f8f84704b15efc60bd353e63005d43f9.webp",
+        "image": "itachi-0763eeb65b218c9b0e4f26cb7d04e5eb1ffd5fe459e0c5090f52c14243d40ddc.webp",
         "area": [
-          125533950,
-          99278130,
-          14250420
+          125309805,
+          55124625,
+          58628070
         ]
       }
     },
@@ -6366,10 +6637,10 @@
       "tone": "dark",
       "base": "#1a0e13",
       "accent": "#ffbd56",
-      "tag": "themes-rengoku-flame-vow-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-rengoku.willtheme",
-      "bytes": 18315753,
-      "sha256": "cb7afb9e4221fdb9840a06f635302d5e9c6bce659bcf5546c837e5f458d400cb",
+      "bytes": 18316399,
+      "sha256": "7aefa48fc79216467a3c23464ed63c875087a4e77a74e9f17956e96028d6cea8",
       "entries": {
         "renderer/appearance/media/editions/rengoku-hero.jpg": [
           0,
@@ -6405,27 +6676,27 @@
         ],
         "renderer/appearance/themes/rengoku.css": [
           994730,
-          15758
+          16404
         ],
         "radio/audio/rengoku-homura.ogg": [
-          1010488,
+          1011134,
           5316143
         ],
         "radio/audio/rengoku-akeboshi.ogg": [
-          6326631,
+          6327277,
           5149363
         ],
         "radio/audio/rengoku-shirogane.ogg": [
-          11475994,
+          11476640,
           5149769
         ],
         "renderer/appearance/media/sounds/rengoku-memory.wav": [
-          16625763,
+          16626409,
           1689990
         ]
       },
       "preview": {
-        "image": "rengoku-eb36940409797107102ba67edb0a1b9631482e44c80328c436af2ec4e3ea4e02.webp",
+        "image": "rengoku-ab239132a20b9387d9208da93cfa150de204b111ff67e7016cb4148d290331b6.webp",
         "audio": "rengoku-243952e53d3fe323073bec5ec91310a1d9e1b0668bca017493f4b4b0dd8ed5f5.wav"
       },
       "hero": "rengoku-hero.jpg",
@@ -6489,11 +6760,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "rengoku-eb36940409797107102ba67edb0a1b9631482e44c80328c436af2ec4e3ea4e02.webp",
+        "image": "rengoku-ab239132a20b9387d9208da93cfa150de204b111ff67e7016cb4148d290331b6.webp",
         "area": [
-          233854380,
-          2291940,
-          2916180
+          234240960,
+          1839825,
+          2981715
         ]
       }
     },
@@ -6505,10 +6776,10 @@
       "tone": "dark",
       "base": "#110d13",
       "accent": "#ff7981",
-      "tag": "themes-yagami-black-feather-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-yagami.willtheme",
-      "bytes": 16704067,
-      "sha256": "1b7435795b77f702e1e2481b11444a06eaf9676a7eb8c97999a5c93d345f5363",
+      "bytes": 16704849,
+      "sha256": "a7c9b1bda78fbc2ccc9d19b6a68452e30d21e87c5d2fb7c8c439bf5327f88d98",
       "entries": {
         "renderer/appearance/media/editions/yagami-hero.jpg": [
           0,
@@ -6544,27 +6815,27 @@
         ],
         "renderer/appearance/themes/yagami.css": [
           598465,
-          15655
+          16437
         ],
         "radio/audio/yagami-world.ogg": [
-          614120,
+          614902,
           4643806
         ],
         "radio/audio/yagami-alumina.ogg": [
-          5257926,
+          5258708,
           5972423
         ],
         "radio/audio/yagami-billy.ogg": [
-          11230349,
+          11231131,
           4424060
         ],
         "renderer/appearance/media/sounds/yagami-memory.wav": [
-          15654409,
+          15655191,
           1049658
         ]
       },
       "preview": {
-        "image": "yagami-80987d23aa446ea8eadfb420f593cf110f874e3df2f4524e7fe8d4a52619c0e1.webp",
+        "image": "yagami-7e0ddac5c31c437a65e433e0e08ef642c8e8573c79a6ea2f57fac798ca5631dd.webp",
         "audio": "yagami-c66e9f3668540f6089f52a6b15db6f8a54565bd8c1368ae9e9d5f44dbacd235f.wav"
       },
       "hero": "yagami-hero.jpg",
@@ -6630,11 +6901,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "yagami-80987d23aa446ea8eadfb420f593cf110f874e3df2f4524e7fe8d4a52619c0e1.webp",
+        "image": "yagami-7e0ddac5c31c437a65e433e0e08ef642c8e8573c79a6ea2f57fac798ca5631dd.webp",
         "area": [
-          120964350,
-          26019435,
-          92078715
+          125328930,
+          26297895,
+          87435675
         ]
       }
     },
@@ -6646,10 +6917,10 @@
       "tone": "dark",
       "base": "#100f0d",
       "accent": "#f4c574",
-      "tag": "themes-emperor-golden-crown-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-emperor.willtheme",
-      "bytes": 16804656,
-      "sha256": "6fe723ffcffdeb45a614f7331b78ebf5c261c19d1e6e6dcf426f72938244b51d",
+      "bytes": 16805180,
+      "sha256": "9ea633a9e7b33e1759de2aac2869b81fb31c815e67298b40634ba6286bf7909b",
       "entries": {
         "renderer/appearance/media/editions/emperor-hero.jpg": [
           0,
@@ -6689,27 +6960,27 @@
         ],
         "renderer/appearance/themes/emperor.css": [
           1491345,
-          16412
+          16936
         ],
         "radio/audio/emperor-immortal.ogg": [
-          1507757,
+          1508281,
           4864214
         ],
         "radio/audio/emperor-theme.ogg": [
-          6371971,
+          6372495,
           5128898
         ],
         "radio/audio/emperor-imperium.ogg": [
-          11500869,
+          11501393,
           4210029
         ],
         "renderer/appearance/media/sounds/emperor-memory.wav": [
-          15710898,
+          15711422,
           1093758
         ]
       },
       "preview": {
-        "image": "emperor-67f5433c5963d9a89377c391bab8ad813720c490d78d11d7627e95f56fb54882.webp",
+        "image": "emperor-db5d8cd2ceab1748480f83899edf1d09431330e1951ef9b2c0802ab050fdc431.webp",
         "audio": "emperor-1693e062330ba7f9aefa921a6b6a9df2783ab6837d5160f495f44d907ad20edc.wav"
       },
       "hero": "emperor-hero.jpg",
@@ -6779,11 +7050,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "emperor-67f5433c5963d9a89377c391bab8ad813720c490d78d11d7627e95f56fb54882.webp",
+        "image": "emperor-db5d8cd2ceab1748480f83899edf1d09431330e1951ef9b2c0802ab050fdc431.webp",
         "area": [
-          145251060,
-          3107430,
-          90704010
+          148301625,
+          2421735,
+          88339140
         ]
       }
     },
@@ -6795,10 +7066,10 @@
       "tone": "dark",
       "base": "#041416",
       "accent": "#80ecce",
-      "tag": "themes-cthulhu-rlyeh-tides-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-cthulhu.willtheme",
-      "bytes": 12819360,
-      "sha256": "3c16d9cb72a8bb586897042f432acbe845a1e0e2a150cf4ee88907365600196e",
+      "bytes": 12820006,
+      "sha256": "465fd07b417e579bbeb61f094db4671c2aaab2217b5a861e6716b14896cc09a1",
       "entries": {
         "renderer/appearance/media/editions/cthulhu-hero.jpg": [
           0,
@@ -6834,27 +7105,27 @@
         ],
         "renderer/appearance/themes/cthulhu.css": [
           2070091,
-          15875
+          16521
         ],
         "radio/audio/cthulhu-opening.ogg": [
-          2085966,
+          2086612,
           2432743
         ],
         "radio/audio/cthulhu-rlyeh.ogg": [
-          4518709,
+          4519355,
           1750652
         ],
         "radio/audio/cthulhu-voices.ogg": [
-          6269361,
+          6270007,
           5431545
         ],
         "renderer/appearance/media/sounds/cthulhu-memory.wav": [
-          11700906,
+          11701552,
           1118454
         ]
       },
       "preview": {
-        "image": "cthulhu-59847ce721bd89bfecb10337b5dcd0bd90e7a5b6f8fecbca37692b25deb2a035.webp",
+        "image": "cthulhu-5107acf72794df1b777a59318f85bef7b1db35faca265aff912b80d01f323791.webp",
         "audio": "cthulhu-3102921dd63272c76b4066c73916b8e5516afcdb39018a7b33b9bdc98a32adc1.wav"
       },
       "hero": "cthulhu-hero.jpg",
@@ -6919,11 +7190,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "cthulhu-59847ce721bd89bfecb10337b5dcd0bd90e7a5b6f8fecbca37692b25deb2a035.webp",
+        "image": "cthulhu-5107acf72794df1b777a59318f85bef7b1db35faca265aff912b80d01f323791.webp",
         "area": [
-          1393830,
-          224417595,
-          13251075
+          1067685,
+          224368890,
+          13625925
         ]
       }
     },
@@ -6931,14 +7202,14 @@
       "id": "scp",
       "name": "SCP 基金会",
       "short": "SCP",
-      "description": "19 号站点的舱门亮起红色警示。点击切到红光笼罩的控制室，听「九尾狐」进场广播。电台收录 3 首《秘密实验室》原声。",
+      "description": "19 号站点舱门前红灯亮起。点击切到收容走廊的监控视角，听九尾狐进场广播。电台收录 3 首《秘密实验室》原声。",
       "tone": "dark",
       "base": "#0c0e11",
       "accent": "#ff8172",
-      "tag": "themes-scp-containment-breach-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-scp.willtheme",
-      "bytes": 9322699,
-      "sha256": "3e3908fdb7daa60a0e954b93d9aea807d4826016901f2235568019dc7fe70772",
+      "bytes": 9557075,
+      "sha256": "6c72fa53a455ccbe46e68ffeeabc0832c6a1112ee7c0bae89c481f0443f8c158",
       "entries": {
         "renderer/appearance/media/editions/scp-hero.jpg": [
           0,
@@ -6946,55 +7217,55 @@
         ],
         "renderer/appearance/media/editions/scp-memory.jpg": [
           338775,
-          172808
+          405853
         ],
         "renderer/appearance/media/editions/scp-queue.jpg": [
-          511583,
+          744628,
           205800
         ],
         "renderer/appearance/media/editions/scp-mark.png": [
-          717383,
+          950428,
           9101
         ],
         "renderer/appearance/media/editions/scp-rail.png": [
-          726484,
+          959529,
           18934
         ],
         "renderer/appearance/media/editions/scp-stage.png": [
-          745418,
+          978463,
           164857
         ],
         "renderer/appearance/media/editions/scp-seal.png": [
-          910275,
+          1143320,
           10308
         ],
         "renderer/appearance/media/editions/scp-rope.png": [
-          920583,
+          1153628,
           259
         ],
         "renderer/appearance/themes/scp.css": [
-          920842,
-          14206
+          1153887,
+          15537
         ],
         "radio/audio/scp-existence.ogg": [
-          935048,
+          1169424,
           4208284
         ],
         "radio/audio/scp-light.ogg": [
-          5143332,
+          5377708,
           1258371
         ],
         "radio/audio/scp-lab.ogg": [
-          6401703,
+          6636079,
           1560874
         ],
         "renderer/appearance/media/sounds/scp-memory.wav": [
-          7962577,
+          8196953,
           1360122
         ]
       },
       "preview": {
-        "image": "scp-58c702764e6860f49bc75c07b930eb043fac59579ab10eee8c33c7e25fb75b23.webp",
+        "image": "scp-92c1f7859e1fd36aa230d8a6e18b7856c5a14232c9b3cb058d003220c8bc1082.webp",
         "audio": "scp-926b08ce4ba287b0967b1f2d91b4b5a5f772ba20555ff154eab07c943648bc49.wav"
       },
       "hero": "scp-hero.jpg",
@@ -7063,11 +7334,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "scp-58c702764e6860f49bc75c07b930eb043fac59579ab10eee8c33c7e25fb75b23.webp",
+        "image": "scp-92c1f7859e1fd36aa230d8a6e18b7856c5a14232c9b3cb058d003220c8bc1082.webp",
         "area": [
-          39882255,
-          16023180,
-          183157065
+          42561540,
+          41632830,
+          154868130
         ]
       }
     },
@@ -7079,10 +7350,10 @@
       "tone": "dark",
       "base": "#050d16",
       "accent": "#9de8ff",
-      "tag": "themes-interstellar-gargantua-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-interstellar.willtheme",
-      "bytes": 13721786,
-      "sha256": "7f3ce2049a8bcaa2a822cf73161069aa13f52690d89d0954564e47abb5f5f09e",
+      "bytes": 13722325,
+      "sha256": "374853928230a9c57abb7f56d66dcd9a5232c0a07570c84546bcd993886a4ccb",
       "entries": {
         "renderer/appearance/media/editions/interstellar-hero.jpg": [
           0,
@@ -7118,27 +7389,27 @@
         ],
         "renderer/appearance/themes/interstellar.css": [
           1614985,
-          18582
+          19121
         ],
         "radio/audio/interstellar-dayone.ogg": [
-          1633567,
+          1634106,
           3791532
         ],
         "radio/audio/interstellar-cornfield.ogg": [
-          5425099,
+          5425638,
           2429330
         ],
         "radio/audio/interstellar-caution.ogg": [
-          7854429,
+          7854968,
           4778891
         ],
         "renderer/appearance/media/sounds/interstellar-memory.wav": [
-          12633320,
+          12633859,
           1088466
         ]
       },
       "preview": {
-        "image": "interstellar-61aa87242e27ea1f612359b8434cc70e4396c3a3cbd32f110f47d119a567cdd2.webp",
+        "image": "interstellar-8f30d1ff54d3c07d4853050c6df4701eabbe983240e8d2ef491e25219a2c41ce.webp",
         "audio": "interstellar-59e5028caa5516327417c844a1b742991c357ca804f2f800fbe3081853e72234.wav"
       },
       "hero": "interstellar-hero.jpg",
@@ -7208,11 +7479,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "interstellar-61aa87242e27ea1f612359b8434cc70e4396c3a3cbd32f110f47d119a567cdd2.webp",
+        "image": "interstellar-8f30d1ff54d3c07d4853050c6df4701eabbe983240e8d2ef491e25219a2c41ce.webp",
         "area": [
-          2725695,
-          226824795,
-          9512010
+          2258790,
+          227459490,
+          9344220
         ]
       }
     },
@@ -7224,10 +7495,10 @@
       "tone": "dark",
       "base": "#071415",
       "accent": "#9fe5cd",
-      "tag": "themes-threebody-red-coast-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-threebody.willtheme",
-      "bytes": 15419767,
-      "sha256": "91d6b164c32c402b4280e4fcfca10c464c0b60c83b4652569a74c6952c0ae316",
+      "bytes": 15420421,
+      "sha256": "830548a777cca8ae504352b5a2b24915a0865bfb134a4912f05938f70955b53b",
       "entries": {
         "renderer/appearance/media/editions/threebody-hero.jpg": [
           0,
@@ -7263,27 +7534,27 @@
         ],
         "renderer/appearance/themes/threebody.css": [
           605770,
-          18369
+          19023
         ],
         "radio/audio/threebody-lonely.ogg": [
-          624139,
+          624793,
           5903982
         ],
         "radio/audio/threebody-unknown.ogg": [
-          6528121,
+          6528775,
           3686189
         ],
         "radio/audio/threebody-time.ogg": [
-          10214310,
+          10214964,
           3908839
         ],
         "renderer/appearance/media/sounds/threebody-memory.wav": [
-          14123149,
+          14123803,
           1296618
         ]
       },
       "preview": {
-        "image": "threebody-919a97e82e5d837e10bb6514f74d7a36a8d018386404360d46083bb8d82cf67e.webp",
+        "image": "threebody-0fa0d4ec1834f8198f4545a14b44e90df5f5a4056d0d39b5a14e0ef0705f2436.webp",
         "audio": "threebody-cf20fa92ee1f4be02526c8724892404adb5e74c768096e10e5fbe8101a44be4b.wav"
       },
       "hero": "threebody-hero.jpg",
@@ -7352,11 +7623,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "threebody-919a97e82e5d837e10bb6514f74d7a36a8d018386404360d46083bb8d82cf67e.webp",
+        "image": "threebody-0fa0d4ec1834f8198f4545a14b44e90df5f5a4056d0d39b5a14e0ef0705f2436.webp",
         "area": [
-          3254565,
-          234608160,
-          1199775
+          2913375,
+          234391920,
+          1757205
         ]
       }
     },
@@ -7368,66 +7639,66 @@
       "tone": "light",
       "base": "#fff2f6",
       "accent": "#ff72ac",
-      "tag": "themes-powerpuff-heart-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-powerpuff.willtheme",
-      "bytes": 8124940,
-      "sha256": "930c6aed32106e1243e205a4787eb1e468badbe6dfac93f29dceb716a9aa60b8",
+      "bytes": 8171126,
+      "sha256": "ee23efc9b0aebbe8fd24577c363b388fdfc4588cebb7101fa1e555ae479dc428",
       "entries": {
         "renderer/appearance/media/editions/powerpuff-hero.jpg": [
           0,
-          78674
+          124330
         ],
         "renderer/appearance/media/editions/powerpuff-memory.jpg": [
-          78674,
+          124330,
           91872
         ],
         "renderer/appearance/media/editions/powerpuff-queue.jpg": [
-          170546,
+          216202,
           73414
         ],
         "renderer/appearance/media/editions/powerpuff-mark.png": [
-          243960,
+          289616,
           11079
         ],
         "renderer/appearance/media/editions/powerpuff-rail.png": [
-          255039,
+          300695,
           34931
         ],
         "renderer/appearance/media/editions/powerpuff-stage.png": [
-          289970,
+          335626,
           178646
         ],
         "renderer/appearance/media/editions/powerpuff-seal.png": [
-          468616,
+          514272,
           36468
         ],
         "renderer/appearance/media/editions/powerpuff-rope.png": [
-          505084,
+          550740,
           166
         ],
         "renderer/appearance/themes/powerpuff.css": [
-          505250,
-          18418
+          550906,
+          18948
         ],
         "radio/audio/powerpuff-intro.ogg": [
-          523668,
+          569854,
           1214889
         ],
         "radio/audio/powerpuff-ending.ogg": [
-          1738557,
+          1784743,
           2305976
         ],
         "radio/audio/powerpuff-round.ogg": [
-          4044533,
+          4090719,
           2789081
         ],
         "renderer/appearance/media/sounds/powerpuff-memory.wav": [
-          6833614,
+          6879800,
           1291326
         ]
       },
       "preview": {
-        "image": "powerpuff-e2021b3454b3239469de9b7956f72ab2f66c2678f0f76058c873f1280f419b89.webp",
+        "image": "powerpuff-607a49617fe597f4a822d5657ef23e0ec5d98f80282cf198498fe7cd86a4d2cc.webp",
         "audio": "powerpuff-3e22d5c5e13d03ae87ed5bf03ba5785d58c8f0a4ced47b94febf78d21a0784e7.wav"
       },
       "hero": "powerpuff-hero.jpg",
@@ -7495,11 +7766,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "powerpuff-e2021b3454b3239469de9b7956f72ab2f66c2678f0f76058c873f1280f419b89.webp",
+        "image": "powerpuff-607a49617fe597f4a822d5657ef23e0ec5d98f80282cf198498fe7cd86a4d2cc.webp",
         "area": [
-          204617100,
-          20325285,
-          14120115
+          149665620,
+          17347140,
+          72049740
         ]
       }
     },
@@ -7507,14 +7778,14 @@
       "id": "sanrio",
       "name": "三丽鸥",
       "short": "三丽鸥",
-      "description": "草莓格纹围着伙伴们的草地合影。点击看凯蒂猫挥手，听动画片头。电台收录《KAWAII FESTIVAL》等 3 首歌。",
+      "description": "草莓格纹围着伙伴们的草地合影。点击看美乐蒂和酷洛米贴脸合照，听动画片头。电台收录《KAWAII FESTIVAL》等 3 首歌。",
       "tone": "light",
       "base": "#fff8f2",
       "accent": "#ff928f",
-      "tag": "themes-sanrio-strawberry-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-sanrio.willtheme",
-      "bytes": 13792281,
-      "sha256": "28069b8b793bb541a82c693eb6285be2df8bcffeaff3e0b3f724a7c8c3d3b71d",
+      "bytes": 13895657,
+      "sha256": "b1fa290f464e2b49c01ece6d2df0ba49daa91a597febc1b9dea4ab4433541caa",
       "entries": {
         "renderer/appearance/media/editions/sanrio-hero.jpg": [
           0,
@@ -7522,55 +7793,55 @@
         ],
         "renderer/appearance/media/editions/sanrio-memory.jpg": [
           147893,
-          76027
+          178882
         ],
         "renderer/appearance/media/editions/sanrio-queue.jpg": [
-          223920,
+          326775,
           333988
         ],
         "renderer/appearance/media/editions/sanrio-mark.png": [
-          557908,
+          660763,
           9150
         ],
         "renderer/appearance/media/editions/sanrio-rail.png": [
-          567058,
+          669913,
           43413
         ],
         "renderer/appearance/media/editions/sanrio-stage.png": [
-          610471,
+          713326,
           155560
         ],
         "renderer/appearance/media/editions/sanrio-seal.png": [
-          766031,
+          868886,
           26716
         ],
         "renderer/appearance/media/editions/sanrio-rope.png": [
-          792747,
+          895602,
           151
         ],
         "renderer/appearance/themes/sanrio.css": [
-          792898,
-          18068
+          895753,
+          18589
         ],
         "radio/audio/sanrio-festival.ogg": [
-          810966,
+          914342,
           3089126
         ],
         "radio/audio/sanrio-cinnamon.ogg": [
-          3900092,
+          4003468,
           4658135
         ],
         "radio/audio/sanrio-melody.ogg": [
-          8558227,
+          8661603,
           3926852
         ],
         "renderer/appearance/media/sounds/sanrio-memory.wav": [
-          12485079,
+          12588455,
           1307202
         ]
       },
       "preview": {
-        "image": "sanrio-873d0d32e3659b6448c7c364dbf7489e3a5f2e08cb23d9dc4d60b1603391b509.webp",
+        "image": "sanrio-4cda8ce64dba1cfb2cad154ab0a1655e64383b65730edc2f155e06fee8841f35.webp",
         "audio": "sanrio-6612d1ba326b2ce4b5027b91d11d0abb4046fc571353e3946d0f59da932d5c70.wav"
       },
       "hero": "sanrio-hero.jpg",
@@ -7645,11 +7916,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "sanrio-873d0d32e3659b6448c7c364dbf7489e3a5f2e08cb23d9dc4d60b1603391b509.webp",
+        "image": "sanrio-4cda8ce64dba1cfb2cad154ab0a1655e64383b65730edc2f155e06fee8841f35.webp",
         "area": [
-          186491955,
-          33342270,
-          19228275
+          181020165,
+          33277755,
+          24764580
         ]
       }
     },
@@ -7687,10 +7958,10 @@
       "tone": "dark",
       "base": "#0e302b",
       "accent": "#ffcb75",
-      "tag": "themes-christmas-village-20261204",
+      "tag": "themes-repair-20261205",
       "file": "Will-Theme-christmas.willtheme",
-      "bytes": 11443947,
-      "sha256": "d40e85809af80017921af2bfcf4d5865716400ee90c9cd99c45f36d55ac7aac8",
+      "bytes": 11444477,
+      "sha256": "4a4f62e8b9d6118690bef31bf657feb5609c102ff576b1798a57b77bc2810098",
       "entries": {
         "renderer/appearance/media/editions/christmas-hero.jpg": [
           0,
@@ -7726,27 +7997,27 @@
         ],
         "renderer/appearance/themes/christmas.css": [
           1871699,
-          19078
+          19608
         ],
         "radio/audio/christmas-bells.ogg": [
-          1890777,
+          1891307,
           2575834
         ],
         "radio/audio/christmas-wish.ogg": [
-          4466611,
+          4467141,
           3057849
         ],
         "radio/audio/christmas-night.ogg": [
-          7524460,
+          7524990,
           2758697
         ],
         "renderer/appearance/media/sounds/christmas-memory.wav": [
-          10283157,
+          10283687,
           1160790
         ]
       },
       "preview": {
-        "image": "christmas-81c04ce78437a91ed9f58638137bbcc705a9cc63cf1906411a9112eecb78b81a.webp",
+        "image": "christmas-e662d87335578a381351d963f55c8541dd0c1f498866bbf23e9d77f7f2233785.webp",
         "audio": "christmas-b0e99240580cb254e40af02c1650a08f7b7ad52ab612913df6e199ff301eca54.wav"
       },
       "hero": "christmas-hero.jpg",
@@ -7781,11 +8052,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "christmas-81c04ce78437a91ed9f58638137bbcc705a9cc63cf1906411a9112eecb78b81a.webp",
+        "image": "christmas-e662d87335578a381351d963f55c8541dd0c1f498866bbf23e9d77f7f2233785.webp",
         "area": [
-          26081910,
-          211008165,
-          1972425
+          25650195,
+          211425090,
+          1987215
         ]
       }
     }
