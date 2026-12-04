@@ -8586,6 +8586,170 @@
           "seconds": 599
         }
       ]
+    },
+    {
+      "id": "queen",
+      "name": "Queen · 温布利之声",
+      "short": "Queen",
+      "description": "Freddie 握拳唱起《Radio Ga Ga》，拳头正对舞台灯光。酒红色舞台两边是 Queen 徽章和他的半截麦架。点击听两轮「Ay-Oh」领唱与回应，两侧追光交替亮起。电台按当晚顺序收录六首现场曲目。",
+      "categories": [
+        "音乐"
+      ],
+      "colors": [
+        "金色",
+        "红色",
+        "黑色"
+      ],
+      "tags": [
+        "Queen",
+        "皇后乐队",
+        "Freddie Mercury",
+        "弗雷迪",
+        "牙叔",
+        "Live Aid",
+        "1985",
+        "温布利",
+        "Wembley",
+        "摇滚",
+        "Ay-Oh",
+        "Radio Ga Ga",
+        "Bohemian Rhapsody",
+        "波西米亚狂想曲",
+        "We Will Rock You",
+        "We Are the Champions",
+        "深色"
+      ],
+      "tone": "dark",
+      "base": "#190e19",
+      "accent": "#ffd687",
+      "tag": "themes-queen-20261205",
+      "file": "Will-Theme-queen.willtheme",
+      "bytes": 58351236,
+      "sha256": "28dcbdf9fde92d78d77d048adb90044552d2e7318372d39774372c98a587ddf5",
+      "entries": {
+        "renderer/appearance/themes/queen.css": [
+          0,
+          19887
+        ],
+        "renderer/appearance/media/editions/queen-stage.png": [
+          19887,
+          766632
+        ],
+        "renderer/appearance/media/editions/queen-pulse.png": [
+          786519,
+          837202
+        ],
+        "renderer/appearance/media/editions/queen-rail.png": [
+          1623721,
+          139967
+        ],
+        "renderer/appearance/media/editions/queen-mark.png": [
+          1763688,
+          11411
+        ],
+        "renderer/appearance/media/editions/queen-seal.png": [
+          1775099,
+          12876
+        ],
+        "renderer/appearance/media/editions/queen-rope.png": [
+          1787975,
+          332
+        ],
+        "renderer/appearance/media/editions/queen-hero.jpg": [
+          1788307,
+          96857
+        ],
+        "renderer/appearance/media/editions/queen-queue.jpg": [
+          1885164,
+          77344
+        ],
+        "renderer/appearance/media/editions/queen-story.webp": [
+          1962508,
+          6373314
+        ],
+        "renderer/appearance/media/editions/queen-memory.jpg": [
+          8335822,
+          90616
+        ],
+        "renderer/appearance/media/sounds/queen-cue.wav": [
+          8426438,
+          1305438
+        ],
+        "radio/audio/queen-bohemian.mp3": [
+          9731876,
+          6042688
+        ],
+        "radio/audio/queen-radio.mp3": [
+          15774564,
+          11149104
+        ],
+        "radio/audio/queen-hammer.mp3": [
+          26923668,
+          11337186
+        ],
+        "radio/audio/queen-crazy.mp3": [
+          38260854,
+          8602688
+        ],
+        "radio/audio/queen-rock.mp3": [
+          46863542,
+          2976957
+        ],
+        "radio/audio/queen-champions.mp3": [
+          49840499,
+          8510737
+        ]
+      },
+      "preview": {
+        "image": "queen-87794633e2b6f3facf4e9d2ddd08286d8cc530598fbe43a533433feb87fc2433.webp",
+        "audio": "queen-ddbf55f9b1f8422d00efda3eea498f4a43c530f6c3ed3fee8d30defd43f7d557.wav"
+      },
+      "hero": "queen-hero.jpg",
+      "cue": "queen-cue.wav",
+      "tracks": [
+        {
+          "id": "queen-bohemian",
+          "file": "queen-bohemian.mp3",
+          "title": "Bohemian Rhapsody",
+          "artist": "Queen · Live Aid 1985",
+          "seconds": 151
+        },
+        {
+          "id": "queen-radio",
+          "file": "queen-radio.mp3",
+          "title": "Radio Ga Ga",
+          "artist": "Queen · Live Aid 1985",
+          "seconds": 279
+        },
+        {
+          "id": "queen-hammer",
+          "file": "queen-hammer.mp3",
+          "title": "Hammer to Fall",
+          "artist": "Queen · Live Aid 1985",
+          "seconds": 283
+        },
+        {
+          "id": "queen-crazy",
+          "file": "queen-crazy.mp3",
+          "title": "Crazy Little Thing Called Love",
+          "artist": "Queen · Live Aid 1985",
+          "seconds": 215
+        },
+        {
+          "id": "queen-rock",
+          "file": "queen-rock.mp3",
+          "title": "We Will Rock You",
+          "artist": "Queen · Live Aid 1985",
+          "seconds": 74
+        },
+        {
+          "id": "queen-champions",
+          "file": "queen-champions.mp3",
+          "title": "We Are the Champions",
+          "artist": "Queen · Live Aid 1985",
+          "seconds": 213
+        }
+      ]
     }
   ]
 }
