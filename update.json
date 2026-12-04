@@ -10,15 +10,15 @@
       {
         "name": "WillImageGenerator-Setup-x64.exe",
         "state": "uploaded",
-        "size": 189170688,
-        "digest": "sha256:bb8f6ecc7797238dc6fe49878e95f57839064f346dd0183f039ff807259197da",
+        "size": 189185536,
+        "digest": "sha256:038274b0e57d1da05d4e0ea2a691fbc88ebb7fd0a22adf921a75164ef55df8c3",
         "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.9/WillImageGenerator-Setup-x64.exe"
       },
       {
         "name": "WillImageGenerator-Setup-x64.exe.sha256.txt",
         "state": "uploaded",
         "size": 99,
-        "digest": "sha256:d90177980f05eaf2c7bd950cca3451e5b7c85f38a42782759a9a01cc159c35c3",
+        "digest": "sha256:e82affc7c96a43bd6e87cb0350dad19641a6ed0b4ce37598bf0ddb598521dc28",
         "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.9/WillImageGenerator-Setup-x64.exe.sha256.txt"
       }
     ]
