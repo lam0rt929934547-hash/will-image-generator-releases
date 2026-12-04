@@ -4558,6 +4558,102 @@
           "seconds": 238
         }
       ]
+    },
+    {
+      "id": "ichigo",
+      "name": "死神 · 一护",
+      "short": "一护",
+      "description": "死神代行。点击一护，在千本樱中卍解，播放日语原声。电台收录《＊〜アスタリスク〜》《D-tecnoLife》《Rolling Star》。",
+      "tone": "dark",
+      "base": "#181716",
+      "accent": "#ffa62f",
+      "tag": "themes-ichigo-bankai-20261204",
+      "file": "Will-Theme-ichigo.willtheme",
+      "bytes": 14325718,
+      "sha256": "38f4ace49d1fa4777e13e21c9a5ca022815ecd323a046aaf87d52c13bbb3c8f2",
+      "entries": {
+        "renderer/appearance/media/editions/ichigo-hero.jpg": [
+          0,
+          110071
+        ],
+        "renderer/appearance/media/editions/ichigo-bankai.jpg": [
+          110071,
+          88129
+        ],
+        "renderer/appearance/media/editions/ichigo-queue.jpg": [
+          198200,
+          109914
+        ],
+        "renderer/appearance/media/editions/ichigo-mark.png": [
+          308114,
+          9825
+        ],
+        "renderer/appearance/media/editions/ichigo-rail.png": [
+          317939,
+          22719
+        ],
+        "renderer/appearance/media/editions/ichigo-stage.png": [
+          340658,
+          232657
+        ],
+        "renderer/appearance/media/editions/ichigo-seal.png": [
+          573315,
+          13405
+        ],
+        "renderer/appearance/media/editions/ichigo-rope.png": [
+          586720,
+          211
+        ],
+        "renderer/appearance/themes/ichigo.css": [
+          586931,
+          13646
+        ],
+        "radio/audio/ichigo-asterisk.ogg": [
+          600577,
+          4703974
+        ],
+        "radio/audio/ichigo-d-tecnolife.ogg": [
+          5304551,
+          4357083
+        ],
+        "radio/audio/ichigo-rolling-star.ogg": [
+          9661634,
+          3676166
+        ],
+        "renderer/appearance/media/sounds/ichigo-bankai.wav": [
+          13337800,
+          987918
+        ]
+      },
+      "preview": {
+        "image": "ichigo-66f9c76b9963a76248304d40e3589c4f60d9ccf0d424a56e9c30a83924984984.webp",
+        "audio": "ichigo-a2fd5fd0941c80a0045979823688258726c5b5ed6f5460810ea12cd339a55310.wav"
+      },
+      "hero": "ichigo-hero.jpg",
+      "cue": "ichigo-bankai.wav",
+      "tracks": [
+        {
+          "id": "ichigo-asterisk",
+          "file": "ichigo-asterisk.ogg",
+          "title": "＊〜アスタリスク〜",
+          "artist": "ORANGE RANGE",
+          "seconds": 253
+        },
+        {
+          "id": "ichigo-d-tecnolife",
+          "file": "ichigo-d-tecnolife.ogg",
+          "title": "D-tecnoLife",
+          "artist": "UVERworld",
+          "seconds": 231
+        },
+        {
+          "id": "ichigo-rolling-star",
+          "file": "ichigo-rolling-star.ogg",
+          "title": "Rolling Star",
+          "artist": "YUI",
+          "seconds": 188
+        }
+      ]
     }
   ]
 }
