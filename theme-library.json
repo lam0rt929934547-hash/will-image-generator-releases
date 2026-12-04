@@ -4654,6 +4654,102 @@
           "seconds": 188
         }
       ]
+    },
+    {
+      "id": "kimetsu",
+      "name": "鬼灭之刃",
+      "short": "鬼灭",
+      "description": "无限城 · 点击主画面触发火之神神乐。电台收录《紅蓮華》《残響散歌》《絆ノ奇跡》。",
+      "tone": "dark",
+      "base": "#170f10",
+      "accent": "#ffb958",
+      "tag": "themes-kimetsu-hinokami-20261204",
+      "file": "Will-Theme-kimetsu.willtheme",
+      "bytes": 15717392,
+      "sha256": "1c283a48719c527f877fe42bb87bc02678dd194d8c93c63137c90e0f35ba78bc",
+      "entries": {
+        "renderer/appearance/media/editions/kimetsu-hero.jpg": [
+          0,
+          323509
+        ],
+        "renderer/appearance/media/editions/kimetsu-hinokami.jpg": [
+          323509,
+          190359
+        ],
+        "renderer/appearance/media/editions/kimetsu-queue.jpg": [
+          513868,
+          134975
+        ],
+        "renderer/appearance/media/editions/kimetsu-mark.png": [
+          648843,
+          10514
+        ],
+        "renderer/appearance/media/editions/kimetsu-rail.png": [
+          659357,
+          44826
+        ],
+        "renderer/appearance/media/editions/kimetsu-stage.png": [
+          704183,
+          1087759
+        ],
+        "renderer/appearance/media/editions/kimetsu-seal.png": [
+          1791942,
+          67065
+        ],
+        "renderer/appearance/media/editions/kimetsu-rope.png": [
+          1859007,
+          185
+        ],
+        "renderer/appearance/themes/kimetsu.css": [
+          1859192,
+          15895
+        ],
+        "radio/audio/kimetsu-gurenge.ogg": [
+          1875087,
+          4630652
+        ],
+        "radio/audio/kimetsu-zankyo.ogg": [
+          6505739,
+          3575993
+        ],
+        "radio/audio/kimetsu-kizuna.ogg": [
+          10081732,
+          4718302
+        ],
+        "renderer/appearance/media/sounds/kimetsu-hinokami.wav": [
+          14800034,
+          917358
+        ]
+      },
+      "preview": {
+        "image": "kimetsu-0f360868a7684a4b130e745de3119cb213d8bc530fde419e547d66adcf467297.webp",
+        "audio": "kimetsu-61f9235a2b0197ff10534ba9fdab1c1cf430be126fffea92772085b33b0a1703.wav"
+      },
+      "hero": "kimetsu-hero.jpg",
+      "cue": "kimetsu-hinokami.wav",
+      "tracks": [
+        {
+          "id": "kimetsu-gurenge",
+          "file": "kimetsu-gurenge.ogg",
+          "title": "紅蓮華",
+          "artist": "LiSA",
+          "seconds": 235
+        },
+        {
+          "id": "kimetsu-zankyo",
+          "file": "kimetsu-zankyo.ogg",
+          "title": "残響散歌",
+          "artist": "Aimer",
+          "seconds": 181
+        },
+        {
+          "id": "kimetsu-kizuna",
+          "file": "kimetsu-kizuna.ogg",
+          "title": "絆ノ奇跡",
+          "artist": "MAN WITH A MISSION × milet",
+          "seconds": 219
+        }
+      ]
     }
   ]
 }
