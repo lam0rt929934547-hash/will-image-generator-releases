@@ -1454,14 +1454,14 @@
       "id": "gojo",
       "name": "咒术回战 · 五条悟",
       "short": "五条悟",
-      "description": "眼罩掠过，苍蓝光环打开。画面停在第 221 话那句「会赢的」和五条悟的笑容上。保留日语原声与三首电台曲。",
+      "description": "动画第七集，五条悟摘下眼罩，抬眼轻笑。点击后苍蓝光环从瞳孔展开，定格在他结印的瞬间。保留「领域展开·无量空处」日语原声和三首电台曲。",
       "tone": "dark",
-      "base": "#10182a",
-      "accent": "#a1dcff",
-      "tag": "themes-still-reveals-20261203",
+      "base": "#0a1020",
+      "accent": "#78e5fc",
+      "tag": "themes-gojo-episode07-20261204",
       "file": "Will-Theme-gojo.willtheme",
-      "bytes": 16392049,
-      "sha256": "b9ba231075b93b159718e1e5fb1cfbd88832602c88dc265656311a91fc4e5718",
+      "bytes": 17457312,
+      "sha256": "eb09754edaa7d17f5bfc1f0176c76138919a338603fe6996fb53b13f2abd8644",
       "entries": {
         "radio/audio/gojo-hollow-purple.ogg": [
           0,
@@ -1481,31 +1481,31 @@
         ],
         "renderer/appearance/media/editions/gojo-hero.jpg": [
           11613755,
-          80282
+          48552
         ],
         "renderer/appearance/media/sounds/gojo-domain.wav": [
-          11694037,
+          11662307,
           1761358
         ],
         "renderer/appearance/media/editions/gojo-portrait.webp": [
-          13455395,
-          43746
+          13423665,
+          102074
         ],
         "renderer/appearance/media/editions/gojo-living.webp": [
-          13499141,
-          2669626
+          13525739,
+          3850230
         ],
-        "renderer/appearance/media/editions/gojo-victory.jpg": [
-          16168767,
-          211345
+        "renderer/appearance/media/editions/gojo-muryo.jpg": [
+          17375969,
+          69801
         ],
         "renderer/appearance/themes/gojo.css": [
-          16380112,
-          11937
+          17445770,
+          11542
         ]
       },
       "preview": {
-        "image": "gojo-5e4ff94c864524a78f2d168bc523729f2f9cde47006d355285622c78a5ed7dd1.webp",
+        "image": "gojo-57dbf4e7f8d056f64100ac7b1b61ecdf68142e6b077bf2177423786f6918d5b4.webp",
         "audio": "gojo-e0b8ce197c5d28f8c94eaace9029cced8b14c85cd5023d04ebde291d3fcd714f.wav"
       },
       "hero": "gojo-portrait.webp",
