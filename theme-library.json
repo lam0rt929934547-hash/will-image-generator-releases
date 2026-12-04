@@ -6135,6 +6135,123 @@
         "诺兰",
         "Hans Zimmer"
       ]
+    },
+    {
+      "id": "threebody",
+      "name": "三体",
+      "short": "三体",
+      "description": "红岸回声 · 警告你们，不要回答！不要回答！不要回答！ 电台收录《永恒孤独》《The Day of Unknown》《A Matter of Time》。",
+      "tone": "dark",
+      "base": "#071415",
+      "accent": "#9fe5cd",
+      "tag": "themes-threebody-red-coast-20261204",
+      "file": "Will-Theme-threebody.willtheme",
+      "bytes": 15419767,
+      "sha256": "91d6b164c32c402b4280e4fcfca10c464c0b60c83b4652569a74c6952c0ae316",
+      "entries": {
+        "renderer/appearance/media/editions/threebody-hero.jpg": [
+          0,
+          106379
+        ],
+        "renderer/appearance/media/editions/threebody-memory.jpg": [
+          106379,
+          45420
+        ],
+        "renderer/appearance/media/editions/threebody-queue.jpg": [
+          151799,
+          103618
+        ],
+        "renderer/appearance/media/editions/threebody-mark.png": [
+          255417,
+          16074
+        ],
+        "renderer/appearance/media/editions/threebody-rail.png": [
+          271491,
+          21474
+        ],
+        "renderer/appearance/media/editions/threebody-stage.png": [
+          292965,
+          295075
+        ],
+        "renderer/appearance/media/editions/threebody-seal.png": [
+          588040,
+          17507
+        ],
+        "renderer/appearance/media/editions/threebody-rope.png": [
+          605547,
+          223
+        ],
+        "renderer/appearance/themes/threebody.css": [
+          605770,
+          18369
+        ],
+        "radio/audio/threebody-lonely.ogg": [
+          624139,
+          5903982
+        ],
+        "radio/audio/threebody-unknown.ogg": [
+          6528121,
+          3686189
+        ],
+        "radio/audio/threebody-time.ogg": [
+          10214310,
+          3908839
+        ],
+        "renderer/appearance/media/sounds/threebody-memory.wav": [
+          14123149,
+          1296618
+        ]
+      },
+      "preview": {
+        "image": "threebody-919a97e82e5d837e10bb6514f74d7a36a8d018386404360d46083bb8d82cf67e.webp",
+        "audio": "threebody-cf20fa92ee1f4be02526c8724892404adb5e74c768096e10e5fbe8101a44be4b.wav"
+      },
+      "hero": "threebody-hero.jpg",
+      "cue": "threebody-memory.wav",
+      "tracks": [
+        {
+          "id": "threebody-lonely",
+          "file": "threebody-lonely.ogg",
+          "title": "永恒孤独",
+          "artist": "周深",
+          "seconds": 305
+        },
+        {
+          "id": "threebody-unknown",
+          "file": "threebody-unknown.ogg",
+          "title": "The Day of Unknown",
+          "artist": "陈雪燃",
+          "seconds": 198
+        },
+        {
+          "id": "threebody-time",
+          "file": "threebody-time.ogg",
+          "title": "A Matter of Time",
+          "artist": "Alexandra Lilly",
+          "seconds": 212
+        }
+      ],
+      "categories": [
+        "影视",
+        "奇幻科幻"
+      ],
+      "colors": [
+        "黑色",
+        "青色",
+        "绿色"
+      ],
+      "tags": [
+        "三体",
+        "Three-Body",
+        "三体电视剧",
+        "刘慈欣",
+        "红岸基地",
+        "叶文洁",
+        "不要回答",
+        "监听员",
+        "红岸回声",
+        "周深"
+      ]
     }
   ]
 }
