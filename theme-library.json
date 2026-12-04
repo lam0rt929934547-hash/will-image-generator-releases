@@ -1398,14 +1398,42 @@
       "id": "milkfrog",
       "name": "奶蛙 · 偷看俱乐部",
       "short": "奶蛙",
-      "description": "点一下中央的奶蛙，火箭、打碟台、奶茶摊和泡泡浴里的伙伴都会跟着捧腹大笑，连队列和输入框里的小奶蛙也同步笑起来。电台收录《池边放空》等 5 首。",
+      "description": "中央的奶蛙悄悄转动眼睛。旁边有的在打碟，有的捧着奶茶，有的已经靠着月亮睡着了。点一下，14 只奶蛙一起捧腹大笑，3.8 秒后各自回到原来的姿势。电台保留《池边放空》等 5 首。",
+      "categories": [
+        "动物",
+        "治愈"
+      ],
+      "colors": [
+        "黄色",
+        "绿色",
+        "米色"
+      ],
+      "tags": [
+        "奶龙",
+        "表情包",
+        "偷看",
+        "大笑",
+        "奶蛙",
+        "治愈",
+        "青蛙",
+        "Nailong",
+        "奶隆",
+        "小黄龙",
+        "黄胖子",
+        "奶龙表情包",
+        "搞笑",
+        "可爱",
+        "Sneaky Snitch",
+        "Fluffing a Duck",
+        "浅色"
+      ],
       "tone": "light",
       "base": "#fff3bc",
       "accent": "#315b32",
-      "tag": "themes-repair-20261205",
+      "tag": "themes-milkfrog-peek-20261205",
       "file": "Will-Theme-milkfrog.willtheme",
-      "bytes": 11224092,
-      "sha256": "00d8d610ea828fe05fe53b1761a3c0fdf2a7dd823e55cef5a8c6701e01acadeb",
+      "bytes": 11292951,
+      "sha256": "96921f6ce6d6611eacc617a5bbe02ff1e4d7692d8de778380c35e51d2e0d13ef",
       "entries": {
         "radio/audio/pond-interlude.ogg": [
           0,
@@ -1429,152 +1457,120 @@
         ],
         "renderer/appearance/media/editions/milkfrog-home.webp": [
           7662684,
-          43636
+          10926
         ],
         "renderer/appearance/media/editions/milkfrog-laugh.webp": [
-          7706320,
+          7673610,
           275278
         ],
         "renderer/appearance/media/sounds/milkfrog-laugh.wav": [
-          7981598,
+          7948888,
           335238
         ],
         "renderer/appearance/media/editions/milkfrog-decor-cheer.png": [
-          8316836,
-          94322
+          8284126,
+          52493
         ],
         "renderer/appearance/media/editions/milkfrog-decor-peace.png": [
-          8411158,
-          104046
+          8336619,
+          78016
         ],
         "renderer/appearance/media/editions/milkfrog-decor-sleep.png": [
-          8515204,
-          99383
+          8414635,
+          61012
         ],
         "renderer/appearance/media/editions/milkfrog-decor-cup.png": [
-          8614587,
-          74597
+          8475647,
+          47610
         ],
         "renderer/appearance/media/editions/milkfrog-decor-bath.png": [
-          8689184,
-          90649
+          8523257,
+          80069
         ],
         "renderer/appearance/media/editions/milkfrog-decor-proud.png": [
-          8779833,
-          75678
+          8603326,
+          47366
         ],
         "renderer/appearance/media/editions/milkfrog-decor-read.png": [
-          8855511,
-          100117
+          8650692,
+          113495
         ],
         "renderer/appearance/media/editions/milkfrog-decor-yawn.png": [
-          8955628,
-          113517
+          8764187,
+          112296
         ],
         "renderer/appearance/media/editions/milkfrog-decor-notes.png": [
-          9069145,
-          144922
+          8876483,
+          120592
         ],
         "renderer/appearance/media/editions/milkfrog-decor-blink.png": [
-          9214067,
-          167964
+          8997075,
+          144370
         ],
         "renderer/appearance/media/editions/milkfrog-decor-shy.png": [
-          9382031,
-          176379
+          9141445,
+          136865
         ],
         "renderer/appearance/themes/milkfrog.css": [
-          9558410,
-          10938
+          9278310,
+          13190
         ],
         "renderer/appearance/media/editions/milkfrog-sync-bath.webp": [
-          9569348,
+          9291500,
           124972
         ],
         "renderer/appearance/media/editions/milkfrog-sync-blink.webp": [
-          9694320,
+          9416472,
           97714
         ],
         "renderer/appearance/media/editions/milkfrog-sync-cheer.webp": [
-          9792034,
+          9514186,
           127056
         ],
         "renderer/appearance/media/editions/milkfrog-sync-cup.webp": [
-          9919090,
+          9641242,
           80910
         ],
         "renderer/appearance/media/editions/milkfrog-sync-notes.webp": [
-          10000000,
+          9722152,
           202032
         ],
         "renderer/appearance/media/editions/milkfrog-sync-peace.webp": [
-          10202032,
+          9924184,
           218982
         ],
         "renderer/appearance/media/editions/milkfrog-sync-proud.webp": [
-          10421014,
+          10143166,
           165246
         ],
         "renderer/appearance/media/editions/milkfrog-sync-read.webp": [
-          10586260,
+          10308412,
           209114
         ],
         "renderer/appearance/media/editions/milkfrog-sync-shy.webp": [
-          10795374,
+          10517526,
           100190
         ],
         "renderer/appearance/media/editions/milkfrog-sync-sleep.webp": [
-          10895564,
+          10617716,
           140252
         ],
         "renderer/appearance/media/editions/milkfrog-sync-yawn.webp": [
-          11035816,
+          10757968,
           188276
+        ],
+        "renderer/appearance/media/editions/milkfrog-decor-badge.png": [
+          10946244,
+          173743
+        ],
+        "renderer/appearance/media/editions/milkfrog-decor-egg.png": [
+          11119987,
+          172964
         ]
       },
       "preview": {
-        "image": "milkfrog-4ec620bbf681053445a1d186bf08d2369bac7c23b440c8dcacc21dfbeffd9738.webp",
+        "image": "milkfrog-9cb57dbda007dfc6c298049bdba725ab22f8c514b06cb7be1ce4d1f0d46656ae.webp",
         "audio": "milkfrog-4bad86d7b1ca5f434040fcec6bc6408b31c1ada62d6638ebde9fda2e1c9bad2f.wav"
-      },
-      "categories": [
-        "动物",
-        "治愈"
-      ],
-      "colors": [
-        "暖色"
-      ],
-      "tags": [
-        "奶龙",
-        "表情包",
-        "偷看",
-        "大笑",
-        "奶蛙",
-        "治愈",
-        "青蛙",
-        "Nailong",
-        "奶隆",
-        "小黄龙",
-        "黄胖子",
-        "奶龙表情包",
-        "搞笑",
-        "可爱",
-        "Sneaky Snitch",
-        "Fluffing a Duck",
-        "浅色"
-      ],
-      "paletteColors": [
-        "黄色",
-        "绿色",
-        "米色"
-      ],
-      "colorProfile": {
-        "method": 1,
-        "image": "milkfrog-4ec620bbf681053445a1d186bf08d2369bac7c23b440c8dcacc21dfbeffd9738.webp",
-        "area": [
-          221970360,
-          14564070,
-          2528070
-        ]
       }
     },
     {
