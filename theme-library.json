@@ -4438,6 +4438,102 @@
           "seconds": 299
         }
       ]
+    },
+    {
+      "id": "naruto",
+      "name": "火影忍者 · 鸣人",
+      "short": "鸣人",
+      "description": "木叶黄昏。点击鸣人，红袍仙人归来，响起「这就是我的忍道」日语原声。电台收录《青鸟》《Sign》《シルエット》。",
+      "tone": "dark",
+      "base": "#1c1822",
+      "accent": "#ffaf50",
+      "tag": "themes-naruto-sunset-20261204",
+      "file": "Will-Theme-naruto.willtheme",
+      "bytes": 15237611,
+      "sha256": "91661a5a22a930c2921a5af87d6deaf75397de723385390fc38788249c64fcbe",
+      "entries": {
+        "renderer/appearance/media/editions/naruto-hero.jpg": [
+          0,
+          74827
+        ],
+        "renderer/appearance/media/editions/naruto-sage.jpg": [
+          74827,
+          71406
+        ],
+        "renderer/appearance/media/editions/naruto-queue.jpg": [
+          146233,
+          132082
+        ],
+        "renderer/appearance/media/editions/naruto-mark.png": [
+          278315,
+          5878
+        ],
+        "renderer/appearance/media/editions/naruto-rail.png": [
+          284193,
+          24198
+        ],
+        "renderer/appearance/media/editions/naruto-stage.png": [
+          308391,
+          285112
+        ],
+        "renderer/appearance/media/editions/naruto-seal.png": [
+          593503,
+          20018
+        ],
+        "renderer/appearance/media/editions/naruto-rope.png": [
+          613521,
+          184
+        ],
+        "renderer/appearance/themes/naruto.css": [
+          613705,
+          15001
+        ],
+        "radio/audio/naruto-blue-bird.ogg": [
+          628706,
+          4299997
+        ],
+        "radio/audio/naruto-sign.ogg": [
+          4928703,
+          4721508
+        ],
+        "radio/audio/naruto-silhouette.ogg": [
+          9650211,
+          4659458
+        ],
+        "renderer/appearance/media/sounds/naruto-nindo.wav": [
+          14309669,
+          927942
+        ]
+      },
+      "preview": {
+        "image": "naruto-2dedb2a7e9198ab136c692d4e063ca976da3e2d668bc9462c70427cfe899ed77.webp",
+        "audio": "naruto-fa5d3e19940374f698bd698f707db4a8a59f8277ed8f5eaf346160b23e7acc02.wav"
+      },
+      "hero": "naruto-hero.jpg",
+      "cue": "naruto-nindo.wav",
+      "tracks": [
+        {
+          "id": "naruto-blue-bird",
+          "file": "naruto-blue-bird.ogg",
+          "title": "ブルーバード（青鸟）",
+          "artist": "いきものがかり",
+          "seconds": 214
+        },
+        {
+          "id": "naruto-sign",
+          "file": "naruto-sign.ogg",
+          "title": "Sign",
+          "artist": "FLOW",
+          "seconds": 234
+        },
+        {
+          "id": "naruto-silhouette",
+          "file": "naruto-silhouette.ogg",
+          "title": "シルエット (Silhouette)",
+          "artist": "KANA-BOON",
+          "seconds": 238
+        }
+      ]
     }
   ]
 }
