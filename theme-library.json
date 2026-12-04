@@ -108,10 +108,7 @@
         "治愈"
       ],
       "colors": [
-        "米色",
-        "白色",
-        "粉色",
-        "橙色"
+        "暖色"
       ],
       "tags": [
         "橘猫",
@@ -140,7 +137,22 @@
         "Life of Riley",
         "Monkeys Spinning Monkeys",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "米色",
+        "白色",
+        "粉色",
+        "橙色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "kittens-f1a4f87541591f10b3e9398420f2d37ab49dc09c344fa4a9a21666ff7f24254e.webp",
+        "area": [
+          205934175,
+          2197335,
+          30930990
+        ]
+      }
     },
     {
       "id": "cyber",
@@ -232,10 +244,7 @@
         "游戏"
       ],
       "colors": [
-        "黑色",
-        "红色",
-        "青色",
-        "黄色"
+        "暖色"
       ],
       "tags": [
         "Cyberpunk 2077",
@@ -246,7 +255,22 @@
         "赛博朋克2077",
         "Cyberpunk",
         "NightCity"
-      ]
+      ],
+      "paletteColors": [
+        "黑色",
+        "红色",
+        "青色",
+        "黄色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "cyber-89872fcb7e4bc0d70d3b4d249559814ce5dbeea491567e58b6bee9410762b881.webp",
+        "area": [
+          100659465,
+          88765755,
+          49637280
+        ]
+      }
     },
     {
       "id": "kda",
@@ -339,11 +363,7 @@
         "音乐"
       ],
       "colors": [
-        "紫色",
-        "粉色",
-        "银色",
-        "黑色",
-        "蓝色"
+        "暖色"
       ],
       "tags": [
         "英雄联盟",
@@ -366,7 +386,23 @@
         "K/DA · Seraphine",
         "THE BADDEST",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "紫色",
+        "粉色",
+        "银色",
+        "黑色",
+        "蓝色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "kda-887b51a88a46b7d482f65d21c82a4f126d30b7a583d7659eeafc5897c2a10625.webp",
+        "area": [
+          138972960,
+          89027385,
+          11062155
+        ]
+      }
     },
     {
       "id": "elden",
@@ -475,8 +511,7 @@
         "奇幻科幻"
       ],
       "colors": [
-        "金色",
-        "黑色"
+        "中性色"
       ],
       "tags": [
         "黄金树",
@@ -498,7 +533,20 @@
         "Malenia, Blade of Miquella",
         "Yuka Kitamura",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "金色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "elden-08fcf848f1bfb6035e458dda1c40f7d9d5743755aa7d5df6977fb2fa4e4f4ea6.webp",
+        "area": [
+          113211075,
+          2091765,
+          123759660
+        ]
+      }
     },
     {
       "id": "anpan",
@@ -619,10 +667,7 @@
         "治愈"
       ],
       "colors": [
-        "红色",
-        "橙色",
-        "米色",
-        "黄色"
+        "暖色"
       ],
       "tags": [
         "面包房",
@@ -645,7 +690,22 @@
         "勇気りんりん",
         "アンパンマンたいそう",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "红色",
+        "橙色",
+        "米色",
+        "黄色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "anpan-d43a3278aaa68cee2dabc742d723489d8cd605ddeb8a6e795f0b1d6a6e0dccc9.webp",
+        "area": [
+          230975175,
+          905760,
+          7181565
+        ]
+      }
     },
     {
       "id": "star",
@@ -745,9 +805,7 @@
         "游戏"
       ],
       "colors": [
-        "粉色",
-        "紫色",
-        "蓝色"
+        "中性色"
       ],
       "tags": [
         "英雄联盟",
@@ -767,7 +825,21 @@
         "Porter Robinson",
         "A New Horizon",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "粉色",
+        "紫色",
+        "蓝色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "star-54dc0a11f3f0b6dc81be454ff9f00d8a8517d3b65868e2975abc4e4ab21e4d6a.webp",
+        "area": [
+          71677185,
+          26171925,
+          141213390
+        ]
+      }
     },
     {
       "id": "kitty",
@@ -868,10 +940,7 @@
         "治愈"
       ],
       "colors": [
-        "红色",
-        "粉色",
-        "米色",
-        "白色"
+        "暖色"
       ],
       "tags": [
         "三丽鸥",
@@ -889,7 +958,22 @@
         "Hello, Friend! · Island Adventure",
         "MYLK & Phill Boucher",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "红色",
+        "粉色",
+        "米色",
+        "白色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "kitty-20d63a476b5d9cdc3260cd621b4593df52878b5ff286ef96ea474bb5a097790b.webp",
+        "area": [
+          204026520,
+          6830685,
+          28205295
+        ]
+      }
     },
     {
       "id": "daidai",
@@ -989,8 +1073,7 @@
         "动漫"
       ],
       "colors": [
-        "绿色",
-        "黄色"
+        "冷色"
       ],
       "tags": [
         "猪猪侠",
@@ -1006,7 +1089,20 @@
         "陈洁丽",
         "周游格",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "绿色",
+        "黄色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "daidai-665ce1d68c686dd0e98ff7e8d85d17a733f47805bb669177ff6b8d0ae2aef647.webp",
+        "area": [
+          20769495,
+          144185160,
+          74107845
+        ]
+      }
     },
     {
       "id": "hawkins",
@@ -1151,8 +1247,7 @@
         "奇幻科幻"
       ],
       "colors": [
-        "红色",
-        "黑色"
+        "冷色"
       ],
       "tags": [
         "霍金斯",
@@ -1175,7 +1270,20 @@
         "Kyle Dixon & Michael Stein",
         "Kids",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "红色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "hawkins-f7c95f5ca4b136f3ff3239676472cde0155f7a31a8cb2d98b64e890e6228097c.webp",
+        "area": [
+          46336560,
+          189133755,
+          3592185
+        ]
+      }
     },
     {
       "id": "pochacco",
@@ -1241,9 +1349,7 @@
         "体育"
       ],
       "colors": [
-        "绿色",
-        "白色",
-        "米色"
+        "冷色"
       ],
       "tags": [
         "三丽鸥",
@@ -1264,7 +1370,21 @@
         "小狗",
         "Life of Riley",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "绿色",
+        "白色",
+        "米色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "pochacco-79d210edd86393ae143ba8e8f8e56a058716229be8e87a5da9dfa0245ff8f7e4.webp",
+        "area": [
+          115539480,
+          123490635,
+          32385
+        ]
+      }
     },
     {
       "id": "milkfrog",
@@ -1369,9 +1489,7 @@
         "治愈"
       ],
       "colors": [
-        "黄色",
-        "绿色",
-        "米色"
+        "暖色"
       ],
       "tags": [
         "奶龙",
@@ -1391,7 +1509,21 @@
         "Sneaky Snitch",
         "Fluffing a Duck",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "黄色",
+        "绿色",
+        "米色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "milkfrog-101db79b7e08fdae311c5231947a26c82a372b786051851e9eada04a264b68d3.webp",
+        "area": [
+          222207765,
+          6746025,
+          10108710
+        ]
+      }
     },
     {
       "id": "tiga",
@@ -1480,9 +1612,7 @@
         "影视"
       ],
       "colors": [
-        "紫色",
-        "银色",
-        "红色"
+        "冷色"
       ],
       "tags": [
         "光之巨人",
@@ -1500,7 +1630,21 @@
         "V6",
         "毛华锋",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "紫色",
+        "银色",
+        "红色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "tiga-14853338936982136dd7dd1381fc6763fc33146d8085f5e7c5e3a3401ca8a901.webp",
+        "area": [
+          9897570,
+          228096990,
+          1067940
+        ]
+      }
     },
     {
       "id": "ironman",
@@ -1652,8 +1796,7 @@
         "影视"
       ],
       "colors": [
-        "红色",
-        "金色"
+        "中性色"
       ],
       "tags": [
         "漫威",
@@ -1678,7 +1821,20 @@
         "Shoot to Thrill",
         "Black Sabbath",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "红色",
+        "金色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "ironman-434449a063091b06df599154c9eef96283e08770c71a00fe3fc4d6c3d1534500.webp",
+        "area": [
+          104260575,
+          26855580,
+          107946345
+        ]
+      }
     },
     {
       "id": "spiderthree",
@@ -1874,8 +2030,7 @@
         "影视"
       ],
       "colors": [
-        "红色",
-        "蓝色"
+        "冷色"
       ],
       "tags": [
         "漫威",
@@ -1901,7 +2056,20 @@
         "Vindicated",
         "Dashboard Confessional",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "红色",
+        "蓝色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "spiderthree-890e8a03158e75d62a17cf8887d71eebed64bbc20293db256d4ca1a340c69ba3.webp",
+        "area": [
+          15960450,
+          190016310,
+          33085740
+        ]
+      }
     },
     {
       "id": "falcons",
@@ -1988,9 +2156,7 @@
         "体育"
       ],
       "colors": [
-        "绿色",
-        "金色",
-        "黑色"
+        "冷色"
       ],
       "tags": [
         "猎鹰",
@@ -2015,7 +2181,21 @@
         "ESL One Cologne 2017 · Opening Ceremony",
         "TheFatRat",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "绿色",
+        "金色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "falcons-1b2b0d73fbfd6d2c90e61ef102cfa9b52154233910cbe9def740ed454f68c8dd.webp",
+        "area": [
+          35451120,
+          180477525,
+          23133855
+        ]
+      }
     },
     {
       "id": "mane-six",
@@ -2109,9 +2289,7 @@
         "治愈"
       ],
       "colors": [
-        "粉色",
-        "紫色",
-        "多彩"
+        "暖色"
       ],
       "tags": [
         "彩虹小马",
@@ -2135,7 +2313,21 @@
         "六主角",
         "Friendship Is Magic · Theme Song",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "粉色",
+        "紫色",
+        "多彩"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "mane-six-6d1bea81a4b6cf050eac13c112f794d264bd38c9c81ba4efa3f3489b1127f910.webp",
+        "area": [
+          131592240,
+          34824840,
+          72645420
+        ]
+      }
     },
     {
       "id": "makima",
@@ -2201,9 +2393,7 @@
         "动漫"
       ],
       "colors": [
-        "黑色",
-        "白色",
-        "灰色"
+        "中性色"
       ],
       "tags": [
         "电锯人",
@@ -2226,7 +2416,21 @@
         "公安",
         "红色同心环",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "黑色",
+        "白色",
+        "灰色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "makima-e03dfbf363631de2c89f6a1316b94cc9a375706f75468cbc1459798545bdaa54.webp",
+        "area": [
+          8211255,
+          2789445,
+          228061800
+        ]
+      }
     },
     {
       "id": "gojo",
@@ -2331,9 +2535,7 @@
         "动漫"
       ],
       "colors": [
-        "蓝色",
-        "青色",
-        "黑色"
+        "冷色"
       ],
       "tags": [
         "咒术回战",
@@ -2359,7 +2561,21 @@
         "キタニタツヤ",
         "Lady Gaga",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "蓝色",
+        "青色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "gojo-6b7ba42a6c4c0b6e5766946e013d3cd25142312df9a6df7c8616db7b84c5c50d.webp",
+        "area": [
+          46939635,
+          188848155,
+          3274710
+        ]
+      }
     },
     {
       "id": "saitama",
@@ -2472,9 +2688,7 @@
         "动漫"
       ],
       "colors": [
-        "黄色",
-        "红色",
-        "米色"
+        "暖色"
       ],
       "tags": [
         "一拳超人",
@@ -2500,7 +2714,21 @@
         "宮崎 誠",
         "Three Days Grace",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "黄色",
+        "红色",
+        "米色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "saitama-963efc3b708d075a9228cfbb2e4fbe8885baf9b679807e678699caf6ed9b9036.webp",
+        "area": [
+          234811905,
+          2350335,
+          1900260
+        ]
+      }
     },
     {
       "id": "soul-zero",
@@ -2609,9 +2837,7 @@
         "游戏"
       ],
       "colors": [
-        "黑色",
-        "红色",
-        "米色"
+        "中性色"
       ],
       "tags": [
         "武侠",
@@ -2635,7 +2861,21 @@
         "Blaze of Vengeance",
         "张靓颖",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "黑色",
+        "红色",
+        "米色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "soul-zero-4b1f54df337bfa1e0899514f973ea85d9c5405678c04028abedcb63adf84db43.webp",
+        "area": [
+          22941840,
+          20701155,
+          195419505
+        ]
+      }
     },
     {
       "id": "gta-vi",
@@ -2740,9 +2980,7 @@
         "游戏"
       ],
       "colors": [
-        "青色",
-        "紫色",
-        "粉色"
+        "冷色"
       ],
       "tags": [
         "罪恶都市",
@@ -2772,7 +3010,21 @@
         "Out of Touch",
         "Daryl Hall & John Oates",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "青色",
+        "紫色",
+        "粉色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "gta-vi-425ce002ae1bb198224a70115d8f795c52346f794d9858ac130ab02f18ef4421.webp",
+        "area": [
+          42660480,
+          193483290,
+          2918730
+        ]
+      }
     },
     {
       "id": "zhenhuan",
@@ -2866,9 +3118,7 @@
         "影视"
       ],
       "colors": [
-        "粉色",
-        "金色",
-        "米色"
+        "暖色"
       ],
       "tags": [
         "古装",
@@ -2890,7 +3140,21 @@
         "甄嬛傳",
         "Will Theme Radio",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "粉色",
+        "金色",
+        "米色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "zhenhuan-c24f02c3696c13a260921676562a32f8d4710baa9e5e85f6a698ea7c30444a69.webp",
+        "area": [
+          234079800,
+          4336275,
+          646425
+        ]
+      }
     },
     {
       "id": "daenerys",
@@ -2974,9 +3238,7 @@
         "奇幻科幻"
       ],
       "colors": [
-        "黑色",
-        "金色",
-        "银色"
+        "中性色"
       ],
       "tags": [
         "权力的游戏",
@@ -2999,7 +3261,21 @@
         "美剧",
         "Ramin Djawadi",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "黑色",
+        "金色",
+        "银色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "daenerys-b5fa93180b172a9c5c31ab445b5fb0e903a536f326d0ad07f1b70e9d7032a316.webp",
+        "area": [
+          100618155,
+          11076945,
+          127367400
+        ]
+      }
     },
     {
       "id": "harry",
@@ -3200,9 +3476,7 @@
         "奇幻科幻"
       ],
       "colors": [
-        "红色",
-        "金色",
-        "黑色"
+        "暖色"
       ],
       "tags": [
         "霍格沃茨",
@@ -3227,7 +3501,21 @@
         "Harry's Wondrous World",
         "Fawkes the Phoenix",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "红色",
+        "金色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "harry-8daacc2b351c82ad7d643b2a78a6081503909abc9e36112d3500eedf8055c669.webp",
+        "area": [
+          213782055,
+          9304695,
+          15975750
+        ]
+      }
     },
     {
       "id": "genji",
@@ -4329,10 +4617,7 @@
         "游戏"
       ],
       "colors": [
-        "绿色",
-        "紫色",
-        "黑色",
-        "粉色"
+        "冷色"
       ],
       "tags": [
         "守望先锋",
@@ -4357,7 +4642,22 @@
         "Cyber Demon Genji",
         "Adam Burgess",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "绿色",
+        "紫色",
+        "黑色",
+        "粉色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "genji-e3d0367475439a58fd15d6b42c17a9c1ea684c77863fa5b9f97569a184a4b1ff.webp",
+        "area": [
+          44592105,
+          188738760,
+          5731635
+        ]
+      }
     },
     {
       "id": "pikachu",
@@ -4592,9 +4892,7 @@
         "治愈"
       ],
       "colors": [
-        "黄色",
-        "蓝色",
-        "白色"
+        "冷色"
       ],
       "tags": [
         "宝可梦",
@@ -4622,7 +4920,21 @@
         "Jason Paige",
         "タイプ：ワイルド",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "黄色",
+        "蓝色",
+        "白色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "pikachu-83ef08504fb9e46fe4ae7aaef21f3b631d6c2df83ee2e5fe566f104b2163aa25.webp",
+        "area": [
+          37094085,
+          122912295,
+          79056120
+        ]
+      }
     },
     {
       "id": "batman",
@@ -5016,8 +5328,7 @@
         "影视"
       ],
       "colors": [
-        "红色",
-        "黑色"
+        "暖色"
       ],
       "tags": [
         "DC",
@@ -5038,7 +5349,20 @@
         "Michael Giacchino",
         "Can't Fight City Halloween",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "红色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "batman-0f15e92be55076e6d8f68010c38b091860d780e2243a613fa3f7e6a98f867419.webp",
+        "area": [
+          137509515,
+          12246630,
+          89306355
+        ]
+      }
     },
     {
       "id": "jotaro",
@@ -5100,9 +5424,7 @@
         "动漫"
       ],
       "colors": [
-        "黑色",
-        "金色",
-        "紫色"
+        "冷色"
       ],
       "tags": [
         "JOJO",
@@ -5123,7 +5445,21 @@
         "オラオラ",
         "ORA ORA",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "黑色",
+        "金色",
+        "紫色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "jotaro-9901adeea337bc118947fffcbf675f91f1ed4d695b828264868f4f42435c2997.webp",
+        "area": [
+          72660720,
+          148388325,
+          18013455
+        ]
+      }
     },
     {
       "id": "classic-forest",
@@ -5173,9 +5509,7 @@
         "自然"
       ],
       "colors": [
-        "绿色",
-        "白色",
-        "米色"
+        "中性色"
       ],
       "tags": [
         "浅色",
@@ -5201,7 +5535,21 @@
         "极简风",
         "亮色",
         "白天"
-      ]
+      ],
+      "paletteColors": [
+        "绿色",
+        "白色",
+        "米色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "classic-forest-c306be6b62da208c76d068d28a6c8fbb11755dd1dd3e7a685fb3b0a1acd79890.webp",
+        "area": [
+          4000440,
+          19591140,
+          215470920
+        ]
+      }
     },
     {
       "id": "classic-charcoal",
@@ -5251,9 +5599,7 @@
         "自然"
       ],
       "colors": [
-        "黑色",
-        "金色",
-        "灰色"
+        "中性色"
       ],
       "tags": [
         "深色",
@@ -5278,7 +5624,21 @@
         "经典黑",
         "极简风",
         "黑夜"
-      ]
+      ],
+      "paletteColors": [
+        "黑色",
+        "金色",
+        "灰色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "classic-charcoal-819833cd5d92b44bd423a8ef27398fa44a1dcf82e6395ac3cdb25556a7613920.webp",
+        "area": [
+          23508450,
+          2021895,
+          213532155
+        ]
+      }
     },
     {
       "id": "luffy",
@@ -5383,9 +5743,7 @@
         "动漫"
       ],
       "colors": [
-        "青色",
-        "红色",
-        "蓝色"
+        "冷色"
       ],
       "tags": [
         "航海王",
@@ -5416,7 +5774,21 @@
         "きただにひろし",
         "ウィーゴー！ (We Go!)",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "青色",
+        "红色",
+        "蓝色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "luffy-8d13bb9bd9facc53e2b12af8c1f198a6f5702fc80f59ec14a42559a9cce61297.webp",
+        "area": [
+          38113320,
+          199538520,
+          1410660
+        ]
+      }
     },
     {
       "id": "naruto",
@@ -5517,9 +5889,7 @@
         "动漫"
       ],
       "colors": [
-        "橙色",
-        "红色",
-        "黑色"
+        "暖色"
       ],
       "tags": [
         "火影忍者",
@@ -5546,7 +5916,21 @@
         "シルエット (Silhouette)",
         "KANA-BOON",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "橙色",
+        "红色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "naruto-2dedb2a7e9198ab136c692d4e063ca976da3e2d668bc9462c70427cfe899ed77.webp",
+        "area": [
+          149923680,
+          74707095,
+          14431725
+        ]
+      }
     },
     {
       "id": "ichigo",
@@ -5647,9 +6031,7 @@
         "动漫"
       ],
       "colors": [
-        "黑色",
-        "橙色",
-        "白色"
+        "暖色"
       ],
       "tags": [
         "死神",
@@ -5675,7 +6057,21 @@
         "Rolling Star",
         "YUI",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "黑色",
+        "橙色",
+        "白色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "ichigo-66f9c76b9963a76248304d40e3589c4f60d9ccf0d424a56e9c30a83924984984.webp",
+        "area": [
+          128361900,
+          11445675,
+          99254925
+        ]
+      }
     },
     {
       "id": "kimetsu",
@@ -5776,9 +6172,7 @@
         "动漫"
       ],
       "colors": [
-        "红色",
-        "橙色",
-        "黑色"
+        "暖色"
       ],
       "tags": [
         "无限城",
@@ -5804,7 +6198,21 @@
         "Aimer",
         "MAN WITH A MISSION × milet",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "红色",
+        "橙色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "kimetsu-0f360868a7684a4b130e745de3119cb213d8bc530fde419e547d66adcf467297.webp",
+        "area": [
+          183240960,
+          1807695,
+          54013845
+        ]
+      }
     },
     {
       "id": "itachi",
@@ -5905,9 +6313,7 @@
         "动漫"
       ],
       "colors": [
-        "红色",
-        "黑色",
-        "紫色"
+        "暖色"
       ],
       "tags": [
         "火影忍者",
@@ -5936,7 +6342,21 @@
         "井上ジョー",
         "NICO Touches the Walls",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "红色",
+        "黑色",
+        "紫色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "itachi-e7be1f21bb5291a1deb10c9085ca25d1f8f84704b15efc60bd353e63005d43f9.webp",
+        "area": [
+          125533950,
+          99278130,
+          14250420
+        ]
+      }
     },
     {
       "id": "rengoku",
@@ -6037,9 +6457,7 @@
         "动漫"
       ],
       "colors": [
-        "橙色",
-        "金色",
-        "红色"
+        "暖色"
       ],
       "tags": [
         "鬼灭之刃",
@@ -6063,7 +6481,21 @@
         "炎柱之誓",
         "白银",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "橙色",
+        "金色",
+        "红色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "rengoku-eb36940409797107102ba67edb0a1b9631482e44c80328c436af2ec4e3ea4e02.webp",
+        "area": [
+          233854380,
+          2291940,
+          2916180
+        ]
+      }
     },
     {
       "id": "yagami",
@@ -6164,8 +6596,7 @@
         "动漫"
       ],
       "colors": [
-        "红色",
-        "黑色"
+        "暖色"
       ],
       "tags": [
         "死亡笔记",
@@ -6192,7 +6623,20 @@
         "NIGHTMARE",
         "マキシマム ザ ホルモン",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "红色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "yagami-80987d23aa446ea8eadfb420f593cf110f874e3df2f4524e7fe8d4a52619c0e1.webp",
+        "area": [
+          120964350,
+          26019435,
+          92078715
+        ]
+      }
     },
     {
       "id": "emperor",
@@ -6298,8 +6742,7 @@
         "奇幻科幻"
       ],
       "colors": [
-        "金色",
-        "黑色"
+        "暖色"
       ],
       "tags": [
         "战锤40K",
@@ -6329,7 +6772,20 @@
         "Darktide Main Theme",
         "Disposal Unit (Imperium Mix)",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "金色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "emperor-67f5433c5963d9a89377c391bab8ad813720c490d78d11d7627e95f56fb54882.webp",
+        "area": [
+          145251060,
+          3107430,
+          90704010
+        ]
+      }
     },
     {
       "id": "cthulhu",
@@ -6430,9 +6886,7 @@
         "奇幻科幻"
       ],
       "colors": [
-        "青色",
-        "绿色",
-        "黑色"
+        "冷色"
       ],
       "tags": [
         "拉莱耶",
@@ -6457,7 +6911,21 @@
         "Ancient Voices",
         "Nicolas Garcia",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "青色",
+        "绿色",
+        "黑色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "cthulhu-59847ce721bd89bfecb10337b5dcd0bd90e7a5b6f8fecbca37692b25deb2a035.webp",
+        "area": [
+          1393830,
+          224417595,
+          13251075
+        ]
+      }
     },
     {
       "id": "scp",
@@ -6559,9 +7027,7 @@
         "游戏"
       ],
       "colors": [
-        "黑色",
-        "红色",
-        "灰色"
+        "中性色"
       ],
       "tags": [
         "收容失效",
@@ -6589,7 +7055,21 @@
         "Light Containment Zone Ambient",
         "Doctor’s Lab",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "黑色",
+        "红色",
+        "灰色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "scp-58c702764e6860f49bc75c07b930eb043fac59579ab10eee8c33c7e25fb75b23.webp",
+        "area": [
+          39882255,
+          16023180,
+          183157065
+        ]
+      }
     },
     {
       "id": "interstellar",
@@ -6691,9 +7171,7 @@
         "奇幻科幻"
       ],
       "colors": [
-        "黑色",
-        "蓝色",
-        "青色"
+        "冷色"
       ],
       "tags": [
         "黑洞",
@@ -6722,7 +7200,21 @@
         "玉米地",
         "Day One (Interstellar Theme)",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "黑色",
+        "蓝色",
+        "青色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "interstellar-61aa87242e27ea1f612359b8434cc70e4396c3a3cbd32f110f47d119a567cdd2.webp",
+        "area": [
+          2725695,
+          226824795,
+          9512010
+        ]
+      }
     },
     {
       "id": "threebody",
@@ -6824,9 +7316,7 @@
         "奇幻科幻"
       ],
       "colors": [
-        "黑色",
-        "青色",
-        "绿色"
+        "冷色"
       ],
       "tags": [
         "红岸基地",
@@ -6854,7 +7344,21 @@
         "陈雪燃",
         "Alexandra Lilly",
         "深色"
-      ]
+      ],
+      "paletteColors": [
+        "黑色",
+        "青色",
+        "绿色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "threebody-919a97e82e5d837e10bb6514f74d7a36a8d018386404360d46083bb8d82cf67e.webp",
+        "area": [
+          3254565,
+          234608160,
+          1199775
+        ]
+      }
     },
     {
       "id": "powerpuff",
@@ -6956,10 +7460,7 @@
         "治愈"
       ],
       "colors": [
-        "粉色",
-        "蓝色",
-        "绿色",
-        "多彩"
+        "暖色"
       ],
       "tags": [
         "花花",
@@ -6985,7 +7486,22 @@
         "The Powerpuff Girls (End Theme)",
         "bis",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "粉色",
+        "蓝色",
+        "绿色",
+        "多彩"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "powerpuff-e2021b3454b3239469de9b7956f72ab2f66c2678f0f76058c873f1280f419b89.webp",
+        "area": [
+          204617100,
+          20325285,
+          14120115
+        ]
+      }
     },
     {
       "id": "sanrio",
@@ -7087,10 +7603,7 @@
         "治愈"
       ],
       "colors": [
-        "粉色",
-        "红色",
-        "白色",
-        "米色"
+        "暖色"
       ],
       "tags": [
         "凯蒂猫",
@@ -7123,7 +7636,22 @@
         "キミのこと、だいだいすきだもん☆",
         "めろめろ♡マイメロディ",
         "浅色"
-      ]
+      ],
+      "paletteColors": [
+        "粉色",
+        "红色",
+        "白色",
+        "米色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "sanrio-873d0d32e3659b6448c7c364dbf7489e3a5f2e08cb23d9dc4d60b1603391b509.webp",
+        "area": [
+          186491955,
+          33342270,
+          19228275
+        ]
+      }
     },
     {
       "id": "christmas",
@@ -7135,9 +7663,7 @@
         "治愈"
       ],
       "colors": [
-        "绿色",
-        "红色",
-        "金色"
+        "冷色"
       ],
       "tags": [
         "雪夜小镇",
@@ -7247,7 +7773,21 @@
           "artist": "Kevin MacLeod",
           "seconds": 131
         }
-      ]
+      ],
+      "paletteColors": [
+        "绿色",
+        "红色",
+        "金色"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "christmas-81c04ce78437a91ed9f58638137bbcc705a9cc63cf1906411a9112eecb78b81a.webp",
+        "area": [
+          26081910,
+          211008165,
+          1972425
+        ]
+      }
     }
   ]
 }
