@@ -4338,6 +4338,106 @@
         "audio": "classic-charcoal-19fa58674547b32b40edf28720682720d75729d0064f1cc4c16b542e3c65f0d1.wav"
       },
       "cue": "classic-charcoal-moon-chime.wav"
+    },
+    {
+      "id": "luffy",
+      "name": "海贼王 · 路飞",
+      "short": "路飞",
+      "description": "向着新世界。海图、罗盘和草帽旗环绕草地上的路飞，点击切换五档大笑，播放第 1071 集日语原声。电台收录《We Are!》《We Go!》《OVER THE TOP》三首动画片头曲。",
+      "tone": "dark",
+      "base": "#071e2a",
+      "accent": "#82e3d6",
+      "tag": "themes-luffy-new-world-20261204",
+      "file": "Will-Theme-luffy.willtheme",
+      "bytes": 26185515,
+      "sha256": "c6428b90283d4e68bc17f12bc1581ee8360c13452527d4377c8d3ca34058c21f",
+      "entries": {
+        "renderer/appearance/media/editions/luffy-hero.png": [
+          0,
+          1128535
+        ],
+        "renderer/appearance/media/editions/luffy-queue.jpg": [
+          1128535,
+          72191
+        ],
+        "renderer/appearance/media/editions/luffy-mark.png": [
+          1200726,
+          12838
+        ],
+        "renderer/appearance/media/editions/luffy-stage.png": [
+          1213564,
+          982457
+        ],
+        "renderer/appearance/media/editions/luffy-seal.png": [
+          2196021,
+          49391
+        ],
+        "renderer/appearance/media/editions/luffy-rail.png": [
+          2245412,
+          162817
+        ],
+        "renderer/appearance/media/editions/luffy-rope.png": [
+          2408229,
+          522
+        ],
+        "renderer/appearance/media/editions/luffy-gear-five.png": [
+          2408751,
+          200528
+        ],
+        "renderer/appearance/media/editions/luffy-living.webp": [
+          2609279,
+          6184888
+        ],
+        "renderer/appearance/media/sounds/luffy-gear-five.wav": [
+          8794167,
+          1598262
+        ],
+        "renderer/appearance/themes/luffy.css": [
+          10392429,
+          14691
+        ],
+        "radio/audio/luffy-we-are.ogg": [
+          10407120,
+          4972397
+        ],
+        "radio/audio/luffy-we-go.ogg": [
+          15379517,
+          5114634
+        ],
+        "radio/audio/luffy-over-the-top.ogg": [
+          20494151,
+          5691364
+        ]
+      },
+      "preview": {
+        "image": "luffy-8d13bb9bd9facc53e2b12af8c1f198a6f5702fc80f59ec14a42559a9cce61297.webp",
+        "audio": "luffy-f75e2fc1314872a94f7b84a6d6ebc7072c8db0cd03a18bed8e7bf620079ed727.wav"
+      },
+      "hero": "luffy-hero.png",
+      "cue": "luffy-gear-five.wav",
+      "tracks": [
+        {
+          "id": "luffy-we-are",
+          "file": "luffy-we-are.ogg",
+          "title": "ウィーアー！ (We Are!)",
+          "artist": "きただにひろし",
+          "seconds": 239
+        },
+        {
+          "id": "luffy-we-go",
+          "file": "luffy-we-go.ogg",
+          "title": "ウィーゴー！ (We Go!)",
+          "artist": "きただにひろし",
+          "seconds": 246
+        },
+        {
+          "id": "luffy-over-the-top",
+          "file": "luffy-over-the-top.ogg",
+          "title": "OVER THE TOP",
+          "artist": "きただにひろし",
+          "seconds": 299
+        }
+      ]
     }
   ]
 }
