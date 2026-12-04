@@ -5038,6 +5038,106 @@
           "seconds": 222
         }
       ]
+    },
+    {
+      "id": "emperor",
+      "name": "战锤 40,000 · 人类帝皇",
+      "short": "帝皇",
+      "description": "金冠之下 · 起来吧，基里曼之子。 电台收录《Immortal Imperium》《Darktide Main Theme》《Disposal Unit (Imperium Mix)》。",
+      "tone": "dark",
+      "base": "#100f0d",
+      "accent": "#f4c574",
+      "tag": "themes-emperor-golden-crown-20261204",
+      "file": "Will-Theme-emperor.willtheme",
+      "bytes": 16804656,
+      "sha256": "6fe723ffcffdeb45a614f7331b78ebf5c261c19d1e6e6dcf426f72938244b51d",
+      "entries": {
+        "renderer/appearance/media/editions/emperor-hero.jpg": [
+          0,
+          82109
+        ],
+        "renderer/appearance/media/editions/emperor-memory.webp": [
+          82109,
+          426386
+        ],
+        "renderer/appearance/media/editions/emperor-queue.webp": [
+          508495,
+          262770
+        ],
+        "renderer/appearance/media/editions/emperor-mark.png": [
+          771265,
+          13505
+        ],
+        "renderer/appearance/media/editions/emperor-rail.png": [
+          784770,
+          45670
+        ],
+        "renderer/appearance/media/editions/emperor-stage.png": [
+          830440,
+          411485
+        ],
+        "renderer/appearance/media/editions/emperor-seal.png": [
+          1241925,
+          45562
+        ],
+        "renderer/appearance/media/editions/emperor-rope.png": [
+          1287487,
+          566
+        ],
+        "renderer/appearance/media/editions/emperor-frame.png": [
+          1288053,
+          203292
+        ],
+        "renderer/appearance/themes/emperor.css": [
+          1491345,
+          16412
+        ],
+        "radio/audio/emperor-immortal.ogg": [
+          1507757,
+          4864214
+        ],
+        "radio/audio/emperor-theme.ogg": [
+          6371971,
+          5128898
+        ],
+        "radio/audio/emperor-imperium.ogg": [
+          11500869,
+          4210029
+        ],
+        "renderer/appearance/media/sounds/emperor-memory.wav": [
+          15710898,
+          1093758
+        ]
+      },
+      "preview": {
+        "image": "emperor-67f5433c5963d9a89377c391bab8ad813720c490d78d11d7627e95f56fb54882.webp",
+        "audio": "emperor-1693e062330ba7f9aefa921a6b6a9df2783ab6837d5160f495f44d907ad20edc.wav"
+      },
+      "hero": "emperor-hero.jpg",
+      "cue": "emperor-memory.wav",
+      "tracks": [
+        {
+          "id": "emperor-immortal",
+          "file": "emperor-immortal.ogg",
+          "title": "Immortal Imperium",
+          "artist": "Jesper Kyd",
+          "seconds": 230
+        },
+        {
+          "id": "emperor-theme",
+          "file": "emperor-theme.ogg",
+          "title": "Darktide Main Theme",
+          "artist": "Jesper Kyd",
+          "seconds": 253
+        },
+        {
+          "id": "emperor-imperium",
+          "file": "emperor-imperium.ogg",
+          "title": "Disposal Unit (Imperium Mix)",
+          "artist": "Jesper Kyd",
+          "seconds": 210
+        }
+      ]
     }
   ]
 }
