@@ -966,64 +966,102 @@
       "id": "ironman",
       "name": "漫威 · 钢铁侠",
       "short": "钢铁侠",
-      "description": "托尼在马里布工作室试穿 Mark 42，单膝落地。点击切到《复仇者联盟4》响指前的一刻，听他亲口说出“And I… am… Iron Man.”",
+      "description": "面甲升起，托尼胸口的弧光随呼吸明灭。点击展开红金面甲，定格在终局之战的最后一个响指，保留小罗伯特·唐尼的电影原声。电台共 8 首。",
       "tone": "dark",
-      "base": "#1a1717",
-      "accent": "#e9b666",
-      "tag": "themes-ironman-2",
+      "base": "#281619",
+      "accent": "#ffc56b",
+      "tag": "themes-marvel-duo-20261204",
       "file": "Will-Theme-ironman.willtheme",
-      "bytes": 13373149,
-      "sha256": "7f725e04bc51dcefbb5ea6950b9c092da3d1715abbb6e6d7584d3deabaac6ad7",
+      "bytes": 56803832,
+      "sha256": "d9728ad2cd12fc3edd1d0a75abc3ef75f0a45b1facd591e78d7e7cba6341b607",
       "entries": {
-        "radio/audio/ironman-dig.m4a": [
+        "renderer/appearance/media/editions/ironman-portrait.webp": [
           0,
-          2624111
+          194628
         ],
-        "radio/audio/ironman-driving.m4a": [
-          2624111,
-          3067740
-        ],
-        "radio/audio/ironman-thrill.m4a": [
-          5691851,
-          5380580
+        "renderer/appearance/media/editions/ironman-living.webp": [
+          194628,
+          15129678
         ],
         "renderer/appearance/media/editions/ironman-endgame.webp": [
-          11072431,
-          277686
-        ],
-        "renderer/appearance/media/editions/ironman-hero.webp": [
-          11350117,
-          99164
+          15324306,
+          126718
         ],
         "renderer/appearance/media/sounds/ironman-cue.wav": [
-          11449281,
+          15451024,
           1918158
         ],
         "renderer/appearance/themes/ironman.css": [
-          13367439,
-          5710
+          17369182,
+          12622
+        ],
+        "radio/audio/ironman-black.m4a": [
+          17381804,
+          5137571
+        ],
+        "radio/audio/ironman-thrill.m4a": [
+          22519375,
+          6575806
+        ],
+        "radio/audio/ironman-sabbath.m4a": [
+          29095181,
+          7128309
+        ],
+        "radio/audio/ironman-driving.m4a": [
+          36223490,
+          3759834
+        ],
+        "radio/audio/ironman-dig.m4a": [
+          39983324,
+          3274343
+        ],
+        "radio/audio/ironman-avengers.m4a": [
+          43257667,
+          2464069
+        ],
+        "radio/audio/ironman-portals.m4a": [
+          45721736,
+          3956612
+        ],
+        "radio/audio/ironman-hero.m4a": [
+          49678348,
+          7125484
         ]
       },
       "preview": {
-        "image": "ironman-0deb1affeb7a6e8ae433b97bd82b1652ec70e7d16dd640cdbc7f7272da7f435e.webp",
+        "image": "ironman-b7351eb8302c73833a33dfd13ae94298a94e6146bf1b9823e4df28ec90246f6f.webp",
         "audio": "ironman-8084dc3bf9e82627585d66a5a8a79511e482237dff41c8cba8d498dee7c30f5d.wav"
       },
-      "hero": "ironman-hero.webp",
+      "hero": "ironman-portrait.webp",
       "cue": "ironman-cue.wav",
       "tracks": [
+        {
+          "id": "ironman-black",
+          "file": "ironman-black.m4a",
+          "title": "Back in Black",
+          "artist": "AC/DC",
+          "seconds": 255
+        },
         {
           "id": "ironman-thrill",
           "file": "ironman-thrill.m4a",
           "title": "Shoot to Thrill",
           "artist": "AC/DC",
-          "seconds": 333
+          "seconds": 327
+        },
+        {
+          "id": "ironman-sabbath",
+          "file": "ironman-sabbath.m4a",
+          "title": "Iron Man",
+          "artist": "Black Sabbath",
+          "seconds": 353
         },
         {
           "id": "ironman-driving",
           "file": "ironman-driving.m4a",
           "title": "Driving with the Top Down",
           "artist": "London Music Works · City of Prague Philharmonic Orchestra",
-          "seconds": 190
+          "seconds": 186
         },
         {
           "id": "ironman-dig",
@@ -1031,6 +1069,27 @@
           "title": "Can You Dig It",
           "artist": "Brian Tyler",
           "seconds": 162
+        },
+        {
+          "id": "ironman-avengers",
+          "file": "ironman-avengers.m4a",
+          "title": "The Avengers",
+          "artist": "Alan Silvestri",
+          "seconds": 122
+        },
+        {
+          "id": "ironman-portals",
+          "file": "ironman-portals.m4a",
+          "title": "Portals",
+          "artist": "Alan Silvestri",
+          "seconds": 196
+        },
+        {
+          "id": "ironman-hero",
+          "file": "ironman-hero.m4a",
+          "title": "The Real Hero",
+          "artist": "Alan Silvestri",
+          "seconds": 353
         }
       ]
     },
@@ -1038,75 +1097,174 @@
       "id": "spiderthree",
       "name": "漫威 · 蜘蛛侠：英雄无归",
       "short": "英雄无归",
-      "description": "荷兰弟主演的《蜘蛛侠：英雄无归》。红蓝电影片名下是手写的 No Way Home，轻点即可看到三代蜘蛛侠并肩出击。",
+      "description": "月下落地，蛛丝拉开三代蜘蛛侠同框的瞬间。点击播放「能力越大，责任越大」英文电影对白。离线电台按三代彼得登场顺序，收录八部电影的十二首配乐和歌曲。",
       "tone": "dark",
-      "base": "#0d1421",
-      "accent": "#f47882",
-      "tag": "themes-spiderthree-2",
+      "base": "#101c31",
+      "accent": "#9ccfff",
+      "tag": "themes-marvel-duo-20261204",
       "file": "Will-Theme-spiderthree.willtheme",
-      "bytes": 17700044,
-      "sha256": "85d78aecf16a597351af84106645b08ae6c13d0d1250a89d2b2983606e5cc5f2",
+      "bytes": 81622142,
+      "sha256": "300b6762d5e077c21e12a1f5e6770d17c7b6bc45f1f5e4db18024df2046ffd84",
       "entries": {
-        "radio/audio/spiderthree-arachnoverture.m4a": [
+        "renderer/appearance/media/editions/spiderthree-portrait.webp": [
           0,
-          9831989
+          31156
         ],
-        "radio/audio/spiderthree-signal.m4a": [
-          9831989,
-          3967105
-        ],
-        "radio/audio/spiderthree-title.m4a": [
-          13799094,
-          3396078
-        ],
-        "renderer/appearance/media/editions/spiderthree-air.webp": [
-          17195172,
-          114604
-        ],
-        "renderer/appearance/media/editions/spiderthree-hero.webp": [
-          17309776,
-          59660
+        "renderer/appearance/media/editions/spiderthree-living.webp": [
+          31156,
+          2668384
         ],
         "renderer/appearance/media/editions/spiderthree-team.webp": [
-          17369436,
-          41236
+          2699540,
+          64622
         ],
         "renderer/appearance/media/sounds/spiderthree-cue.wav": [
-          17410672,
-          284082
+          2764162,
+          1305678
         ],
         "renderer/appearance/themes/spiderthree.css": [
-          17694754,
-          5290
+          4069840,
+          12051
+        ],
+        "radio/audio/spiderthree-title.m4a": [
+          4081891,
+          4225805
+        ],
+        "radio/audio/spiderthree-hero.m4a": [
+          8307696,
+          4021343
+        ],
+        "radio/audio/spiderthree-vindicated.m4a": [
+          12329039,
+          4016733
+        ],
+        "radio/audio/spiderthree-signal.m4a": [
+          16345772,
+          4848467
+        ],
+        "radio/audio/spiderthree-young.m4a": [
+          21194239,
+          5874523
+        ],
+        "radio/audio/spiderthree-promises.m4a": [
+          27068762,
+          5906841
+        ],
+        "radio/audio/spiderthree-spider-guy.m4a": [
+          32975603,
+          5844802
+        ],
+        "radio/audio/spiderthree-again.m4a": [
+          38820405,
+          4615160
+        ],
+        "radio/audio/spiderthree-homecoming.m4a": [
+          43435565,
+          7516075
+        ],
+        "radio/audio/spiderthree-far.m4a": [
+          50951640,
+          10215193
+        ],
+        "radio/audio/spiderthree-forget.m4a": [
+          61166833,
+          8245329
+        ],
+        "radio/audio/spiderthree-arachnoverture.m4a": [
+          69412162,
+          12209980
         ]
       },
       "preview": {
-        "image": "spiderthree-39839d55d2cc3757375923a12942f90e984e86bbcc58cb41dc440ab236ee30d4.webp",
-        "audio": "spiderthree-640ef7f4361ac36c19048784ed7ca5bf674813ed20616f1d3d6b295c5e47b990.wav"
+        "image": "spiderthree-817895c5e878b7b03d783807e9b4e46fe85c1430545fac286edeaada70e91515.webp",
+        "audio": "spiderthree-3a6a08e86fdabd0803951d69524fc36d04ee2a1aad059d4614bf3e0faf8148cf.wav"
       },
-      "hero": "spiderthree-hero.webp",
+      "hero": "spiderthree-portrait.webp",
       "cue": "spiderthree-cue.wav",
       "tracks": [
-        {
-          "id": "spiderthree-arachnoverture",
-          "file": "spiderthree-arachnoverture.m4a",
-          "title": "Arachnoverture",
-          "artist": "Michael Giacchino",
-          "seconds": 608
-        },
         {
           "id": "spiderthree-title",
           "file": "spiderthree-title.m4a",
           "title": "Main Title",
           "artist": "Danny Elfman",
-          "seconds": 210
+          "seconds": 209
+        },
+        {
+          "id": "spiderthree-hero",
+          "file": "spiderthree-hero.m4a",
+          "title": "Hero",
+          "artist": "Chad Kroeger feat. Josey Scott",
+          "seconds": 200
+        },
+        {
+          "id": "spiderthree-vindicated",
+          "file": "spiderthree-vindicated.m4a",
+          "title": "Vindicated",
+          "artist": "Dashboard Confessional",
+          "seconds": 199
         },
         {
           "id": "spiderthree-signal",
           "file": "spiderthree-signal.m4a",
           "title": "Signal Fire",
           "artist": "Snow Patrol",
-          "seconds": 245
+          "seconds": 241
+        },
+        {
+          "id": "spiderthree-young",
+          "file": "spiderthree-young.m4a",
+          "title": "Main Title - Young Peter",
+          "artist": "James Horner",
+          "seconds": 291
+        },
+        {
+          "id": "spiderthree-promises",
+          "file": "spiderthree-promises.m4a",
+          "title": "Promises - Spider-Man End Titles",
+          "artist": "James Horner",
+          "seconds": 293
+        },
+        {
+          "id": "spiderthree-spider-guy",
+          "file": "spiderthree-spider-guy.m4a",
+          "title": "You're That Spider Guy",
+          "artist": "Hans Zimmer, The Magnificent Six, Pharrell Williams & Johnny Marr",
+          "seconds": 290
+        },
+        {
+          "id": "spiderthree-again",
+          "file": "spiderthree-again.m4a",
+          "title": "It's On Again",
+          "artist": "Alicia Keys feat. Kendrick Lamar",
+          "seconds": 229
+        },
+        {
+          "id": "spiderthree-homecoming",
+          "file": "spiderthree-homecoming.m4a",
+          "title": "Spider-Man: Homecoming Suite",
+          "artist": "Michael Giacchino",
+          "seconds": 373
+        },
+        {
+          "id": "spiderthree-far",
+          "file": "spiderthree-far.m4a",
+          "title": "Far From Home Suite Home",
+          "artist": "Michael Giacchino",
+          "seconds": 506
+        },
+        {
+          "id": "spiderthree-forget",
+          "file": "spiderthree-forget.m4a",
+          "title": "Forget Me Knots",
+          "artist": "Michael Giacchino",
+          "seconds": 409
+        },
+        {
+          "id": "spiderthree-arachnoverture",
+          "file": "spiderthree-arachnoverture.m4a",
+          "title": "Arachnoverture",
+          "artist": "Michael Giacchino",
+          "seconds": 606
         }
       ]
     },
