@@ -5138,6 +5138,102 @@
           "seconds": 210
         }
       ]
+    },
+    {
+      "id": "cthulhu",
+      "name": "克苏鲁神话",
+      "short": "克苏鲁",
+      "description": "拉莱耶潮汐 · 浮起的终将沉没，沉没的也会再度浮起。 电台收录《Opening Titles》《R’Lyeh》《Ancient Voices》。",
+      "tone": "dark",
+      "base": "#041416",
+      "accent": "#80ecce",
+      "tag": "themes-cthulhu-rlyeh-tides-20261204",
+      "file": "Will-Theme-cthulhu.willtheme",
+      "bytes": 12819360,
+      "sha256": "3c16d9cb72a8bb586897042f432acbe845a1e0e2a150cf4ee88907365600196e",
+      "entries": {
+        "renderer/appearance/media/editions/cthulhu-hero.jpg": [
+          0,
+          520078
+        ],
+        "renderer/appearance/media/editions/cthulhu-memory.jpg": [
+          520078,
+          479496
+        ],
+        "renderer/appearance/media/editions/cthulhu-queue.jpg": [
+          999574,
+          357171
+        ],
+        "renderer/appearance/media/editions/cthulhu-mark.png": [
+          1356745,
+          14850
+        ],
+        "renderer/appearance/media/editions/cthulhu-rail.png": [
+          1371595,
+          30287
+        ],
+        "renderer/appearance/media/editions/cthulhu-stage.png": [
+          1401882,
+          623426
+        ],
+        "renderer/appearance/media/editions/cthulhu-seal.png": [
+          2025308,
+          44266
+        ],
+        "renderer/appearance/media/editions/cthulhu-rope.png": [
+          2069574,
+          517
+        ],
+        "renderer/appearance/themes/cthulhu.css": [
+          2070091,
+          15875
+        ],
+        "radio/audio/cthulhu-opening.ogg": [
+          2085966,
+          2432743
+        ],
+        "radio/audio/cthulhu-rlyeh.ogg": [
+          4518709,
+          1750652
+        ],
+        "radio/audio/cthulhu-voices.ogg": [
+          6269361,
+          5431545
+        ],
+        "renderer/appearance/media/sounds/cthulhu-memory.wav": [
+          11700906,
+          1118454
+        ]
+      },
+      "preview": {
+        "image": "cthulhu-59847ce721bd89bfecb10337b5dcd0bd90e7a5b6f8fecbca37692b25deb2a035.webp",
+        "audio": "cthulhu-3102921dd63272c76b4066c73916b8e5516afcdb39018a7b33b9bdc98a32adc1.wav"
+      },
+      "hero": "cthulhu-hero.jpg",
+      "cue": "cthulhu-memory.wav",
+      "tracks": [
+        {
+          "id": "cthulhu-opening",
+          "file": "cthulhu-opening.ogg",
+          "title": "Opening Titles",
+          "artist": "Nicolas Garcia",
+          "seconds": 126
+        },
+        {
+          "id": "cthulhu-rlyeh",
+          "file": "cthulhu-rlyeh.ogg",
+          "title": "R’Lyeh",
+          "artist": "Nicolas Garcia",
+          "seconds": 88
+        },
+        {
+          "id": "cthulhu-voices",
+          "file": "cthulhu-voices.ogg",
+          "title": "Ancient Voices",
+          "artist": "Nicolas Garcia",
+          "seconds": 279
+        }
+      ]
     }
   ]
 }
