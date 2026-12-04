@@ -6018,6 +6018,123 @@
         "异常",
         "怪谈"
       ]
+    },
+    {
+      "id": "interstellar",
+      "name": "星际穿越",
+      "short": "星际穿越",
+      "description": "卡冈图雅 · 这不可能。——不，非做不可。 电台收录《Day One》《Cornfield Chase》《No Time for Caution》。",
+      "tone": "dark",
+      "base": "#050d16",
+      "accent": "#9de8ff",
+      "tag": "themes-interstellar-gargantua-20261204",
+      "file": "Will-Theme-interstellar.willtheme",
+      "bytes": 13721786,
+      "sha256": "7f3ce2049a8bcaa2a822cf73161069aa13f52690d89d0954564e47abb5f5f09e",
+      "entries": {
+        "renderer/appearance/media/editions/interstellar-hero.jpg": [
+          0,
+          1019559
+        ],
+        "renderer/appearance/media/editions/interstellar-memory.jpg": [
+          1019559,
+          103217
+        ],
+        "renderer/appearance/media/editions/interstellar-queue.jpg": [
+          1122776,
+          72202
+        ],
+        "renderer/appearance/media/editions/interstellar-mark.png": [
+          1194978,
+          28083
+        ],
+        "renderer/appearance/media/editions/interstellar-rail.png": [
+          1223061,
+          35225
+        ],
+        "renderer/appearance/media/editions/interstellar-stage.png": [
+          1258286,
+          321348
+        ],
+        "renderer/appearance/media/editions/interstellar-seal.png": [
+          1579634,
+          35128
+        ],
+        "renderer/appearance/media/editions/interstellar-rope.png": [
+          1614762,
+          223
+        ],
+        "renderer/appearance/themes/interstellar.css": [
+          1614985,
+          18582
+        ],
+        "radio/audio/interstellar-dayone.ogg": [
+          1633567,
+          3791532
+        ],
+        "radio/audio/interstellar-cornfield.ogg": [
+          5425099,
+          2429330
+        ],
+        "radio/audio/interstellar-caution.ogg": [
+          7854429,
+          4778891
+        ],
+        "renderer/appearance/media/sounds/interstellar-memory.wav": [
+          12633320,
+          1088466
+        ]
+      },
+      "preview": {
+        "image": "interstellar-61aa87242e27ea1f612359b8434cc70e4396c3a3cbd32f110f47d119a567cdd2.webp",
+        "audio": "interstellar-59e5028caa5516327417c844a1b742991c357ca804f2f800fbe3081853e72234.wav"
+      },
+      "hero": "interstellar-hero.jpg",
+      "cue": "interstellar-memory.wav",
+      "tracks": [
+        {
+          "id": "interstellar-dayone",
+          "file": "interstellar-dayone.ogg",
+          "title": "Day One (Interstellar Theme)",
+          "artist": "Hans Zimmer",
+          "seconds": 199
+        },
+        {
+          "id": "interstellar-cornfield",
+          "file": "interstellar-cornfield.ogg",
+          "title": "Cornfield Chase",
+          "artist": "Hans Zimmer",
+          "seconds": 127
+        },
+        {
+          "id": "interstellar-caution",
+          "file": "interstellar-caution.ogg",
+          "title": "No Time for Caution",
+          "artist": "Hans Zimmer",
+          "seconds": 246
+        }
+      ],
+      "categories": [
+        "影视",
+        "奇幻科幻"
+      ],
+      "colors": [
+        "黑色",
+        "蓝色",
+        "青色"
+      ],
+      "tags": [
+        "星际穿越",
+        "Interstellar",
+        "卡冈图雅",
+        "Gargantua",
+        "黑洞",
+        "永恒号",
+        "库珀",
+        "飞船仪表",
+        "诺兰",
+        "Hans Zimmer"
+      ]
     }
   ]
 }
