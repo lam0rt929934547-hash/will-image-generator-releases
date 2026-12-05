@@ -6,11 +6,21 @@ Windows 上的 YouTube 缩略图创作工具：AI 生图、参考图编辑、本
 
 ## 下载与安装
 
-- [下载最新版 Windows 64 位安装包](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)
-- [查看版本说明与全部附件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest)
-- [下载 SHA-256 校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe.sha256.txt)
+**[下载最新版 0.3.9.1 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.9.1/WillImageGenerator-Setup-x64.exe.sha256.txt)
 
-支持 Windows 10 / 11，64 位 x64。下载 EXE 后双击安装，无需手动解压。安装到当前用户目录，不要求管理员权限。当前安装包未做商业代码签名，系统可能显示未知发布者。
+[下载 0.3.9 标准版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.9/WillImageGenerator-Setup-x64.exe)　·　[标准版校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.9/WillImageGenerator-Setup-x64.exe.sha256.txt)　·　[查看两个版本的区别](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest)
+
+Windows 10 / 11 x64，双击安装。安装至当前用户，无需管理员权限。当前安装包未做商业代码签名，系统可能显示未知发布者。请先退出旧版，升级时选择原安装目录。
+
+## 0.3.9.1 赛博朋克 2077 音乐联动
+
+0.3.9.1 为赛博朋克 2077 增加实时音乐联动。楼群和频谱随音乐起伏，重拍会触发短暂的 Logo 故障闪动。其他主题不受影响。
+
+在主题库下载或更新「赛博朋克 2077」，启用主题动效和动态背景。默认只分析电台在本机播放的音轨。
+
+「设置 → 跟随电脑声音」默认关闭。开启后，Windows 默认播放设备上的音乐、视频、通知和通话都会触发效果。不读取麦克风，不保存或上传声音。切换主题、最小化或退出后停止，重新打开需手动启用。
+
+标准版 0.3.9 保留原有创作、电台和主题库功能，2077 动画随播放状态切换。无需实时音乐联动的用户可以继续使用标准版。
 
 ## 0.3.7 主题库
 
@@ -193,7 +203,9 @@ Will Image Generator 0.2.0 将水印设计与成品导出升级为独立工作�
 
 ## 更新
 
-0.1.4 起，点击软件右上角「检测更新」。默认在检测到新版后自动下载，可关闭此选项。下载完成并校验后点击「退出并安装」，按安装程序完成更新。
+0.3.9 点击「检测更新」后，在说明区查看 0.3.9.1 的用途。标题中的最新版本指标准版。点「打开下载页面」即可选择两个版本，系统不会自动下载 0.3.9.1。更早的客户端可能按原设置下载 0.3.9 标准版。
+
+0.3.9.1 的检测窗口列出版本用途和下载大小。选择版本后才会下载，校验通过后可点击「退出并安装」。
 
 优化、生成、保存或导出任务未完成时，软件会阻止安装更新。等待中的队列会暂停；更新后可继续。Key、历史记录、水印设置、原图与导出文件保留。较旧版本首次使用更新功能，需要手动安装一次新版。
 
