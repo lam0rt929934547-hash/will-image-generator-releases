@@ -158,14 +158,14 @@
       "id": "cyber",
       "name": "赛博朋克 2077",
       "short": "赛博朋克",
-      "description": "暗红终端、珊瑚红刻线与冰青选框，接入信号时会短暂错位。",
+      "description": "夜之城霓虹、高架列车与 RELIC 芯片。播放电台时，列车驶过楼群，Logo 短暂错位，空闲任务栏亮起频谱灯。0.3.9 按播放状态切换动画，不读取电脑声音。",
       "tone": "dark",
       "base": "#1e1119",
       "accent": "#76e6ec",
-      "tag": "v0.3.6",
+      "tag": "themes-cyber-20261205",
       "file": "Will-Theme-cyber.willtheme",
-      "bytes": 49412374,
-      "sha256": "d61a0ed490626cc25844bb0e83f040ecce26ba3033d7983708a28704d415f977",
+      "bytes": 52835513,
+      "sha256": "e4119ec17eddf1802b4eda50f651da41ea882cb1f0d8ba55cc85264c57a6fd27",
       "entries": {
         "radio/audio/AN1RJF55NXI.m4a": [
           0,
@@ -233,11 +233,43 @@
         ],
         "renderer/appearance/themes/cyber.css": [
           49408737,
-          3637
+          6616
+        ],
+        "renderer/appearance/media/editions/cyber-skyline.webp": [
+          49415353,
+          936296
+        ],
+        "renderer/appearance/media/editions/cyber-metro.webp": [
+          50351649,
+          18714
+        ],
+        "renderer/appearance/media/editions/cyber-metro-play.webp": [
+          50370363,
+          1432960
+        ],
+        "renderer/appearance/media/editions/cyber-spectrum.webp": [
+          51803323,
+          18164
+        ],
+        "renderer/appearance/media/editions/cyber-spectrum-play.webp": [
+          51821487,
+          518850
+        ],
+        "renderer/appearance/media/editions/cyber-chip.webp": [
+          52340337,
+          1604
+        ],
+        "renderer/appearance/media/editions/cyber-short.webp": [
+          52341941,
+          16654
+        ],
+        "renderer/appearance/media/editions/cyber-short-play.webp": [
+          52358595,
+          476918
         ]
       },
       "preview": {
-        "image": "cyber-89872fcb7e4bc0d70d3b4d249559814ce5dbeea491567e58b6bee9410762b881.webp",
+        "image": "cyber-eb4b89ab26974c094dde8eef8d74e6c067e54a2d7bc612b8e4bd9c017cdbd054.webp",
         "audio": "cyber-d3f9684096fe5d1ec4e9886240d3bf2645e5caea7b0fdb0147c9475466e1e485.wav"
       },
       "categories": [
@@ -254,7 +286,10 @@
         "霓虹",
         "赛博朋克2077",
         "Cyberpunk",
-        "NightCity"
+        "NightCity",
+        "NCART",
+        "RELIC",
+        "夜之城电台"
       ],
       "paletteColors": [
         "黑色",
@@ -264,11 +299,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "cyber-89872fcb7e4bc0d70d3b4d249559814ce5dbeea491567e58b6bee9410762b881.webp",
+        "image": "cyber-eb4b89ab26974c094dde8eef8d74e6c067e54a2d7bc612b8e4bd9c017cdbd054.webp",
         "area": [
-          100659465,
-          88765755,
-          49637280
+          101538450,
+          101404575,
+          36119475
         ]
       }
     },
