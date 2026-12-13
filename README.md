@@ -6,13 +6,15 @@
 
 ## 下载与安装
 
-### Android 0.1.2 Alpha
+### Android 0.1.3 Alpha
 
-**[下载手机 · 2077 · 竖屏 APK](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.2-alpha/Will-Image-Generator-Mobile-0.1.2-alpha.apk)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.2-alpha/Will-Image-Generator-Mobile-0.1.2-alpha.apk.sha256.txt)
+**[下载手机 · 2077 · 竖屏 APK](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.3-alpha/Will-Image-Generator-Mobile-0.1.3-alpha.apk)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.3-alpha/Will-Image-Generator-Mobile-0.1.3-alpha.apk.sha256.txt)
 
-**[下载平板 · XG · 横屏 APK](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.2-alpha/Will-Image-Generator-Pad-0.1.2-alpha.apk)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.2-alpha/Will-Image-Generator-Pad-0.1.2-alpha.apk.sha256.txt)
+**[下载平板 · XG · 横屏 APK](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.3-alpha/Will-Image-Generator-Pad-0.1.3-alpha.apk)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.3-alpha/Will-Image-Generator-Pad-0.1.3-alpha.apk.sha256.txt)
 
-适用于 Android 10 及以上。首次从 0.1.1 或更早版本升级，请下载与原应用对应的 APK 覆盖安装，保留原有资料。以后可在「设置 → 检测更新」查看新版本，自行决定是否下载和安装。[查看 Android 版本说明](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/android-v0.1.2-alpha)
+新版可在「设置 → 网络诊断」查看系统代理和 VPN 状态，分别测试生图服务和 GitHub。诊断不使用 Key，不发送提示词，也不产生生图费用。
+
+适用于 Android 10 及以上。首次从 0.1.1 或更早版本升级，请下载与原应用对应的 APK 覆盖安装，保留原有资料。已安装 0.1.2 或更新版本的用户可在「设置 → 检测更新」查看新版本，自行决定是否下载和安装。[查看 Android 版本说明](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/android-v0.1.3-alpha)
 
 ### Windows
 
