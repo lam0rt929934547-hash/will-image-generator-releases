@@ -3,16 +3,55 @@
   "themes": [
     {
       "id": "kittens",
-      "name": "小猫午后",
+      "name": "小猫午后 · 窗边小憩",
       "short": "小猫午后",
-      "description": "午后的窗台上，小猫蜷在草莓软垫旁。轻点猫咪，听它们用不同的叫声回应。电台有 7 首轻快小曲。",
+      "description": "橘猫蜷在格纹软垫上晒太阳。播放电台时，窗光、枝叶和浮尘随音乐强弱变化，重拍时毛线球轻滚、猫耳微动。轻点小猫听不同的叫声。保留 7 首电台小曲，发行页另附可选分频组件。",
+      "categories": [
+        "动物",
+        "治愈"
+      ],
+      "colors": [
+        "暖色"
+      ],
+      "tags": [
+        "橘猫",
+        "奶牛猫",
+        "毛线球",
+        "猫爪",
+        "猫咪",
+        "狸花猫",
+        "布偶猫",
+        "暹罗猫",
+        "治愈",
+        "Q版",
+        "Cat",
+        "小猫午后",
+        "猫猫",
+        "cat",
+        "kitten",
+        "喵星人",
+        "小奶猫",
+        "猫叫",
+        "呼噜",
+        "Carefree",
+        "Fluffing a Duck",
+        "可爱",
+        "猫舍",
+        "Life of Riley",
+        "Monkeys Spinning Monkeys",
+        "浅色",
+        "窗边小憩",
+        "音乐响应",
+        "窗台",
+        "午后阳光"
+      ],
       "tone": "light",
       "base": "#ffe7d4",
       "accent": "#995069",
-      "tag": "themes-music-0310-20261213",
+      "tag": "themes-kittens-20261213-d",
       "file": "Will-Theme-kittens.willtheme",
-      "bytes": 15697261,
-      "sha256": "ffe0cfbceba9f3313459e0faef8d0c2b9894569ff6e59db981190cd9540c7333",
+      "bytes": 15871900,
+      "sha256": "3319d852323effb8e36412013bef9c4f9148456d070ed2dc2d51c2d277680cdc",
       "entries": {
         "radio/audio/usuan1100768.ogg": [
           0,
@@ -80,80 +119,49 @@
         ],
         "renderer/appearance/themes/kittens.css": [
           15364597,
-          7743
-        ],
-        "renderer/appearance/media/editions/kittens-decor-art.png": [
-          15372340,
-          238959
+          25653
         ],
         "renderer/appearance/media/editions/kittens-decor-rail.png": [
-          15611299,
+          15390250,
           39298
         ],
         "renderer/appearance/media/editions/kittens-decor-seal.png": [
-          15650597,
+          15429548,
           24106
         ],
         "renderer/appearance/media/editions/kittens-decor-trim.png": [
-          15674703,
+          15453654,
           838
         ],
-        "renderer/appearance/media/editions/kittens-live-l-mask.png": [
-          15675541,
-          5374
+        "renderer/appearance/media/editions/kittens-sill.webp": [
+          15454492,
+          190546
         ],
-        "renderer/appearance/media/editions/kittens-live-l-outline.png": [
-          15680915,
-          4901
+        "renderer/appearance/media/editions/kittens-leaves.webp": [
+          15645038,
+          8134
         ],
-        "renderer/appearance/media/editions/kittens-live-r-mask.png": [
-          15685816,
-          5607
+        "renderer/appearance/media/editions/kittens-yarn.webp": [
+          15653172,
+          4558
         ],
-        "renderer/appearance/media/editions/kittens-live-r-outline.png": [
-          15691423,
-          5838
+        "renderer/appearance/media/editions/kittens-dust.webp": [
+          15657730,
+          10032
+        ],
+        "renderer/appearance/media/editions/kittens-glints.webp": [
+          15667762,
+          29382
+        ],
+        "renderer/appearance/media/editions/kittens-daylight.webp": [
+          15697144,
+          174756
         ]
       },
       "preview": {
-        "image": "kittens-039c151222d39e1fd0a2ada6795cba3ab1c8c2e83e617c23a9a69d0ea1bd7b90.webp",
+        "image": "kittens-f8d75d4131853d3c6b1901dd3ff67815ac39d45b86d4a8f76c5441f48458cca7.webp",
         "audio": "kittens-0e8790c599e5146f6f057eb640f9b63cfcd3353dd4be6f368769c4eb5d29aa25.wav"
       },
-      "categories": [
-        "动物",
-        "治愈"
-      ],
-      "colors": [
-        "暖色"
-      ],
-      "tags": [
-        "橘猫",
-        "奶牛猫",
-        "毛线球",
-        "猫爪",
-        "猫咪",
-        "狸花猫",
-        "布偶猫",
-        "暹罗猫",
-        "治愈",
-        "Q版",
-        "Cat",
-        "小猫午后",
-        "猫猫",
-        "cat",
-        "kitten",
-        "喵星人",
-        "小奶猫",
-        "猫叫",
-        "呼噜",
-        "Carefree",
-        "Fluffing a Duck",
-        "可爱",
-        "猫舍",
-        "Life of Riley",
-        "Monkeys Spinning Monkeys",
-        "浅色"
-      ],
       "paletteColors": [
         "米色",
         "白色",
@@ -162,11 +170,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "kittens-039c151222d39e1fd0a2ada6795cba3ab1c8c2e83e617c23a9a69d0ea1bd7b90.webp",
+        "image": "kittens-f8d75d4131853d3c6b1901dd3ff67815ac39d45b86d4a8f76c5441f48458cca7.webp",
         "area": [
-          209746935,
-          512550,
-          28803015
+          231118485,
+          2022660,
+          5921355
         ]
       }
     },
