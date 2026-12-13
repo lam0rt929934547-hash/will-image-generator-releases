@@ -349,16 +349,50 @@
     },
     {
       "id": "kda",
-      "name": "英雄联盟 · K/DA",
+      "name": "英雄联盟 · K/DA · MORE 水晶舞台",
       "short": "K/DA",
-      "description": "紫色棱镜和演出灯牌环绕舞台。点击看 K/DA 四人齐舞，电台收录《POP/STARS》《MORE》等 10 首。",
+      "description": "四人合照常驻，点击切到齐舞彩蛋。播放电台时，地台光波、晶面折光与交叉追光随音乐强弱变化。保留《MORE》《POP/STARS》等 10 首曲目，发行页另附可选电台分频组件。",
+      "categories": [
+        "游戏",
+        "音乐"
+      ],
+      "colors": [
+        "暖色"
+      ],
+      "tags": [
+        "英雄联盟",
+        "女团",
+        "阿狸",
+        "舞台",
+        "K/DA",
+        "League of Legends",
+        "LOL",
+        "KDA",
+        "偶像",
+        "卡莎",
+        "伊芙琳",
+        "阿卡丽",
+        "Ahri",
+        "Kai'Sa",
+        "Evelynn",
+        "Akali",
+        "虚拟偶像",
+        "K/DA · Seraphine",
+        "THE BADDEST",
+        "深色",
+        "MORE",
+        "水晶舞台",
+        "棱镜",
+        "音乐响应",
+        "POP/STARS"
+      ],
       "tone": "dark",
       "base": "#281522",
       "accent": "#dfb5cc",
-      "tag": "themes-music-0310-20261213",
+      "tag": "themes-kda-more-20261213-a",
       "file": "Will-Theme-kda.willtheme",
-      "bytes": 30417477,
-      "sha256": "37ad0b0852daf8e3676b54c9451152d1541f8be4201868ab2140bd8e04098699",
+      "bytes": 30789542,
+      "sha256": "ef3ecb3aaf0672afdca91eb3f3bd1ec2aaeaa8963346c2598c8121d9e03b8a96",
       "entries": {
         "radio/audio/3VTkBuxU4yk.m4a": [
           0,
@@ -410,78 +444,45 @@
         ],
         "renderer/appearance/themes/kda.css": [
           29229270,
-          32069
-        ],
-        "renderer/appearance/media/editions/kda-decor-art.png": [
-          29261339,
-          968558
+          52585
         ],
         "renderer/appearance/media/editions/kda-decor-rail.png": [
-          30229897,
+          29281855,
           36721
         ],
         "renderer/appearance/media/editions/kda-decor-seal.png": [
-          30266618,
+          29318576,
           27558
         ],
         "renderer/appearance/media/editions/kda-decor-trim.png": [
-          30294176,
+          29346134,
           812
         ],
         "renderer/appearance/media/editions/kda-encore.jpg": [
-          30294988,
+          29346946,
           109590
         ],
-        "renderer/appearance/media/editions/kda-live-l-mask.png": [
-          30404578,
-          3387
+        "renderer/appearance/media/editions/kda-hall.webp": [
+          29456536,
+          278332
         ],
-        "renderer/appearance/media/editions/kda-live-l-outline.png": [
-          30407965,
-          3111
+        "renderer/appearance/media/editions/kda-facets.webp": [
+          29734868,
+          476656
         ],
-        "renderer/appearance/media/editions/kda-live-r-mask.png": [
-          30411076,
-          3260
+        "renderer/appearance/media/editions/kda-echo.webp": [
+          30211524,
+          191076
         ],
-        "renderer/appearance/media/editions/kda-live-r-outline.png": [
-          30414336,
-          3141
+        "renderer/appearance/media/editions/kda-prisms.webp": [
+          30402600,
+          386942
         ]
       },
       "preview": {
-        "image": "kda-a32c73bdac6da388e1ae26fc8f086b21d804d0691bf81171a3a6baa94d7336b9.webp",
+        "image": "kda-1cebd12097819cd554e7f975add4628e1d432ab94a2fb34d914f295df3c4f220.webp",
         "audio": "kda-b6ae8b210ab9012e60cee042233e8b4bea739c183956946d0f8a09a7d8c3cfbd.wav"
       },
-      "categories": [
-        "游戏",
-        "音乐"
-      ],
-      "colors": [
-        "暖色"
-      ],
-      "tags": [
-        "英雄联盟",
-        "女团",
-        "阿狸",
-        "舞台",
-        "K/DA",
-        "League of Legends",
-        "LOL",
-        "KDA",
-        "偶像",
-        "卡莎",
-        "伊芙琳",
-        "阿卡丽",
-        "Ahri",
-        "Kai'Sa",
-        "Evelynn",
-        "Akali",
-        "虚拟偶像",
-        "K/DA · Seraphine",
-        "THE BADDEST",
-        "深色"
-      ],
       "paletteColors": [
         "紫色",
         "粉色",
@@ -491,11 +492,11 @@
       ],
       "colorProfile": {
         "method": 1,
-        "image": "kda-a32c73bdac6da388e1ae26fc8f086b21d804d0691bf81171a3a6baa94d7336b9.webp",
+        "image": "kda-1cebd12097819cd554e7f975add4628e1d432ab94a2fb34d914f295df3c4f220.webp",
         "area": [
-          139584705,
-          92272260,
-          7205535
+          135844110,
+          102418965,
+          799425
         ]
       }
     },
