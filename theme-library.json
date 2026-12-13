@@ -9461,6 +9461,112 @@
           "seconds": 186
         }
       ]
+    },
+    {
+      "id": "xg-depends",
+      "name": "XG · DEPENDS",
+      "short": "XG · DEPENDS",
+      "description": "从《DEPENDS》开场的七人合影到片尾的昆虫群像。浅蓝片场中的七人海报依照 MV 用 AI 重绘。点击海报，彩蝶从片名两侧飞出。播放电台时，翅纹随节拍闪动。内置原创曲 Wingbeat No. 7。原帧与原声可通过本主题发行页的本地工具从自有 MV 导入。",
+      "categories": [
+        "音乐"
+      ],
+      "colors": [
+        "浅蓝",
+        "红色"
+      ],
+      "tags": [
+        "XG",
+        "DEPENDS",
+        "七人",
+        "蝴蝶",
+        "电台",
+        "舞曲",
+        "音乐响应"
+      ],
+      "tone": "light",
+      "base": "#c2dbe6",
+      "accent": "#d8233d",
+      "tag": "themes-xg-depends-20261213",
+      "file": "Will-Theme-xg-depends.willtheme",
+      "bytes": 2351946,
+      "sha256": "6bad459d5c3e246034c6f57b2e9a227a4e4fec53680685c6d65971f57d44e481",
+      "entries": {
+        "renderer/appearance/themes/xg-depends.css": [
+          0,
+          10046
+        ],
+        "renderer/appearance/media/editions/xg-depends-group.webp": [
+          10046,
+          327854
+        ],
+        "renderer/appearance/media/editions/xg-depends-bug0.png": [
+          337900,
+          58301
+        ],
+        "renderer/appearance/media/editions/xg-depends-bug1.png": [
+          396201,
+          47779
+        ],
+        "renderer/appearance/media/editions/xg-depends-bug2.png": [
+          443980,
+          45749
+        ],
+        "renderer/appearance/media/editions/xg-depends-bug3.png": [
+          489729,
+          39991
+        ],
+        "renderer/appearance/media/editions/xg-depends-bug4.png": [
+          529720,
+          28248
+        ],
+        "renderer/appearance/media/editions/xg-depends-bug5.png": [
+          557968,
+          39984
+        ],
+        "renderer/appearance/media/editions/xg-depends-bug6.png": [
+          597952,
+          51100
+        ],
+        "renderer/appearance/media/editions/xg-depends-cart.png": [
+          649052,
+          86129
+        ],
+        "renderer/appearance/media/editions/xg-depends-lime.png": [
+          735181,
+          19540
+        ],
+        "renderer/appearance/media/editions/xg-depends-logo.png": [
+          754721,
+          8207
+        ],
+        "renderer/appearance/media/sounds/xg-depends-flutter.wav": [
+          762928,
+          134108
+        ],
+        "radio/audio/xg-depends-station.mp3": [
+          897036,
+          1454910
+        ]
+      },
+      "preview": {
+        "image": "xg-depends-98be87b7cf4cb2bf12fd0645590ae18fbac2540bf7279a9ec62d6823892b87b9.webp",
+        "audio": "xg-depends-1621b3e0fe04f70ea1a155b638549883228bb80d1f5d4cf2eb5ef294744b5411.wav"
+      },
+      "paletteColors": [
+        "浅蓝",
+        "红色"
+      ],
+      "hero": "xg-depends-group.webp",
+      "cue": "xg-depends-flutter.wav",
+      "tracks": [
+        {
+          "id": "xg-depends-station",
+          "file": "xg-depends-station.mp3",
+          "title": "Wingbeat No. 7",
+          "artist": "主题原创配乐",
+          "seconds": 52
+        }
+      ]
     }
   ]
 }
