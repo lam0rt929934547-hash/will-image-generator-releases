@@ -1,10 +1,20 @@
 # Will Image Generator
 
-在 Windows 上制作 YouTube 缩略图，支持 AI 生图、参考图编辑、本地水印、调色和批量导出。
+在 Windows、Android 手机或平板上制作 YouTube 缩略图。Android 版专注生图和频道水印，Windows 版还支持精修、调色和批量导出。
 
 本仓库仅用于发布安装包、可选主题和扩展、教程与版本记录，不提供开发源码。运行时请使用你自己的 OpenAI 项目 API Key，安装包不附带 Key。
 
 ## 下载与安装
+
+### Android 0.1.2 Alpha
+
+**[下载手机 · 2077 · 竖屏 APK](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.2-alpha/Will-Image-Generator-Mobile-0.1.2-alpha.apk)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.2-alpha/Will-Image-Generator-Mobile-0.1.2-alpha.apk.sha256.txt)
+
+**[下载平板 · XG · 横屏 APK](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.2-alpha/Will-Image-Generator-Pad-0.1.2-alpha.apk)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/android-v0.1.2-alpha/Will-Image-Generator-Pad-0.1.2-alpha.apk.sha256.txt)
+
+适用于 Android 10 及以上。首次从 0.1.1 或更早版本升级，请下载与原应用对应的 APK 覆盖安装，保留原有资料。以后可在「设置 → 检测更新」查看新版本，自行决定是否下载和安装。[查看 Android 版本说明](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/android-v0.1.2-alpha)
+
+### Windows
 
 **[下载正式版 0.3.10（含双版本选择） · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.10/WillImageGenerator-Setup-x64.exe.sha256.txt)
 
