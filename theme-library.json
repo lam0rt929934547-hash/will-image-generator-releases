@@ -10376,101 +10376,78 @@
     },
     {
       "id": "xg-depends",
-      "name": "XG · DEPENDS",
-      "short": "XG · DEPENDS",
-      "description": "七人浅蓝片场海报常驻。点击切到七号加油站，发动机声和 XG 点题人声响起，乐句结束后回到合影。两幅海报均依照《DEPENDS》MV 用 AI 重绘。播放电台曲 Wingbeat No. 7 时蝶翼随节拍亮起。发行页附本地工具，支持从自有 MV 提取两张原帧和副歌彩蛋。",
+      "name": "XG · DEPENDS 夜公路",
+      "short": "XG · 夜公路",
+      "description": "七人合照常驻，点击切换七号加油站，约 4.3 秒后返回。播放原创电台曲 Wingbeat No. 7 时，六束冷焰火、车灯及相框随声音强弱变化。两幅海报参照《DEPENDS》MV 用 AI 重绘。发行页提供分频联动组件和自有 MV 本机导入工具。",
       "categories": [
         "音乐"
       ],
       "colors": [
-        "浅蓝",
-        "红色"
+        "红色",
+        "橙色"
       ],
       "tags": [
         "XG",
         "DEPENDS",
         "七人",
-        "蝴蝶",
+        "夜公路",
+        "冷焰火",
         "电台",
-        "舞曲",
         "音乐响应"
       ],
-      "tone": "light",
-      "base": "#c2dbe6",
-      "accent": "#d8233d",
-      "tag": "themes-xg-depends-20261213-r2",
+      "tone": "dark",
+      "base": "#301213",
+      "accent": "#ffad5c",
+      "tag": "themes-xg-night-20261213-a",
       "file": "Will-Theme-xg-depends.willtheme",
-      "bytes": 3507448,
-      "sha256": "ebf6665b7f8021e21c44459c065bd0bbac11b3fe8896688b05b3995bbda5cf1a",
+      "bytes": 4513178,
+      "sha256": "a1756854342b447aad4c5aa881f04e18dacba6bd17e6ff514989996b1b08cd43",
       "entries": {
         "renderer/appearance/themes/xg-depends.css": [
           0,
-          9202
+          24859
         ],
         "renderer/appearance/media/editions/xg-depends-group.webp": [
-          9202,
+          24859,
           327854
         ],
         "renderer/appearance/media/editions/xg-depends-pump.webp": [
-          337056,
+          352713,
           531890
         ],
-        "renderer/appearance/media/editions/xg-depends-bug0.png": [
-          868946,
-          58301
-        ],
-        "renderer/appearance/media/editions/xg-depends-bug1.png": [
-          927247,
-          47779
-        ],
-        "renderer/appearance/media/editions/xg-depends-bug2.png": [
-          975026,
-          45749
-        ],
-        "renderer/appearance/media/editions/xg-depends-bug3.png": [
-          1020775,
-          39991
-        ],
-        "renderer/appearance/media/editions/xg-depends-bug4.png": [
-          1060766,
-          28248
-        ],
-        "renderer/appearance/media/editions/xg-depends-bug5.png": [
-          1089014,
-          39984
-        ],
-        "renderer/appearance/media/editions/xg-depends-bug6.png": [
-          1128998,
-          51100
-        ],
-        "renderer/appearance/media/editions/xg-depends-cart.png": [
-          1180098,
-          86129
-        ],
         "renderer/appearance/media/editions/xg-depends-lime.png": [
-          1266227,
+          884603,
           19540
         ],
         "renderer/appearance/media/editions/xg-depends-logo.png": [
-          1285767,
+          904143,
           8207
         ],
         "renderer/appearance/media/sounds/xg-depends-pump.wav": [
-          1293974,
+          912350,
           758564
         ],
         "radio/audio/xg-depends-station.mp3": [
-          2052538,
+          1670914,
           1454910
+        ],
+        "renderer/appearance/media/editions/xg-depends-night.webp": [
+          3125824,
+          531416
+        ],
+        "renderer/appearance/media/editions/xg-depends-spray.webp": [
+          3657240,
+          855938
         ]
       },
       "preview": {
-        "image": "xg-depends-98be87b7cf4cb2bf12fd0645590ae18fbac2540bf7279a9ec62d6823892b87b9.webp",
+        "image": "xg-depends-5eb8452b6474dfddea0674243333f379ca34764fc761e6ae180e1abb813e201e.webp",
         "audio": "xg-depends-5541cb8ab3704e1e201cc3a279d65368249019a60495082fa832c9868ca6fb8d.wav"
       },
       "paletteColors": [
-        "浅蓝",
-        "红色"
+        "红色",
+        "橙色",
+        "黑色"
       ],
       "hero": "xg-depends-group.webp",
       "cue": "xg-depends-pump.wav",
