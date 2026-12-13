@@ -6,7 +6,13 @@
 
 ## 下载与安装
 
-**[下载最新版 0.3.10 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.10/WillImageGenerator-Setup-x64.exe.sha256.txt)
+**[下载正式版 0.3.10（含双版本选择） · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.10/WillImageGenerator-Setup-x64.exe.sha256.txt)
+
+**[下载 0.3.11 PS 测试版 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe)**　·　[精修教程与兼容说明](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.11)　·　[测试版校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe.sha256.txt)
+
+**已安装早期 0.3.10 的成员**，如需在软件里选择版本，请先保存工作并退出，手动下载上面的同号正式版，选择原目录覆盖安装一次。此后点击「检测更新」可同时查看正式版和 PS 测试版，点击对应的下载按钮才会下载安装包。
+
+只想试用精修的成员可以直接安装 PS 测试版。它有独立的快捷方式和资料目录，可以与正式版并存。打开本地封面，双击进入精修，试用选区、蒙版、取样修复、文字排版和批量 PSD 套版。点击「完成并返回」保留原图和精修稿，按频道水印导出。使用 PSD 时请保留原模板，智能对象按缓存图和位置兼容置入。
 
 [查看本次重大更新](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.10)　·　[历史版本](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases)
 
