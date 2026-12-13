@@ -2,22 +2,22 @@
   "schema": 1,
   "mobile": {
     "package": "studio.will.mobile",
-    "version": "0.1.2-alpha",
-    "versionCode": 3,
-    "tag": "android-v0.1.2-alpha",
-    "file": "Will-Image-Generator-Mobile-0.1.2-alpha.apk",
-    "bytes": 4491184,
-    "sha256": "e3ac0f12124a9bf4bfd60f18b2c6c7a5d513f3de96d3c619c5b92de982d13685",
-    "notes": "手机版固定竖屏，保留 2077 主题。设置中可检测更新，发现新版显示红点，点下载后由你确认安装。包含 0.1.1 的主题图片、电台和彩蛋修复。"
+    "version": "0.1.3-alpha",
+    "versionCode": 4,
+    "tag": "android-v0.1.3-alpha",
+    "file": "Will-Image-Generator-Mobile-0.1.3-alpha.apk",
+    "bytes": 4499376,
+    "sha256": "774d9e55f6373bf57d2057dde27f5243386f07c36ba938ef1a06a9d0d23d72d4",
+    "notes": "手机版保留竖屏创作台。新增「设置 → 网络诊断」，查看设备的系统代理与 VPN 状态，分别测试 OpenAI 和 GitHub 的连接与耗时。诊断无需 Key，不发送提示词，不会生图。"
   },
   "pad": {
     "package": "studio.will.pad",
-    "version": "0.1.2-alpha",
-    "versionCode": 3,
-    "tag": "android-v0.1.2-alpha",
-    "file": "Will-Image-Generator-Pad-0.1.2-alpha.apk",
-    "bytes": 4662870,
-    "sha256": "a6d915e93c5f9c6b58c74b0125a102ad9d0463651ea7e78cd8e333b3bb23fa52",
-    "notes": "平板版保留横屏创作台和 XG 主题。设置中可检测更新，发现新版显示红点，点下载后由你确认安装。包含 0.1.1 的主题图片、电台和彩蛋修复。"
+    "version": "0.1.3-alpha",
+    "versionCode": 4,
+    "tag": "android-v0.1.3-alpha",
+    "file": "Will-Image-Generator-Pad-0.1.3-alpha.apk",
+    "bytes": 4671062,
+    "sha256": "3b52fa464c9f999fcf9808067ed2e9053381d0a049a9abc9f3e15c4fcd53ab52",
+    "notes": "平板版保留横屏创作台。新增「设置 → 网络诊断」，查看设备的系统代理与 VPN 状态，分别测试 OpenAI 和 GitHub 的连接与耗时。诊断无需 Key，不发送提示词，不会生图。"
   }
 }
