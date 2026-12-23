@@ -23,9 +23,9 @@
 | Windows x64 独立测试版 | 适合的任务 | 说明与校验 |
 | --- | --- | --- |
 | **[下载 0.3.11 PS 测试版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe)** | 封面精修、图层与批量套版 | [精修教程](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.11) · [SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe.sha256.txt) |
-| **[下载 0.3.11 第三方 API 测试版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11-api/WillImageGenerator-ThirdParty-Setup-x64.exe)** | Aizex 快速接入、自定义生图和文字接口 | [接入说明](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.11-api) · [SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11-api/WillImageGenerator-ThirdParty-Setup-x64.exe.sha256.txt) |
+| **[下载 0.3.12 第三方 API 测试版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.12-api/WillImageGenerator-ThirdParty-Setup-x64.exe)** | Aizex 标准线路、模型下拉选择、502 诊断 | [接入说明](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.12-api) · [SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.12-api/WillImageGenerator-ThirdParty-Setup-x64.exe.sha256.txt) |
 
-两款测试版可与正式版并存，独立保存资料。第三方 API 测试版基于 0.3.10，可自行复制正式版频道和水印，不复制密钥。首次安装请用上表的下载链接。进入第三方 API 测试版后，「检测更新」可手动选择三个版本。
+两款测试版可与正式版并存，独立保存资料。第三方 API 测试版基于 0.3.10，可自行复制正式版频道和水印，不复制密钥。首次安装请用上表的下载链接。已安装 0.3.11 第三方 API 测试版的用户可在「检测更新」选择 0.3.12。进入第三方 API 测试版后，「检测更新」可手动选择三个版本。
 
 **已安装早期 0.3.10 的成员**，如需在软件里选择版本，请先保存工作并退出，手动下载上面的同号正式版，选择原目录覆盖安装一次。此后点击「检测更新」可同时查看正式版和 PS 测试版，点击对应的下载按钮才会下载安装包。
 
