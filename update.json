@@ -44,5 +44,27 @@
         "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe.sha256.txt"
       }
     ]
+  },
+  "apiPreviewRelease": {
+    "tag_name": "v0.3.11-api",
+    "draft": false,
+    "prerelease": true,
+    "body": "## 0.3.11 第三方 API 测试版 · Windows x64\n\n基于 0.3.10 正式版，保留创作台、频道水印和批量导出。与正式版、PS 测试版分别安装，资料和密钥独立保存。本版不包含 PS 测试版的独立精修工作区。\n\n### 首次接入\n\n1. 在创作台点「接入 API」，选「快速接入 Aizex」或「自定义接口」。填入自己的第三方 Key。可以点「检测连接」读取模型列表，检测不会生成图片，也不能保证模型有生图权限。\n2. 选择用途并保存。生图、标题、封面提示词和优化可分别选择服务。保存多套配置后，在首页切换生图接口。使用正式版预设时，点「接口管理 → 复制预设」，再核对导出目录。\n3. 粘贴提示词，选择目标尺寸、数量，点「生成封面」。每张单独提交，最多三张同时处理。回图后可在任务里查看实际尺寸和服务商返回的用量。\n\n### 使用前请留意\n\n- 支持兼容 OpenAI 的 Responses、Images 和 Chat Completions。需要 HTTPS 接口和 Bearer Key。具体的绘图、参考图、流式输出能力由服务商决定。遇到尺寸或画质参数不兼容时可试用「精简生图参数」。\n- 仅向你信任的服务商提交。所选服务会收到对应的提示词、剧集资料或图片。请勿把 Key 放进名称、网址或反馈截图。若以前发过含完整 Key 的截图，请撤销旧 Key 并创建新 Key。\n- 第三方费用按手填单价估算，支持人民币和美元。生图优先按张，否则根据主响应的输入、输出 Token 计算。未估价不代表免费，实际费用以服务商账单为准。\n- 已入队任务使用提交时的接口。遇到网关错误、超时或未回图时不会自动重复提交。先核对账单，再决定是否手动重试。\n- 保留原始回图。接近目标比例时自动适配，偏差大时可预览裁切或补边。图片链接只接受可直接访问的安全 HTTPS 公网地址。\n- 在「检测更新」手动选择正式版、PS 测试版或第三方 API 测试版。旧版首次安装这款测试版请从 GitHub 下载。安装包未作商业代码签名，可下载同名校验文件核对 SHA-256。",
+    "assets": [
+      {
+        "name": "WillImageGenerator-ThirdParty-Setup-x64.exe",
+        "state": "uploaded",
+        "size": 134617088,
+        "digest": "sha256:c18cf23e83cf20332eb318870af8e8d7635dbe760615b321fd3769fa57e1aca6",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11-api/WillImageGenerator-ThirdParty-Setup-x64.exe"
+      },
+      {
+        "name": "WillImageGenerator-ThirdParty-Setup-x64.exe.sha256.txt",
+        "state": "uploaded",
+        "size": 110,
+        "digest": "sha256:a62ced81b902b821e8f96e179235b5a47ee450ec201dd308d607686e7193161f",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11-api/WillImageGenerator-ThirdParty-Setup-x64.exe.sha256.txt"
+      }
+    ]
   }
 }

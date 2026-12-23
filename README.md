@@ -2,7 +2,7 @@
 
 在 Windows、Android 手机或平板上制作 YouTube 缩略图。Android 版专注生图和频道水印，Windows 版还支持精修、调色和批量导出。
 
-本仓库仅用于发布安装包、可选主题和扩展、教程与版本记录，不提供开发源码。运行时请使用你自己的 OpenAI 项目 API Key，安装包不附带 Key。
+本仓库仅用于发布安装包、可选主题和扩展、教程与版本记录，不提供开发源码。请使用自己的 API Key。正式版与 PS 测试版使用 OpenAI 项目 Key 生图，第三方 API 测试版还可配置兼容接口。安装包不附带 Key。
 
 ## 下载与安装
 
@@ -20,7 +20,12 @@
 
 **[下载正式版 0.3.10（含双版本选择） · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.10/WillImageGenerator-Setup-x64.exe.sha256.txt)
 
-**[下载 0.3.11 PS 测试版 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe)**　·　[精修教程与兼容说明](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.11)　·　[测试版校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe.sha256.txt)
+| Windows x64 独立测试版 | 适合的任务 | 说明与校验 |
+| --- | --- | --- |
+| **[下载 0.3.11 PS 测试版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe)** | 封面精修、图层与批量套版 | [精修教程](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.11) · [SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe.sha256.txt) |
+| **[下载 0.3.11 第三方 API 测试版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11-api/WillImageGenerator-ThirdParty-Setup-x64.exe)** | Aizex 快速接入、自定义生图和文字接口 | [接入说明](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.11-api) · [SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11-api/WillImageGenerator-ThirdParty-Setup-x64.exe.sha256.txt) |
+
+两款测试版可与正式版并存，独立保存资料。第三方 API 测试版基于 0.3.10，可自行复制正式版频道和水印，不复制密钥。首次安装请用上表的下载链接。进入第三方 API 测试版后，「检测更新」可手动选择三个版本。
 
 **已安装早期 0.3.10 的成员**，如需在软件里选择版本，请先保存工作并退出，手动下载上面的同号正式版，选择原目录覆盖安装一次。此后点击「检测更新」可同时查看正式版和 PS 测试版，点击对应的下载按钮才会下载安装包。
 
