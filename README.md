@@ -2,7 +2,7 @@
 
 在 Windows、Android 手机或平板上制作 YouTube 缩略图。Android 版专注生图和频道水印，Windows 版还支持精修、调色和批量导出。
 
-本仓库仅用于发布安装包、可选主题和扩展、教程与版本记录，不提供开发源码。请使用自己的 API Key。正式版与 PS 测试版使用 OpenAI 项目 Key 生图，第三方 API 测试版还可配置兼容接口。安装包不附带 Key。
+本仓库仅用于发布安装包、可选主题和扩展、教程与版本记录，不提供开发源码。请使用自己的 API Key。Windows 版默认支持官方接口，可按需安装自定义 API 扩展。安装包不附带 Key。
 
 ## 下载与安装
 
@@ -18,24 +18,23 @@
 
 ### Windows
 
-**[下载正式版 0.3.10（含双版本选择） · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.10/WillImageGenerator-Setup-x64.exe.sha256.txt)
+**[下载 0.4.0 正式版 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.0/WillImageGenerator-Setup-x64.exe.sha256.txt)　·　[版本记录](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.4.0)
 
-| Windows x64 独立测试版 | 适合的任务 | 说明与校验 |
-| --- | --- | --- |
-| **[下载 0.3.11 PS 测试版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe)** | 封面精修、图层与批量套版 | [精修教程](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.11) · [SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe.sha256.txt) |
-| **[下载 0.3.12 第三方 API 测试版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.12-api/WillImageGenerator-ThirdParty-Setup-x64.exe)** | Aizex 标准线路、模型下拉选择、502 诊断 | [接入说明](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.12-api) · [SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.12-api/WillImageGenerator-ThirdParty-Setup-x64.exe.sha256.txt) |
+**[看 11 张实机截图，了解新版操作](guides/0.4.0/README.md)**
 
-两款测试版可与正式版并存，独立保存资料。第三方 API 测试版基于 0.3.10，可自行复制正式版频道和水印，不复制密钥。首次安装请用上表的下载链接。已安装 0.3.11 第三方 API 测试版的用户可在「检测更新」选择 0.3.12。进入第三方 API 测试版后，「检测更新」可手动选择三个版本。
+已安装正式版的用户可直接点「检测更新」。安装前退出旧版并选择原正式版目录。独立测试版的资料仍单独保留。
 
-**已安装早期 0.3.10 的成员**，如需在软件里选择版本，请先保存工作并退出，手动下载上面的同号正式版，选择原目录覆盖安装一次。此后点击「检测更新」可同时查看正式版和 PS 测试版，点击对应的下载按钮才会下载安装包。
-
-只想试用精修的成员可以直接安装 PS 测试版。它有独立的快捷方式和资料目录，可以与正式版并存。打开本地封面，双击进入精修，试用选区、蒙版、取样修复、文字排版和批量 PSD 套版。点击「完成并返回」保留原图和精修稿，按频道水印导出。使用 PSD 时请保留原模板，智能对象按缓存图和位置兼容置入。
-
-[查看本次重大更新](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.10)　·　[历史版本](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases)
+| 想做什么 | 在哪里操作 |
+| --- | --- |
+| 连续生成、快速挑图 | 创作台按 Ctrl + K 选频道，粘贴提示词后按 Ctrl + Enter。点「审阅」固定左图对比。 |
+| 改名、带水印导出 | 在右下修改文件名，每个频道分别记忆。重名自动加序号，点刷新恢复默认。 |
+| 分层修图或使用兼容接口 | 打开「设置 → 扩展中心」，分别安装 PS 分层精修、自定义 API 与检测。选择第三方服务前请核对域名、费用和资料发送范围。 |
+| 从零练习 | 在「新手教程」用演示 Key 完成一次导出。共 52 章图文、5 节按需下载的基础视频。 |
+| 查看更新 | 每天北京时间 10:00、15:00、20:00 检查软件和主题库。关闭或休眠错过多次只补查一次。新测试版可手动选择。 |
 
 Windows 10 / 11 x64，双击安装。安装至当前用户，无需管理员权限。当前安装包未做商业代码签名，系统可能显示未知发布者。请先退出旧版，升级时选择原安装目录。
 
-## 0.3.10 重大更新
+## 0.3.10 重大更新（历史版本）
 
 - **连续生成、集中挑图。** 主动看图或勾选后暂停跳图，点「看最新」继续跟随。勾选 2～3 张可并排对比。
 - **首页快速导出。** 右下角可直接按频道水印导出当前图或勾选图。异常项留待补齐，其他图片先导出。
@@ -224,7 +223,7 @@ Will Image Generator 0.2.0 将水印设计与成品导出升级为独立工作�
 
 ## 更新
 
-0.3.9 和 0.3.9.1 用户可以直接点击「检测更新」。在 0.3.9.1 中选择 0.3.10 正式版下载，校验通过后点击「退出并安装」。手动更新请先退出旧版并选择原安装目录。
+使用 Windows 正式版时可点击「检测更新」，选择正式版下载。校验通过后点击「退出并安装」。手动更新请先退出旧版并选择原安装目录。
 
 优化、生成、保存或导出任务未完成时，软件会阻止安装更新。等待中的队列会暂停；更新后可继续。Key、历史记录、水印设置、原图与导出文件保留。较旧版本首次使用更新功能，需要手动安装一次新版。
 

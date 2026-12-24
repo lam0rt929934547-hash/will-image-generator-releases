@@ -2,68 +2,24 @@
   "schemaVersion": 1,
   "repository": "lam0rt929934547-hash/will-image-generator-releases",
   "release": {
-    "tag_name": "v0.3.10",
+    "tag_name": "v0.4.0",
     "draft": false,
     "prerelease": false,
-    "body": "### 同号更新 · 可手动选择正式版或 PS 测试版\n\n[下载带双选的 0.3.10 正式版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.10/WillImageGenerator-Setup-x64.exe)　·　[查看 0.3.11 PS 测试版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.11)\n\n已经安装早期 0.3.10 的成员，请保存工作并退出程序，下载本页正式安装包，选择原安装目录手动覆盖一次。版本号相同，旧版不会主动提示此次更新。安装后点「检测更新」即可看到两个版本，自行选择下载。只想试用精修的成员也可直接下载 PS 测试版，独立安装、资料分开。\n\n## 重大更新 · 从粘贴提示词到导出带水印封面\n\n**这次重点改了创作台、导出和安装方式。** 原有功能大致留在熟悉的位置。选好频道，逐套粘贴提示词生成，选中满意的图，点右下角即可按频道水印和目录导出。\n\n### 连续出图时更方便挑图\n\n- 主动查看旧图或勾选后，新图完成不会抢走当前画面。点「看最新」恢复跟随。\n- 勾选 2～3 张后可点「并排对比」。右下角默认导出当前图，勾选后只导出所选图片。\n- 批量导出时，能导出的先完成。缺水印、目录异常的项目会保留，补齐后可单独重试。需要无水印时可明确选择「无水印」。\n\n### 更轻的安装包与新手教程\n\n- 高级编辑、水印设计、本地抠图、基础主题曲库和系统声音响应移至「设置 → 扩展中心」，按需下载。**从旧版升级后，首次使用这些功能需要按提示安装相应扩展。**\n- 新用户可用演示 Key 和示例图片练习一次带水印导出，无需真实 Key，不消耗生图额度。练习与日常频道、队列和历史分开保存。正式生图仍使用自己的 Key。\n- 图文教程随软件提供。入门、对比、编辑、提示词生成和水印设计等 5 段中文字幕视频在观看时按需下载。\n- 修复教程模块缺失可能导致的启动失败，增加打包前后检查。\n\n### 主题声音联动\n\n- 两个基础主题和当前主题库的 57 个主题均可响应音乐。保留 2077 夜之城频谱，新增 K/DA 舞台灯、钢铁侠反应堆、小猫午后爪印等适合各主题的效果。适配小窗口、浅色主题和并排对比。\n- 在「设置 → 声音联动」选择「关闭」「仅电台」或「跟随电脑声音」。默认「仅电台」，随电台本地歌曲和 MV 的频段变化。\n- 浏览器、其他播放器等声音可选「跟随电脑声音」。首次使用按提示安装扩展，只读取 Windows 默认播放设备的音量峰值，不用麦克风，不保存或上传音频。最小化或关闭动态背景会暂停响应。请确保已开启主题动效和动态背景，并留意 Windows 减少动效设置。\n\n### 安装与升级\n\nWindows 10 / 11 x64。使用软件内「检测更新」或下载 **WillImageGenerator-Setup-x64.exe**。手动安装前请保存工作、退出旧版并选原安装目录。无需手动下载其余附件。安装包未做商业代码签名，可用同名 .sha256.txt 文件核对完整性。\n",
+    "body": "## 0.4.0 正式版 · 从连续做图到按频道交付\n\n[查看图文对照表与操作入口](https://github.com/lam0rt929934547-hash/will-image-generator-releases/blob/main/guides/0.4.0/README.md)\n\n- 创作台沿用原布局。Ctrl + K 找频道、目录或操作，Ctrl + Enter 连续提交，参考图可固定。暂停时等待任务带锁，队列上方和提示词旁都能继续。\n- 右下角直接改文件名，每个频道分别记住手填名称。点刷新恢复默认，重名自动加序号。可在审阅时固定左图，跨频道导出先处理正常项。\n- 「设置 → 扩展中心」可分别安装 PS 分层精修和自定义 API 与检测。保留内置经典编辑和官方接口。选择兼容服务前请确认接收资料的域名和收费规则。\n- 主题库按估扣历史测试后的下载量排序。优化菜单定位、键盘焦点和弹窗关闭，修正 XG 展开时的字色，移除 2077 额外的双侧响应图标。\n- 新手教程共 52 章，新增 9 章图文。用演示 Key 和样例回图练习带水印导出，练习不会调用生图服务。\n- 每天北京时间 10:00、15:00、20:00 自动检查软件和主题库。错过多个时段只补查一次。新测试版可自行选择，旧 PS 和第三方 API 测试版已并入正式版。\n\n覆盖安装会修正旧版在 Windows 中登记的卸载路径。\n\nWindows 10 / 11 x64。普通用户只需下载 WillImageGenerator-Setup-x64.exe。安装前保存工作、退出旧版并选原正式版目录。独立测试版的资料不会自动迁移。两个 .willpack 附件供扩展中心按需安装。安装程序未做商业代码签名，可核对同名 SHA-256 文件。",
     "assets": [
       {
         "name": "WillImageGenerator-Setup-x64.exe",
         "state": "uploaded",
-        "size": 133704192,
-        "digest": "sha256:970036f49578b13ddc468c2efeb2ae90795e7eddc8ed6aa696a62851fb5883b9",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.10/WillImageGenerator-Setup-x64.exe"
+        "size": 135028736,
+        "digest": "sha256:a109a5b573b5a530160c9dd8171a0433f982736f3a01438cd40ec9f16091890d",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.0/WillImageGenerator-Setup-x64.exe"
       },
       {
         "name": "WillImageGenerator-Setup-x64.exe.sha256.txt",
         "state": "uploaded",
         "size": 99,
-        "digest": "sha256:cab80043425f581c48096a483c5e269a3b2c1e5e65ad566aa64a47150e9d12af",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.10/WillImageGenerator-Setup-x64.exe.sha256.txt"
-      }
-    ]
-  },
-  "psPreviewRelease": {
-    "tag_name": "v0.3.11",
-    "draft": false,
-    "prerelease": true,
-    "body": "## 封面精修工作区 · 公开测试\n\n[下载 0.3.11 PS 测试版 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe)　·　[校验文件](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe.sha256.txt)　·　[返回 0.3.10 正式版](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.3.10)\n\n可与正式版并排安装。测试版有单独的快捷方式和资料目录，频道、Key、历史及精修稿与正式版分开。可以直接打开本地图片试用精修，无需调用生图 API。选用正式版的图片时，请另选测试导出文件夹。\n\n### 从一张封面开始\n\n1. 在创作台打开一张图片，双击封面或点击「精修」。顶部保留当前主题，左侧选工具，右侧可调整属性、图层和历史记录。\n2. 用矩形、套索或魔棒选择区域，配合图层蒙版、置入图片和自由变换换背景。智能选择主体首次需安装本地抠图扩展。\n3. 建立修复层，用 J 修复画笔或 S 仿制图章，按住 Alt 单击取样，再涂抹处理空缺。按 T 添加文字。Ctrl+Z 撤销，Ctrl+S 保存工程。\n4. 点「完成并返回」回到原卡片，可在原图和精修版间切换。选好频道水印后，直接用右下角按钮导出。频道水印由导出环节统一叠加。\n\n### 批量套用 PSD 模板\n\n勾选多张封面，打开其中一张的精修工作区，点「PSD 模板」。指定封面图层及文字，核对每张图的标题和预览后应用。缺少资料时可手填。首次读写 PSD 按提示安装水印设计扩展。Ctrl+Shift+S 可另存分层 PSD 副本，保留源文件。\n\n测试版以 Will 本地工程为准。智能对象按缓存图和位置兼容置入，复杂蒙版、样式、字体排版和智能对象内部编辑能力不保证完整往返。建议使用模板副本测试，长边不超过 8192 像素，总尺寸不超过 1600 万像素。\n\n### 获取与切换\n\n安装包未做商业代码签名，可对照上方 SHA-256 校验文件。新版「检测更新」列出正式版与 PS 测试版，用户点击相应下载按钮后才开始下载。已安装旧 0.3.10 的用户如需软件内双选，请先手动覆盖安装带双选的同号正式版。仅试用精修也可直接下载本页测试版。\n",
-    "assets": [
-      {
-        "name": "WillImageGenerator-PS-Setup-x64.exe",
-        "state": "uploaded",
-        "size": 133769216,
-        "digest": "sha256:52032a9ce05c30cd8583abeb17291375c514ecd88cde5492ee28f7c0b60ae1cb",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe"
-      },
-      {
-        "name": "WillImageGenerator-PS-Setup-x64.exe.sha256.txt",
-        "state": "uploaded",
-        "size": 102,
-        "digest": "sha256:1312226c31dc76f2d68493b185e515c2ff0bf5dc7b4b4492bec3e94e52afeecf",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.11/WillImageGenerator-PS-Setup-x64.exe.sha256.txt"
-      }
-    ]
-  },
-  "apiPreviewRelease": {
-    "tag_name": "v0.3.12-api",
-    "draft": false,
-    "prerelease": true,
-    "body": "## 0.3.12 第三方 API 测试版 · Windows x64\n\n已安装 0.3.11 第三方 API 测试版的成员可以通过「检测更新」手动下载并覆盖安装。开启软件更新提醒后，定时检查也会提示此版本。正式版与 PS 测试版保持不变。\n\n### 生图线路和模型\n\n- Aizex 默认使用标准线路 codex-api.aizex.net。已保存香港线路的成员在创作台点「改用标准线路」，核对地址并确认。切换不会自动重发旧任务。\n- 在「接口管理」里粘贴 Key 后，点「获取模型列表」。只读取服务商列出的模型，不发起生图。可从下拉框选择主模型、绘图工具模型或手动填写。列表与实际绘图权限可能不同。\n- 创作台左下角可切换生图模型，也可刷新模型列表。选择只影响后续生图，独立的文字模型和已提交任务保持原样。\n- 采用 Aizex 的 Responses 预设时，可先沿用主模型 gpt-6.2-sol 和绘图工具 gpt-image-2，先提交一张验证。\n\n### 部分提示词出现 502 时\n\n进入「失败详情」查看线路、模型、请求耗时、提交字符数及参考图数量。服务商如果明确给出审核、输入长度、参数或超时等错误，会显示对应提示。只收到网关错误时，无法据此判断提示词是否违规。\n\n先核对服务商用量，确认是否已经计费。软件不会自动重发。点「重试」沿用原参数。要更换模型、线路或提示词，请点「编辑提示词」后重新提交。\n\n### 首次安装\n\n与 0.3.10 正式版、0.3.11 PS 测试版独立安装。创作台点「接入 API」并选择 Aizex 或自定义 HTTPS 接口。只使用你信任的服务商。四项功能可各自选择服务，费用以服务商账单为准。可自行复制正式版的频道和水印，密钥不复制。\n\nWindows 安装包未做商业代码签名，可下载同名 SHA-256 文件核对。",
-    "assets": [
-      {
-        "name": "WillImageGenerator-ThirdParty-Setup-x64.exe",
-        "state": "uploaded",
-        "size": 134697984,
-        "digest": "sha256:020ab4d0b6fcb8edb4cdcf822bbd72729f62e37195ebe4da206f7a5632bf7858",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.12-api/WillImageGenerator-ThirdParty-Setup-x64.exe"
-      },
-      {
-        "name": "WillImageGenerator-ThirdParty-Setup-x64.exe.sha256.txt",
-        "state": "uploaded",
-        "size": 110,
-        "digest": "sha256:d0e473b0661f8a9f6a8459f1bf8af82dec7a1ad034c485be7d77f08fd007fefd",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.3.12-api/WillImageGenerator-ThirdParty-Setup-x64.exe.sha256.txt"
+        "digest": "sha256:346c9849fcb0d21f3a79c2aa801091aee8d737043f256e9d733ac7683b98d926",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.0/WillImageGenerator-Setup-x64.exe.sha256.txt"
       }
     ]
   }
