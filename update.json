@@ -22,5 +22,9 @@
         "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.0/WillImageGenerator-Setup-x64.exe.sha256.txt"
       }
     ]
+  },
+  "previewIndex": {
+    "path": "windows/previews/index.json",
+    "sha256": "a5c4a999d24d0fbfb7b214c6ff24d0468c7f1b43d8eacd8d4a1f7b141e1339a2"
   }
 }
