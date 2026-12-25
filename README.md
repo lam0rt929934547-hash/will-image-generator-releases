@@ -18,9 +18,11 @@
 
 ### Windows
 
-**[下载 0.4.0 正式版 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.0/WillImageGenerator-Setup-x64.exe.sha256.txt)　·　[版本记录](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.4.0)
+**[下载 0.4.1 正式版 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.1/WillImageGenerator-Setup-x64.exe.sha256.txt)　·　[版本记录](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.4.1)
 
-**[看 11 张实机截图，了解新版操作](guides/0.4.0/README.md)**
+在导出工作台可直接移除所选或清空本批。选择「编辑封面 → PS 分层精修」即可按需安装多画板编辑器。原来安装过精修的用户请先更新主程序，再到「设置 → 扩展中心」更新，重启软件后生效。
+
+[PS 精修 2.0.0 离线扩展包](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.1/Will-ps-2.0.0.willpack)　·　[查看 0.4.0 操作图解](guides/0.4.0/README.md)
 
 已安装正式版的用户可直接点「检测更新」。安装前退出旧版并选择原正式版目录。独立测试版的资料仍单独保留。
 
@@ -29,7 +31,7 @@
 | 连续生成、快速挑图 | 创作台按 Ctrl + K 选频道，粘贴提示词后按 Ctrl + Enter。点「审阅」固定左图对比。 |
 | 改名、带水印导出 | 在右下修改文件名，每个频道分别记忆。重名自动加序号，点刷新恢复默认。 |
 | 分层修图或使用兼容接口 | 打开「设置 → 扩展中心」，分别安装 PS 分层精修、自定义 API 与检测。选择第三方服务前请核对域名、费用和资料发送范围。 |
-| 从零练习 | 在「新手教程」用演示 Key 完成一次导出。共 52 章图文、5 节按需下载的基础视频。 |
+| 从零练习 | 在「新手教程」用演示 Key 完成一次导出。附图文操作说明和 5 节按需下载的基础视频。 |
 | 查看更新 | 每天北京时间 10:00、15:00、20:00 检查软件和主题库。关闭或休眠错过多次只补查一次。新测试版可手动选择。 |
 
 Windows 10 / 11 x64，双击安装。安装至当前用户，无需管理员权限。当前安装包未做商业代码签名，系统可能显示未知发布者。请先退出旧版，升级时选择原安装目录。

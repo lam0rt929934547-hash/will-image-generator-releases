@@ -1,0 +1,50 @@
+{
+  "data": {
+    "schema": 1,
+    "scope": "will-image-generator/windows-x64/ps",
+    "host": "0.4.1",
+    "pack": {
+      "id": "ps",
+      "name": "PS 分层精修",
+      "desc": "多画板、扩画布、图层样式、蒙版和局部修图。PSD 读写与智能抠图可按需加装。",
+      "version": "2.0.0",
+      "file": "Will-ps-2.0.0.willpack",
+      "bytes": 78857,
+      "sha256": "d39e1692b768f05ecd4c94c2c0e60323014fde592fc948dcba9e0ae68199d4c9",
+      "files": [
+        {
+          "path": "app/renderer/ps-engine.js",
+          "bytes": 70750,
+          "sha256": "2e21cc05773fcd7dfd54195e26bb472cea55f7310b02b442c980a797e522778d"
+        },
+        {
+          "path": "app/renderer/ps-studio.css",
+          "bytes": 25534,
+          "sha256": "6ea3dda43254cce5c364e62db0499e1e6c951dd0b8d939255c59ba44bd3a848a"
+        },
+        {
+          "path": "app/renderer/ps-studio.js",
+          "bytes": 57243,
+          "sha256": "0e5782d957fd1ef5ba45ca36017964fef76064aac415babe856e61afa0205add"
+        },
+        {
+          "path": "app/renderer/ps-template.css",
+          "bytes": 5187,
+          "sha256": "97876425a1c78e923b1f2f94eaf581e7693b0861c82c7ea5b6d399284bfd3e65"
+        },
+        {
+          "path": "app/renderer/ps-template.js",
+          "bytes": 25062,
+          "sha256": "2de8cc98fce33c0957ed4f5279d79ee8ed148ba1f387dbc278f3825bc5e80fdf"
+        },
+        {
+          "path": "app/renderer/ps-tools.js",
+          "bytes": 46633,
+          "sha256": "0ae24681520572b43b822cf776f2736cee6cb45017e4c45ddff9fbdfaaa03aa5"
+        }
+      ],
+      "url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.1/Will-ps-2.0.0.willpack"
+    }
+  },
+  "signature": "kk3gLzYwnhiV4c-XISTUrkkDW4i2O03IweTHdQgn6GWvAxFL78lZ_iqsAXmO8HpxcZj5tZgNM3kuOJrmV3RGBQ"
+}

@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "repository": "lam0rt929934547-hash/will-image-generator-releases",
   "release": {
-    "tag_name": "v0.4.0",
+    "tag_name": "v0.4.1",
     "draft": false,
     "prerelease": false,
-    "body": "## 0.4.0 正式版 · 从连续做图到按频道交付\n\n[查看图文对照表与操作入口](https://github.com/lam0rt929934547-hash/will-image-generator-releases/blob/main/guides/0.4.0/README.md)\n\n- 创作台沿用原布局。Ctrl + K 找频道、目录或操作，Ctrl + Enter 连续提交，参考图可固定。暂停时等待任务带锁，队列上方和提示词旁都能继续。\n- 右下角直接改文件名，每个频道分别记住手填名称。点刷新恢复默认，重名自动加序号。可在审阅时固定左图，跨频道导出先处理正常项。\n- 「设置 → 扩展中心」可分别安装 PS 分层精修和自定义 API 与检测。保留内置经典编辑和官方接口。选择兼容服务前请确认接收资料的域名和收费规则。\n- 主题库按估扣历史测试后的下载量排序。优化菜单定位、键盘焦点和弹窗关闭，修正 XG 展开时的字色，移除 2077 额外的双侧响应图标。\n- 新手教程共 52 章，新增 9 章图文。用演示 Key 和样例回图练习带水印导出，练习不会调用生图服务。\n- 每天北京时间 10:00、15:00、20:00 自动检查软件和主题库。错过多个时段只补查一次。新测试版可自行选择，旧 PS 和第三方 API 测试版已并入正式版。\n\n覆盖安装会修正旧版在 Windows 中登记的卸载路径。\n\nWindows 10 / 11 x64。普通用户只需下载 WillImageGenerator-Setup-x64.exe。安装前保存工作、退出旧版并选原正式版目录。独立测试版的资料不会自动迁移。两个 .willpack 附件供扩展中心按需安装。安装程序未做商业代码签名，可核对同名 SHA-256 文件。",
+    "body": "## 0.4.1 正式版 · 导出工作台与 PS 精修 2.0\n\n### 批量出图\n- 导出工作台常驻「移除所选」与「清空」，单图模式只移除当前画板。清空会再次确认，误操作可撤销，保留原图与已导出的文件。\n- 从创作台添加时能按频道和关键词找图，已在本批的图片会标记。多选时直接显示修改范围。\n- 提示词生成页固定新剧入口，长列表可搜索频道与剧集。历史记录点图可回创作台，水印设计可从空画布设置尺寸。\n\n### PS 分层精修 2.0 · 可选安装\n- 在「编辑封面 → PS 分层精修」打开。正方形图片可直接扩展为 16:9，预览定位与背景，不拉伸原图。\n- 支持多画板、跨画板图层、标尺与参考线、编组与剪贴蒙版、图层样式、局部修图及分画板导出。新手教程中可搜索「PS 精修」。\n- 已安装旧精修的用户请先升级主程序，再到「设置 → 扩展中心」更新并重启。扩展中心支持独立检查与还原。旧版精修无法继续编辑新版多画板工程，请保留分层工程。\n- PSD 读写需水印设计扩展。PSD 按当前画板导出，复杂效果采用合成预览并保留源图层，部分效果无法作为 Photoshop 原生参数继续编辑。\n\nWindows x64。升级前请保存工作并退出软件。直接下载主程序即可，PS 扩展按需获取。",
     "assets": [
       {
         "name": "WillImageGenerator-Setup-x64.exe",
         "state": "uploaded",
-        "size": 135028736,
-        "digest": "sha256:a109a5b573b5a530160c9dd8171a0433f982736f3a01438cd40ec9f16091890d",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.0/WillImageGenerator-Setup-x64.exe"
+        "size": 134412288,
+        "digest": "sha256:e63f902b6e7078120aaeeab86fcde5293d6301ce93d3cfb2fce71cb54ccc1349",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.1/WillImageGenerator-Setup-x64.exe"
       },
       {
         "name": "WillImageGenerator-Setup-x64.exe.sha256.txt",
         "state": "uploaded",
         "size": 99,
-        "digest": "sha256:346c9849fcb0d21f3a79c2aa801091aee8d737043f256e9d733ac7683b98d926",
-        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.0/WillImageGenerator-Setup-x64.exe.sha256.txt"
+        "digest": "sha256:7be354db907a67dd47058bbb7532d059792f1782743ccb2d4a3f4d736a5cb359",
+        "browser_download_url": "https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.1/WillImageGenerator-Setup-x64.exe.sha256.txt"
       }
     ]
   },
