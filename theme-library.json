@@ -10474,7 +10474,7 @@
       "id": "obsidian-seraph",
       "name": "黑曜天使",
       "short": "黑曜天使",
-      "description": "双翼蓄光，晶羽的光亮随音乐强弱起伏。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
+      "description": "低音点亮面甲与翼脉，中音唤醒光环，高音闪过晶羽，强拍掠过目镜。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
       "categories": [
         "奇幻",
         "科幻"
@@ -10483,6 +10483,7 @@
         "中性色"
       ],
       "tags": [
+        "分频响应",
         "音频响应",
         "黑曜石",
         "天使",
@@ -10496,50 +10497,66 @@
       "tone": "dark",
       "base": "#14151a",
       "accent": "#ee5361",
-      "tag": "themes-041-elise-collection",
+      "tag": "themes-042-bands",
       "file": "Will-Theme-obsidian-seraph.willtheme",
-      "bytes": 13938841,
-      "sha256": "53bcc71f4a05aa8f54eeb53ba6c567c1e15b1e7de3b8bf76f27b1ed0b69b983e",
+      "bytes": 14136603,
+      "sha256": "93f96e9a6cfe040d948c68286fafcf046f746c6b29e5e83cdc647d7c5c99348e",
       "entries": {
         "renderer/appearance/themes/obsidian-seraph.css": [
           0,
-          29069
+          32891
         ],
         "renderer/appearance/media/editions/obsidian-seraph-art.webp": [
-          29069,
+          32891,
           163290
         ],
         "renderer/appearance/media/editions/obsidian-seraph-idle.webp": [
-          192359,
+          196181,
           3439260
         ],
         "renderer/appearance/media/editions/obsidian-seraph-audio.webp": [
-          3631619,
+          3635441,
           114318
         ],
         "renderer/appearance/media/editions/obsidian-seraph-egg.webp": [
-          3745937,
+          3749759,
           7778538
         ],
         "renderer/appearance/media/editions/obsidian-seraph-lines.webp": [
-          11524475,
+          11528297,
           1976
         ],
         "renderer/appearance/media/editions/obsidian-seraph-badge.webp": [
-          11526451,
+          11530273,
           10186
         ],
         "renderer/appearance/media/editions/obsidian-seraph-mark.webp": [
-          11536637,
+          11540459,
           2038
         ],
         "renderer/appearance/media/sounds/obsidian-seraph-elise.wav": [
-          11538675,
+          11542497,
           256078
         ],
         "radio/audio/obsidian-seraph-fur-elise.ogg": [
-          11794753,
+          11798575,
           2144088
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-band-bass.webp": [
+          13942663,
+          72226
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-band-mid.webp": [
+          14014889,
+          29710
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-band-high.webp": [
+          14044599,
+          75386
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-band-beat.webp": [
+          14119985,
+          16618
         ]
       },
       "preview": {
@@ -10575,7 +10592,7 @@
       "id": "midnight-vinyl",
       "name": "雨夜唱片店",
       "short": "雨夜唱片店",
-      "description": "唱针落下，黑胶、雨窗和暖灯陪伴创作。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
+      "description": "暖灯随低音起伏，中音点亮唱片纹路，高音映出窗外雨光，强拍落在唱针。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
       "categories": [
         "治愈",
         "音乐"
@@ -10584,6 +10601,7 @@
         "暖色"
       ],
       "tags": [
+        "分频响应",
         "音频响应",
         "猫咪",
         "黑胶",
@@ -10598,50 +10616,66 @@
       "tone": "dark",
       "base": "#211b1b",
       "accent": "#ffad68",
-      "tag": "themes-041-elise-collection",
+      "tag": "themes-042-bands",
       "file": "Will-Theme-midnight-vinyl.willtheme",
-      "bytes": 11657403,
-      "sha256": "76282c3c353062cb8caa8832865f462461517d7c36666d63b538bf7a491c3499",
+      "bytes": 11786062,
+      "sha256": "047930ec622da64b203bdc4f81d7afd36ce43e536d8cfd8bc49db0d641b3c2ce",
       "entries": {
         "renderer/appearance/themes/midnight-vinyl.css": [
           0,
-          27977
+          31788
         ],
         "renderer/appearance/media/editions/midnight-vinyl-art.webp": [
-          27977,
+          31788,
           202214
         ],
         "renderer/appearance/media/editions/midnight-vinyl-idle.webp": [
-          230191,
+          234002,
           3802132
         ],
         "renderer/appearance/media/editions/midnight-vinyl-audio.webp": [
-          4032323,
+          4036134,
           67866
         ],
         "renderer/appearance/media/editions/midnight-vinyl-egg.webp": [
-          4100189,
+          4104000,
           5082792
         ],
         "renderer/appearance/media/editions/midnight-vinyl-lines.webp": [
-          9182981,
+          9186792,
           20680
         ],
         "renderer/appearance/media/editions/midnight-vinyl-badge.webp": [
-          9203661,
+          9207472,
           51342
         ],
         "renderer/appearance/media/editions/midnight-vinyl-mark.webp": [
-          9255003,
+          9258814,
           2234
         ],
         "renderer/appearance/media/sounds/midnight-vinyl-elise.wav": [
-          9257237,
+          9261048,
           256078
         ],
         "radio/audio/midnight-vinyl-fur-elise.ogg": [
-          9513315,
+          9517126,
           2144088
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-band-bass.webp": [
+          11661214,
+          61938
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-band-mid.webp": [
+          11723152,
+          23758
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-band-high.webp": [
+          11746910,
+          24600
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-band-beat.webp": [
+          11771510,
+          14552
         ]
       },
       "preview": {
@@ -10677,7 +10711,7 @@
       "id": "boreal-dome",
       "name": "极光观测站",
       "short": "极光观测站",
-      "description": "跟随极光观星，追踪流星和倒影。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
+      "description": "低音唤醒湖面倒影，中音点亮极光，高音闪烁星辰，强拍划出流星。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
       "categories": [
         "自然",
         "风景"
@@ -10686,6 +10720,7 @@
         "冷色"
       ],
       "tags": [
+        "分频响应",
         "音频响应",
         "极光",
         "天文台",
@@ -10699,50 +10734,66 @@
       "tone": "dark",
       "base": "#091b30",
       "accent": "#78f4d6",
-      "tag": "themes-041-elise-collection",
+      "tag": "themes-042-bands",
       "file": "Will-Theme-boreal-dome.willtheme",
-      "bytes": 14760308,
-      "sha256": "91b24d476d22f6bf0925d140a29b3af34d7332b60b16c8b58c44e85ff76508cb",
+      "bytes": 14923451,
+      "sha256": "c7261770d22913223868ef93506bfee39daf799486ea04fea5ef78cf4beb06c7",
       "entries": {
         "renderer/appearance/themes/boreal-dome.css": [
           0,
-          27896
+          31647
         ],
         "renderer/appearance/media/editions/boreal-dome-art.webp": [
-          27896,
+          31647,
           198344
         ],
         "renderer/appearance/media/editions/boreal-dome-idle.webp": [
-          226240,
+          229991,
           5860602
         ],
         "renderer/appearance/media/editions/boreal-dome-audio.webp": [
-          6086842,
+          6090593,
           105720
         ],
         "renderer/appearance/media/editions/boreal-dome-egg.webp": [
-          6192562,
+          6196313,
           6141038
         ],
         "renderer/appearance/media/editions/boreal-dome-lines.webp": [
-          12333600,
+          12337351,
           9436
         ],
         "renderer/appearance/media/editions/boreal-dome-badge.webp": [
-          12343036,
+          12346787,
           13842
         ],
         "renderer/appearance/media/editions/boreal-dome-mark.webp": [
-          12356878,
+          12360629,
           3264
         ],
         "renderer/appearance/media/sounds/boreal-dome-elise.wav": [
-          12360142,
+          12363893,
           256078
         ],
         "radio/audio/boreal-dome-fur-elise.ogg": [
-          12616220,
+          12619971,
           2144088
+        ],
+        "renderer/appearance/media/editions/boreal-dome-band-bass.webp": [
+          14764059,
+          22166
+        ],
+        "renderer/appearance/media/editions/boreal-dome-band-mid.webp": [
+          14786225,
+          99134
+        ],
+        "renderer/appearance/media/editions/boreal-dome-band-high.webp": [
+          14885359,
+          28246
+        ],
+        "renderer/appearance/media/editions/boreal-dome-band-beat.webp": [
+          14913605,
+          9846
         ]
       },
       "preview": {
@@ -10778,7 +10829,7 @@
       "id": "kun-sky",
       "name": "云海游鲲",
       "short": "云海游鲲",
-      "description": "行云流水，金线随乐起伏，灵鲲跃入云海。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
+      "description": "低音晕染朝日，中音勾勒鲲身，高音点亮金箔，强拍唤醒鲲眼。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
       "categories": [
         "国风",
         "奇幻"
@@ -10787,6 +10838,7 @@
         "暖色"
       ],
       "tags": [
+        "分频响应",
         "音频响应",
         "国风",
         "云海",
@@ -10801,50 +10853,66 @@
       "tone": "light",
       "base": "#f7f0db",
       "accent": "#a3422c",
-      "tag": "themes-041-elise-collection",
+      "tag": "themes-042-bands",
       "file": "Will-Theme-kun-sky.willtheme",
-      "bytes": 11674752,
-      "sha256": "c1754f54f38e166ab15e12ce43a6e977d4a1a668c44b0ad61528ae3dbc3e1642",
+      "bytes": 11831118,
+      "sha256": "27405d282e70deb623cb108ccc3436bc05d1e8e75ca79328b746c785a10114fa",
       "entries": {
         "renderer/appearance/themes/kun-sky.css": [
           0,
-          27538
+          31144
         ],
         "renderer/appearance/media/editions/kun-sky-art.webp": [
-          27538,
+          31144,
           231786
         ],
         "renderer/appearance/media/editions/kun-sky-idle.webp": [
-          259324,
+          262930,
           3912568
         ],
         "renderer/appearance/media/editions/kun-sky-audio.webp": [
-          4171892,
+          4175498,
           73134
         ],
         "renderer/appearance/media/editions/kun-sky-egg.webp": [
-          4245026,
+          4248632,
           4976006
         ],
         "renderer/appearance/media/editions/kun-sky-lines.webp": [
-          9221032,
+          9224638,
           39214
         ],
         "renderer/appearance/media/editions/kun-sky-badge.webp": [
-          9260246,
+          9263852,
           13116
         ],
         "renderer/appearance/media/editions/kun-sky-mark.webp": [
-          9273362,
+          9276968,
           1224
         ],
         "renderer/appearance/media/sounds/kun-sky-elise.wav": [
-          9274586,
+          9278192,
           256078
         ],
         "radio/audio/kun-sky-fur-elise.ogg": [
-          9530664,
+          9534270,
           2144088
+        ],
+        "renderer/appearance/media/editions/kun-sky-band-bass.webp": [
+          11678358,
+          59496
+        ],
+        "renderer/appearance/media/editions/kun-sky-band-mid.webp": [
+          11737854,
+          48642
+        ],
+        "renderer/appearance/media/editions/kun-sky-band-high.webp": [
+          11786496,
+          21600
+        ],
+        "renderer/appearance/media/editions/kun-sky-band-beat.webp": [
+          11808096,
+          23022
         ]
       },
       "preview": {

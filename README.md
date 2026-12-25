@@ -18,13 +18,15 @@
 
 ### Windows
 
-**[下载 0.4.1 正式版 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.1/WillImageGenerator-Setup-x64.exe.sha256.txt)　·　[版本记录](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.4.1)
+**[下载 0.4.2 正式版 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.2/WillImageGenerator-Setup-x64.exe.sha256.txt)　·　[版本记录](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.4.2)
 
 在导出工作台可直接移除所选或清空本批。选择「编辑封面 → PS 分层精修」即可按需安装多画板编辑器。原来安装过精修的用户请先更新主程序，再到「设置 → 扩展中心」更新，重启软件后生效。
 
-**新版教程已随 0.4.1 同号更新。** 旧 0.4.1 请退出后手动覆盖安装。按 F1 打开教程，可搜索方图扩展、批量导出或队列暂停。图文随包，视频在软件中按需获取。
+**新增主题分频响应。** 打开「切换主题 → 更多主题」，点「音频响应」，再选「仅看分频」。已安装黑曜天使、雨夜唱片店、极光观测站或云海游鲲的用户，请在主题卡片上点「更新」。其他主题保持原样。
 
-[PS 精修 2.0.0 离线扩展包](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.1/Will-ps-2.0.0.willpack)　·　[查看 0.4.0 操作图解](guides/0.4.0/README.md)
+内置电台直接支持低频、中频、高频与强拍联动。如需跟随电脑上其他应用的声音，请在「设置 → 扩展中心」安装或更新「系统声音响应」，再选择「跟随电脑声音」。仅在本机分析默认播放设备，不使用麦克风，不保存或上传音频。最小化时暂停。
+
+[系统声音响应离线扩展包](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.2/Will-pulse-0.4.2.willpack)　·　[PS 精修 2.0.0 离线扩展包](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.2/Will-ps-2.0.0.willpack)　·　[查看 0.4.0 操作图解](guides/0.4.0/README.md)
 
 已安装正式版的用户可直接点「检测更新」。安装前退出旧版并选择原正式版目录。独立测试版的资料仍单独保留。
 
