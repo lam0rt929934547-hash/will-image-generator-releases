@@ -10469,6 +10469,412 @@
           "seconds": 52
         }
       ]
+    },
+    {
+      "id": "obsidian-seraph",
+      "name": "黑曜天使",
+      "short": "黑曜天使",
+      "description": "双翼蓄光，面甲与晶羽随低音展开。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
+      "categories": [
+        "奇幻",
+        "科幻"
+      ],
+      "colors": [
+        "中性色"
+      ],
+      "tags": [
+        "音频响应",
+        "黑曜石",
+        "天使",
+        "机甲",
+        "羽翼",
+        "守护者",
+        "angel",
+        "钢琴",
+        "致爱丽丝"
+      ],
+      "tone": "dark",
+      "base": "#14151a",
+      "accent": "#ee5361",
+      "tag": "themes-041-elise-collection",
+      "file": "Will-Theme-obsidian-seraph.willtheme",
+      "bytes": 13938841,
+      "sha256": "53bcc71f4a05aa8f54eeb53ba6c567c1e15b1e7de3b8bf76f27b1ed0b69b983e",
+      "entries": {
+        "renderer/appearance/themes/obsidian-seraph.css": [
+          0,
+          29069
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-art.webp": [
+          29069,
+          163290
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-idle.webp": [
+          192359,
+          3439260
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-audio.webp": [
+          3631619,
+          114318
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-egg.webp": [
+          3745937,
+          7778538
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-lines.webp": [
+          11524475,
+          1976
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-badge.webp": [
+          11526451,
+          10186
+        ],
+        "renderer/appearance/media/editions/obsidian-seraph-mark.webp": [
+          11536637,
+          2038
+        ],
+        "renderer/appearance/media/sounds/obsidian-seraph-elise.wav": [
+          11538675,
+          256078
+        ],
+        "radio/audio/obsidian-seraph-fur-elise.ogg": [
+          11794753,
+          2144088
+        ]
+      },
+      "preview": {
+        "image": "obsidian-seraph-039be62bf595ba1f767d9e5722c055992e6f547cebe454e8df1538b3f449d4df.webp",
+        "audio": "obsidian-seraph-606748776363aa4bc28def9f617d243920031d810705b2a721c1206ec31ba2cf.wav"
+      },
+      "paletteColors": [
+        "#14151a",
+        "#ee5361"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "obsidian-seraph-039be62bf595ba1f767d9e5722c055992e6f547cebe454e8df1538b3f449d4df.webp",
+        "area": [
+          24245400,
+          57905400,
+          132304200
+        ]
+      },
+      "hero": "obsidian-seraph-art.webp",
+      "cue": "obsidian-seraph-elise.wav",
+      "tracks": [
+        {
+          "id": "obsidian-seraph-fur-elise",
+          "file": "obsidian-seraph-fur-elise.ogg",
+          "title": "致爱丽丝 · Für Elise",
+          "artist": "Beethoven · V Gao",
+          "seconds": 177
+        }
+      ]
+    },
+    {
+      "id": "midnight-vinyl",
+      "name": "雨夜唱片店",
+      "short": "雨夜唱片店",
+      "description": "唱针落下，黑胶、雨窗和暖灯陪伴创作。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
+      "categories": [
+        "治愈",
+        "音乐"
+      ],
+      "colors": [
+        "暖色"
+      ],
+      "tags": [
+        "音频响应",
+        "猫咪",
+        "黑胶",
+        "雨夜",
+        "唱片机",
+        "暖灯",
+        "猫",
+        "vinyl",
+        "钢琴",
+        "致爱丽丝"
+      ],
+      "tone": "dark",
+      "base": "#211b1b",
+      "accent": "#ffad68",
+      "tag": "themes-041-elise-collection",
+      "file": "Will-Theme-midnight-vinyl.willtheme",
+      "bytes": 11657403,
+      "sha256": "76282c3c353062cb8caa8832865f462461517d7c36666d63b538bf7a491c3499",
+      "entries": {
+        "renderer/appearance/themes/midnight-vinyl.css": [
+          0,
+          27977
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-art.webp": [
+          27977,
+          202214
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-idle.webp": [
+          230191,
+          3802132
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-audio.webp": [
+          4032323,
+          67866
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-egg.webp": [
+          4100189,
+          5082792
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-lines.webp": [
+          9182981,
+          20680
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-badge.webp": [
+          9203661,
+          51342
+        ],
+        "renderer/appearance/media/editions/midnight-vinyl-mark.webp": [
+          9255003,
+          2234
+        ],
+        "renderer/appearance/media/sounds/midnight-vinyl-elise.wav": [
+          9257237,
+          256078
+        ],
+        "radio/audio/midnight-vinyl-fur-elise.ogg": [
+          9513315,
+          2144088
+        ]
+      },
+      "preview": {
+        "image": "midnight-vinyl-f297c5fb4398a29ad5b2c6fbdaa49b3b11802aa0235f17fe929011e023f158bb.webp",
+        "audio": "midnight-vinyl-05ab725d4e27f94afad254cdd68d1c0dab5b17d57b5a2d4f170b8a513c476882.wav"
+      },
+      "paletteColors": [
+        "#211b1b",
+        "#ffad68"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "midnight-vinyl-f297c5fb4398a29ad5b2c6fbdaa49b3b11802aa0235f17fe929011e023f158bb.webp",
+        "area": [
+          163253805,
+          31748520,
+          19452675
+        ]
+      },
+      "hero": "midnight-vinyl-art.webp",
+      "cue": "midnight-vinyl-elise.wav",
+      "tracks": [
+        {
+          "id": "midnight-vinyl-fur-elise",
+          "file": "midnight-vinyl-fur-elise.ogg",
+          "title": "致爱丽丝 · Für Elise",
+          "artist": "Beethoven · V Gao",
+          "seconds": 177
+        }
+      ]
+    },
+    {
+      "id": "boreal-dome",
+      "name": "极光观测站",
+      "short": "极光观测站",
+      "description": "跟随极光观星，追踪流星和倒影。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
+      "categories": [
+        "自然",
+        "风景"
+      ],
+      "colors": [
+        "冷色"
+      ],
+      "tags": [
+        "音频响应",
+        "极光",
+        "天文台",
+        "星空",
+        "雪山",
+        "流星雨",
+        "aurora",
+        "钢琴",
+        "致爱丽丝"
+      ],
+      "tone": "dark",
+      "base": "#091b30",
+      "accent": "#78f4d6",
+      "tag": "themes-041-elise-collection",
+      "file": "Will-Theme-boreal-dome.willtheme",
+      "bytes": 14760308,
+      "sha256": "91b24d476d22f6bf0925d140a29b3af34d7332b60b16c8b58c44e85ff76508cb",
+      "entries": {
+        "renderer/appearance/themes/boreal-dome.css": [
+          0,
+          27896
+        ],
+        "renderer/appearance/media/editions/boreal-dome-art.webp": [
+          27896,
+          198344
+        ],
+        "renderer/appearance/media/editions/boreal-dome-idle.webp": [
+          226240,
+          5860602
+        ],
+        "renderer/appearance/media/editions/boreal-dome-audio.webp": [
+          6086842,
+          105720
+        ],
+        "renderer/appearance/media/editions/boreal-dome-egg.webp": [
+          6192562,
+          6141038
+        ],
+        "renderer/appearance/media/editions/boreal-dome-lines.webp": [
+          12333600,
+          9436
+        ],
+        "renderer/appearance/media/editions/boreal-dome-badge.webp": [
+          12343036,
+          13842
+        ],
+        "renderer/appearance/media/editions/boreal-dome-mark.webp": [
+          12356878,
+          3264
+        ],
+        "renderer/appearance/media/sounds/boreal-dome-elise.wav": [
+          12360142,
+          256078
+        ],
+        "radio/audio/boreal-dome-fur-elise.ogg": [
+          12616220,
+          2144088
+        ]
+      },
+      "preview": {
+        "image": "boreal-dome-eb2279544f64b6784ef3cb1266a556287d484eda1daf5a07f9999d3ccda9399b.webp",
+        "audio": "boreal-dome-5ed673c31b46a756b57b753c3457ca300aa717f42e59b472de11b14001da7e73.wav"
+      },
+      "paletteColors": [
+        "#091b30",
+        "#78f4d6"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "boreal-dome-eb2279544f64b6784ef3cb1266a556287d484eda1daf5a07f9999d3ccda9399b.webp",
+        "area": [
+          2322795,
+          211651785,
+          480420
+        ]
+      },
+      "hero": "boreal-dome-art.webp",
+      "cue": "boreal-dome-elise.wav",
+      "tracks": [
+        {
+          "id": "boreal-dome-fur-elise",
+          "file": "boreal-dome-fur-elise.ogg",
+          "title": "致爱丽丝 · Für Elise",
+          "artist": "Beethoven · V Gao",
+          "seconds": 177
+        }
+      ]
+    },
+    {
+      "id": "kun-sky",
+      "name": "云海游鲲",
+      "short": "云海游鲲",
+      "description": "行云流水，金线随乐起伏，灵鲲跃入云海。 电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
+      "categories": [
+        "国风",
+        "奇幻"
+      ],
+      "colors": [
+        "暖色"
+      ],
+      "tags": [
+        "音频响应",
+        "国风",
+        "云海",
+        "鲲",
+        "水墨",
+        "山水",
+        "鲸",
+        "kun",
+        "钢琴",
+        "致爱丽丝"
+      ],
+      "tone": "light",
+      "base": "#f7f0db",
+      "accent": "#a3422c",
+      "tag": "themes-041-elise-collection",
+      "file": "Will-Theme-kun-sky.willtheme",
+      "bytes": 11674752,
+      "sha256": "c1754f54f38e166ab15e12ce43a6e977d4a1a668c44b0ad61528ae3dbc3e1642",
+      "entries": {
+        "renderer/appearance/themes/kun-sky.css": [
+          0,
+          27538
+        ],
+        "renderer/appearance/media/editions/kun-sky-art.webp": [
+          27538,
+          231786
+        ],
+        "renderer/appearance/media/editions/kun-sky-idle.webp": [
+          259324,
+          3912568
+        ],
+        "renderer/appearance/media/editions/kun-sky-audio.webp": [
+          4171892,
+          73134
+        ],
+        "renderer/appearance/media/editions/kun-sky-egg.webp": [
+          4245026,
+          4976006
+        ],
+        "renderer/appearance/media/editions/kun-sky-lines.webp": [
+          9221032,
+          39214
+        ],
+        "renderer/appearance/media/editions/kun-sky-badge.webp": [
+          9260246,
+          13116
+        ],
+        "renderer/appearance/media/editions/kun-sky-mark.webp": [
+          9273362,
+          1224
+        ],
+        "renderer/appearance/media/sounds/kun-sky-elise.wav": [
+          9274586,
+          256078
+        ],
+        "radio/audio/kun-sky-fur-elise.ogg": [
+          9530664,
+          2144088
+        ]
+      },
+      "preview": {
+        "image": "kun-sky-a7363a41bb1af5bc1d96ceb20bf50c2029fc4c7e73744bd0c310f2f5dd40169c.webp",
+        "audio": "kun-sky-ad72a9883b6d8eee3ea15fbdc2dc741faf757e2ec744990c53c609ef1c798761.wav"
+      },
+      "paletteColors": [
+        "#f7f0db",
+        "#a3422c"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "kun-sky-a7363a41bb1af5bc1d96ceb20bf50c2029fc4c7e73744bd0c310f2f5dd40169c.webp",
+        "area": [
+          185143005,
+          27604260,
+          1707735
+        ]
+      },
+      "hero": "kun-sky-art.webp",
+      "cue": "kun-sky-elise.wav",
+      "tracks": [
+        {
+          "id": "kun-sky-fur-elise",
+          "file": "kun-sky-fur-elise.ogg",
+          "title": "致爱丽丝 · Für Elise",
+          "artist": "Beethoven · V Gao",
+          "seconds": 177
+        }
+      ]
     }
   ]
 ,
