@@ -10948,7 +10948,7 @@
       "id": "xiaoman",
       "name": "小满荷风",
       "short": "小满荷风",
-      "description": "白猫卧在荷叶上，点它看锦鲤跃出水面。低音推开涟漪，中音牵动水岸，高音点亮露珠，重拍吹起花瓣。电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
+      "description": "轻点白猫，看锦鲤跃出水面。音乐响起时，猫爪和鱼嘴旁泛起涟漪，重拍溅起几颗水珠。电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
       "categories": [
         "国风",
         "动物",
@@ -10982,57 +10982,57 @@
       "tone": "light",
       "base": "#f6f6de",
       "accent": "#247259",
-      "tag": "themes-043-xiaoman",
+      "tag": "themes-043-xiaoman-water",
       "file": "Will-Theme-xiaoman.willtheme",
-      "bytes": 7980029,
-      "sha256": "fc13271f81860ea5139c66f9415bb9dc00f3915c4821b4f764a8cc9aacb6dfa9",
+      "bytes": 7816182,
+      "sha256": "e2bfd212bf687aea2dd3b2e95a896504baf95bc6c674cddaeb8159666a53422a",
       "entries": {
         "renderer/appearance/themes/xiaoman.css": [
           0,
-          29123
+          30464
         ],
         "renderer/appearance/media/editions/xiaoman-art.webp": [
-          29123,
+          30464,
           699126
         ],
         "renderer/appearance/media/editions/xiaoman-mark.webp": [
-          728249,
+          729590,
           12638
         ],
         "renderer/appearance/media/editions/xiaoman-idle.webp": [
-          740887,
+          742228,
           1620992
         ],
         "renderer/appearance/media/editions/xiaoman-egg.webp": [
-          2361879,
+          2363220,
           2699694
         ],
         "renderer/appearance/media/editions/xiaoman-audio.webp": [
-          5061573,
-          222344
+          5062914,
+          35036
         ],
         "renderer/appearance/media/editions/xiaoman-band-bass.webp": [
-          5283917,
-          117802
+          5097950,
+          16050
         ],
         "renderer/appearance/media/editions/xiaoman-band-mid.webp": [
-          5401719,
-          39556
+          5114000,
+          13018
         ],
         "renderer/appearance/media/editions/xiaoman-band-high.webp": [
-          5441275,
-          91422
+          5127018,
+          9142
         ],
         "renderer/appearance/media/editions/xiaoman-band-beat.webp": [
-          5532697,
-          47166
+          5136160,
+          279856
         ],
         "renderer/appearance/media/sounds/xiaoman-paw.wav": [
-          5579863,
+          5416016,
           256078
         ],
         "radio/audio/xiaoman-fur-elise.ogg": [
-          5835941,
+          5672094,
           2144088
         ]
       },
@@ -11056,6 +11056,7 @@
       },
       "hero": "xiaoman-art.webp",
       "cue": "xiaoman-paw.wav",
+      "visualSha256": "402cd2cd924dc7b78ddfd35c22733402a8c204cdf9ecf2729342790cf6e6419a",
       "tracks": [
         {
           "id": "xiaoman-fur-elise",
@@ -11064,8 +11065,7 @@
           "artist": "Beethoven · V Gao",
           "seconds": 177
         }
-      ],
-      "visualSha256": "73ba1afdb36552ce54e8070ec8e729cf929f76196ed4f76b9cd460121d41ed91"
+      ]
     }
   ]
 ,
