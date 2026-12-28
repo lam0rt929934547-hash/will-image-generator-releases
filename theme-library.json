@@ -10943,6 +10943,129 @@
           "seconds": 177
         }
       ]
+    },
+    {
+      "id": "xiaoman",
+      "name": "小满荷风",
+      "short": "小满荷风",
+      "description": "白猫卧在荷叶上，点它看锦鲤跃出水面。低音推开涟漪，中音牵动水岸，高音点亮露珠，重拍吹起花瓣。电台收录贝多芬《致爱丽丝》，由 V Gao 演奏。",
+      "categories": [
+        "国风",
+        "动物",
+        "治愈",
+        "自然"
+      ],
+      "colors": [
+        "暖色"
+      ],
+      "tags": [
+        "音频响应",
+        "分频响应",
+        "小满",
+        "荷花",
+        "白猫",
+        "猫咪",
+        "猫",
+        "国风",
+        "荷塘",
+        "锦鲤",
+        "荷叶",
+        "夏天",
+        "水彩",
+        "治愈",
+        "钢琴",
+        "致爱丽丝",
+        "xiaoman",
+        "lotus",
+        "kitten"
+      ],
+      "tone": "light",
+      "base": "#f6f6de",
+      "accent": "#247259",
+      "tag": "themes-043-xiaoman",
+      "file": "Will-Theme-xiaoman.willtheme",
+      "bytes": 7980029,
+      "sha256": "fc13271f81860ea5139c66f9415bb9dc00f3915c4821b4f764a8cc9aacb6dfa9",
+      "entries": {
+        "renderer/appearance/themes/xiaoman.css": [
+          0,
+          29123
+        ],
+        "renderer/appearance/media/editions/xiaoman-art.webp": [
+          29123,
+          699126
+        ],
+        "renderer/appearance/media/editions/xiaoman-mark.webp": [
+          728249,
+          12638
+        ],
+        "renderer/appearance/media/editions/xiaoman-idle.webp": [
+          740887,
+          1620992
+        ],
+        "renderer/appearance/media/editions/xiaoman-egg.webp": [
+          2361879,
+          2699694
+        ],
+        "renderer/appearance/media/editions/xiaoman-audio.webp": [
+          5061573,
+          222344
+        ],
+        "renderer/appearance/media/editions/xiaoman-band-bass.webp": [
+          5283917,
+          117802
+        ],
+        "renderer/appearance/media/editions/xiaoman-band-mid.webp": [
+          5401719,
+          39556
+        ],
+        "renderer/appearance/media/editions/xiaoman-band-high.webp": [
+          5441275,
+          91422
+        ],
+        "renderer/appearance/media/editions/xiaoman-band-beat.webp": [
+          5532697,
+          47166
+        ],
+        "renderer/appearance/media/sounds/xiaoman-paw.wav": [
+          5579863,
+          256078
+        ],
+        "radio/audio/xiaoman-fur-elise.ogg": [
+          5835941,
+          2144088
+        ]
+      },
+      "preview": {
+        "image": "xiaoman-51b43e3244b7a1ed96db1a1c63478d5b6f8d3a7637a23b552dfaa00198d37adb.webp",
+        "audio": "xiaoman-ba28cd0bcd227d9b3e5c40d392123b5f005f3c7b5a1b3ab87be09eafd3936a04.wav"
+      },
+      "paletteColors": [
+        "#f6f6de",
+        "#247259",
+        "#a63d4d"
+      ],
+      "colorProfile": {
+        "method": 1,
+        "image": "xiaoman-51b43e3244b7a1ed96db1a1c63478d5b6f8d3a7637a23b552dfaa00198d37adb.webp",
+        "area": [
+          139324605,
+          73927305,
+          1203090
+        ]
+      },
+      "hero": "xiaoman-art.webp",
+      "cue": "xiaoman-paw.wav",
+      "tracks": [
+        {
+          "id": "xiaoman-fur-elise",
+          "file": "xiaoman-fur-elise.ogg",
+          "title": "致爱丽丝 · Für Elise",
+          "artist": "Beethoven · V Gao",
+          "seconds": 177
+        }
+      ],
+      "visualSha256": "73ba1afdb36552ce54e8070ec8e729cf929f76196ed4f76b9cd460121d41ed91"
     }
   ]
 ,
