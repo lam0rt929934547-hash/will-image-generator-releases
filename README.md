@@ -18,23 +18,24 @@
 
 ### Windows
 
-**[下载 0.4.3 正式版 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.3/WillImageGenerator-Setup-x64.exe.sha256.txt)　·　[版本记录](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.4.3)
+**[下载 0.4.4 正式版 · Windows x64](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/latest/download/WillImageGenerator-Setup-x64.exe)**　·　[SHA-256](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.4/WillImageGenerator-Setup-x64.exe.sha256.txt)　·　[版本记录](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/tag/v0.4.4)
 
-**0.4.3 优化了多主题启动、连续挑图和批量导出。** 启动时先读取主题清单，用到某套主题时再校验对应文件。并排对比可同步放大和移动。首页点「本批」可临时改名，导出遇到问题会保留待补清单。
+**0.4.4 新增图片收藏。** 点击成品图或历史图片的星标，在「我的收藏」里按频道、收藏夹或关键词找回。选中图片可用作参考、复用提示词、带回当前频道或送到导出工作台。也可以直接拖拽调用。
 
-打开「设置 → 存储、备份与诊断」，可以查看磁盘占用、备份和校验工作资料、保存本机启动诊断。备份默认不含原图，按需勾选。已装的 0.4.2 扩展可继续使用。
+打开「设置 → 存储、备份与诊断」，可以查看磁盘占用、备份和校验工作资料、保存本机启动诊断。备份默认不含原图，按需勾选。已装的 0.4.3 扩展可继续使用。
 
 **按需安装主题。** 打开「切换主题 → 更多主题」，筛选「音频响应」和「仅看分频」。下载节点支持分段读取时，黑曜天使、雨夜唱片店、极光观测站和云海游鲲可先下载外观和彩蛋，需要电台时再下载完整包。
 
 内置电台直接支持低频、中频、高频与强拍联动。如需跟随电脑上其他应用的声音，请在「设置 → 扩展中心」安装或更新「系统声音响应」，再选择「跟随电脑声音」。仅在本机分析默认播放设备，不使用麦克风，不保存或上传音频。最小化时暂停。
 
-[系统声音响应离线扩展包](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.2/Will-pulse-0.4.2.willpack)　·　[PS 精修 2.0.0 离线扩展包](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.3/Will-ps-2.0.0.willpack)　·　[查看 0.4.0 操作图解](guides/0.4.0/README.md)
+[系统声音响应离线扩展包](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.2/Will-pulse-0.4.2.willpack)　·　[PS 精修 2.0.0 离线扩展包](https://github.com/lam0rt929934547-hash/will-image-generator-releases/releases/download/v0.4.4/Will-ps-2.0.0.willpack)　·　[查看 0.4.0 操作图解](guides/0.4.0/README.md)
 
 已安装正式版的用户可直接点「检测更新」。安装前退出旧版并选择原正式版目录。独立测试版的资料仍单独保留。
 
 | 想做什么 | 在哪里操作 |
 | --- | --- |
 | 连续生成、快速挑图 | 创作台按 Ctrl + K 选频道，粘贴提示词后按 Ctrl + Enter。点「审阅」固定左图对比。 |
+| 收藏与跨频道复用 | 点击图片上的星标。打开「我的收藏」，拖到参考图、封面画板或导出工作台。 |
 | 改名、带水印导出 | 在右下修改文件名，每个频道分别记忆。点「本批」可仅给本次导出改名。重名自动加序号，点刷新恢复默认。 |
 | 分层修图或使用兼容接口 | 打开「设置 → 扩展中心」，分别安装 PS 分层精修、自定义 API 与检测。选择第三方服务前请核对域名、费用和资料发送范围。 |
 | 从零练习 | 在「新手教程」用演示 Key 完成一次导出。8 类任务、74 章图文，配 7 节按需下载的字幕视频。 |
